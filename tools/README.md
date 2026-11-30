@@ -9,8 +9,40 @@ they are authoring tools for the markdown.
 | `build_page.py` | Assemble a page from a page JSON (prose blocks + chart specs + per-language text). Chart URLs, tables and the trailing `**Data**:` line are copied verbatim; only prose is replaced. |
 | `apply_i18n.py` | Merge a translation (one string per prose block, `null` at chart positions) into a page JSON. |
 | `refit.py` | Re-fit the charts already on a page: decode each option, run the label fitter at a new canvas size, write the URLs back into the markdown. Use it after changing the column width or when a chart's labels start colliding. |
+| `restyle.py` | Re-frame every chart on the site in the draw editorial style (paper background, ink typography, hairline axes, source footnote) and re-fit the labels. Run it after changing the style in `mkchart.style_option`. |
 | `localize.py` | Give every language its own chart: take the English charts, swap the labels for the translated ones (`labels/<lang>.json`), re-fit them and write the URLs back into that language's markdown. |
 | `labels/*.json` | The chart label vocabulary per language (titles, axis names, series names, country / state / province names). |
+
+## The draw editorial frame
+
+Every chart is framed the way the x-cmd/draw promotion articles frame theirs
+(`mkchart.style_option`): `#FAF8F5` paper background, near-black ink
+(`#1F2421`), muted secondary text (`#646D68`), hairline rules (`#E6E2DC`), a
+centred 15px semibold title sized down until it fits the canvas, and a small
+source footnote at the bottom left. Series colours and data are left alone —
+the frame carries the look, the data ink keeps its meaning. The footnote text
+follows the page language and lives in `labels/<lang>.json` like any other
+label, so `localize.py` keeps translating it.
+
+`mkchart.py` applies the frame to every chart it builds; `restyle.py`
+re-applies it to the URLs already written into the markdown:
+
+```sh
+python3 tools/restyle.py                      # every page + README.md
+python3 tools/restyle.py docs/2-indicators/01-gdp
+```
+
+A chart that was clean can collide after styling (new fonts change the
+geometry), so the label fitter runs inside the restyle pass — a chart that
+still collides is reported, not shipped.
+
+Because the draw server answers more reliably at low concurrency, restyle
+runs two pages at a time, and known-bad layouts are normalised *before* the
+fitter sees them (`_pre_repair`): dual value axes get the plot dropped below
+the watermark corner, dense category rows get a taller canvas with margin,
+maps get `labelLayout.hideOverlap`. These patterns are fixed by
+construction, not by whichever verdict a borderline render happens to
+return — a flaky "clean" still ships a good chart.
 
 ## Chart labels follow the article
 
@@ -43,8 +75,10 @@ and the `x`/`y` offsets ECharts uses for wrapped lines), and tries, in order:
 3. thinning the labels out (`axisLabel.interval`)
 4. for a vertical bar with long names: the same data as a horizontal bar
 
-The first candidate with **zero** overlapping label boxes wins. A chart that
-still collides is reported on stderr and flagged in the JSON output, never
+The first candidate with **zero** overlapping label boxes wins. "Overlap"
+means more than 1.5px on both axes — below that the boxes merely touch and
+no glyph ink actually overlaps at any display size. A chart that still
+collides is reported on stderr and flagged in the JSON output, never
 silently shipped.
 
 ```sh

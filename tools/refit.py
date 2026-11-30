@@ -49,11 +49,16 @@ def encode(opt, w=None, h=None, explore=False):
 
 
 def refit(opt, w, h, title=''):
-    """Return (new option, collisions left) for one chart option."""
+    """Return (new option, collisions left, canvas) for one chart option."""
     spec = {'w': w, 'h': h, 'title': title}
-    cand, url, bad = fit_labels(opt, spec, lambda o: encode(o, w, h))
+
+    def enc(o):
+        c = o.get('_canvas') or {}
+        return encode(o, c.get('w') or w, c.get('h') or h)
+
+    cand, url, bad = fit_labels(opt, spec, enc)
     d = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)['d'][0]
-    return json.loads(d), bad
+    return json.loads(d), bad, canvas_of(url)
 
 
 def process(path, w, h, keep=False, dry=False):
@@ -73,7 +78,7 @@ def process(path, w, h, keep=False, dry=False):
             return old
         title = (opt.get('title') or {}).get('text', '')
         cw, ch = (canvas_of(old) if keep else (w, h))
-        new_opt, bad = refit(opt, cw, ch, title)
+        new_opt, bad, (cw, ch) = refit(opt, cw, ch, title)
         new = encode(new_opt, cw, ch, explore)
         if bad:
             print(f'  ! {title}: {len(bad)} label collisions left')

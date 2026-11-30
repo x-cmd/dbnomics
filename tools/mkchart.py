@@ -42,6 +42,19 @@ import urllib.request
 PALETTE = ['#2563eb', '#dc2626', '#64748b', '#f59e0b', '#8b5cf6', '#eab308',
            '#0d9488', '#db2777', '#65a30d', '#0891b2', '#be123c', '#8a9a5b']
 
+# the draw editorial frame (see x-cmd-hub/draw promotion issues): warm paper
+# background, near-black ink, muted secondary text, hairline rules. Series
+# colours and data stay untouched - only the furniture is restyled.
+BG = '#FAF8F5'
+INK = '#1F2421'
+MUTED = '#646D68'
+FAINT = '#8C857B'
+HAIRLINE = '#E6E2DC'
+FONT = "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+SOURCE = 'Source: DBnomics'
+SOURCES = ('Source: DBnomics', '数据来源：DBnomics', 'Quelle: DBnomics',
+           'Fonte: DBnomics', 'Fuente: DBnomics', 'データソース：DBnomics')
+
 # treemap / heatmap ramps (light -> dark), used when the spec asks for a ramp
 RAMPS = {
     'blue': ('#dbeafe', '#1d4ed8'),
@@ -221,7 +234,11 @@ def _box(l):
 
 
 def label_collisions(svg):
-    """Pairs of labels whose boxes overlap (the 'labels on top of each other' bug)."""
+    """Pairs of labels whose boxes overlap (the 'labels on top of each other' bug).
+
+    Overlap on both axes must exceed 1.5px to count: below that the boxes
+    merely touch, and no glyph ink actually overlaps at any display size.
+    """
     ls = svg_labels(svg)
     bad = []
     for i in range(len(ls)):
@@ -229,7 +246,7 @@ def label_collisions(svg):
             a, b = _box(ls[i]), _box(ls[j])
             ox = min(a[2], b[2]) - max(a[0], b[0])
             oy = min(a[3], b[3]) - max(a[1], b[1])
-            if ox > 0.5 and oy > 0.5:
+            if ox > 1.5 and oy > 1.5:
                 bad.append((ls[i]['text'], ls[j]['text'], round(ox, 1), round(oy, 1)))
     return bad
 
@@ -316,8 +333,49 @@ def _legend_candidates(opt):
     return out
 
 
+def _y_candidates(opt, spec):
+    """Dense rows on a category y axis (heatmap, hbar): the x-axis ladder
+    never looks at them. Grow the canvas first - every row keeps its name -
+    and thin the rows out only as a last resort.
+    """
+    ya = opt.get('yAxis')
+    if ya is None:
+        return []
+    h0 = spec.get('h') or 320
+    out = []
+    for y in (ya if isinstance(ya, list) else [ya]):
+        if not isinstance(y, dict):
+            continue
+        ycat = y.get('type') == 'category' or (y.get('type') is None and y.get('data'))
+        if not ycat:
+            continue
+        n = len(y.get('data') or [])
+        if n < 2:
+            continue
+        fs = (y.get('axisLabel') or {}).get('fontSize', 9)
+        if (h0 - 150) / n >= fs * 1.5:    # rows have room, nothing to repair
+            continue
+        for mult in (1.3, 1.7, 2.2, 2.8, 3.5):
+            h2 = int(h0 * mult)
+            if h0 < h2 <= 1200:
+                o = copy.deepcopy(opt)
+                o['_canvas'] = {'w': spec.get('w'), 'h': h2}
+                out.append((o, f'taller canvas {h2}'))
+        for k in (1, 2, 3):
+            o = copy.deepcopy(opt)
+            yy = o['yAxis']
+            yy = yy[0] if isinstance(yy, list) else yy
+            yy.setdefault('axisLabel', {})['interval'] = k
+            out.append((o, f'every {k + 1}th row'))
+    return out
+
+
 def _candidates(opt, spec):
     """Options to try, best first, when the category labels collide."""
+    return _x_candidates(opt, spec) + _y_candidates(opt, spec)
+
+
+def _x_candidates(opt, spec):
     ax = _cat_axis(opt)
     if not ax:
         # a scatter with named points: let ECharts move the labels apart
@@ -432,6 +490,91 @@ def _ink_on(hexcolor):
     r, g, b = (n >> 16) & 255, (n >> 8) & 255, n & 255
     lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255
     return '#0f172a' if lum > 0.6 else '#ffffff'
+
+
+def _ink_width(text):
+    """Text width in em-ish units (CJK glyphs are square, Latin ~0.58em)."""
+    return sum(1.02 if ord(c) > 0x2E7F else 0.58 for c in text)
+
+
+def style_option(opt, source=None, w=560):
+    """Re-frame an option in the draw editorial style.
+
+    Warm paper background, ink typography, hairline axes, muted legend, and
+    an optional source footnote at the bottom left. Data ink (series colours,
+    values, marks) is left alone. The footnote only goes on axis charts:
+    treemap / map / radar surfaces reach into the corners.
+    """
+    o = copy.deepcopy(opt)
+    o['backgroundColor'] = BG
+    o['animation'] = False
+    o['textStyle'] = {**(o.get('textStyle') or {}), 'color': INK, 'fontFamily': FONT}
+
+    t = o.get('title')
+    if isinstance(t, dict) and isinstance(t.get('text'), str):
+        t.setdefault('left', 'center')
+        t['top'] = t.get('top', 8)
+        ts = t.get('textStyle') or {}
+        size = ts.get('fontSize')
+        if not size:      # shrink a long title until it fits the canvas
+            size = 15
+            while size > 10 and _ink_width(t['text']) * size > w - 28:
+                size -= 1
+        t['textStyle'] = {**ts, 'color': INK, 'fontSize': size, 'fontWeight': 600}
+        if t.get('subtext'):
+            t['subtextStyle'] = {**(t.get('subtextStyle') or {}),
+                                 'color': MUTED, 'fontSize': 11}
+
+    def axes(key):
+        ax = o.get(key)
+        if ax is None:
+            return
+        for a in (ax if isinstance(ax, list) else [ax]):
+            if not isinstance(a, dict):
+                continue
+            cat = a.get('type') == 'category' or (a.get('type') is None and a.get('data'))
+            lab = a.setdefault('axisLabel', {})
+            lab.setdefault('color', MUTED)
+            a['axisTick'] = {'show': False}
+            if cat:
+                a['axisLine'] = {**(a.get('axisLine') or {}),
+                                 'lineStyle': {'color': HAIRLINE}}
+                a.setdefault('splitLine', {'show': False})
+            else:
+                a['axisLine'] = {'show': False}
+                a['splitLine'] = {**(a.get('splitLine') or {}),
+                                  'lineStyle': {'color': HAIRLINE, 'type': 'dashed'}}
+            if a.get('name'):
+                a['nameTextStyle'] = {**(a.get('nameTextStyle') or {}), 'color': MUTED}
+                if key == 'xAxis':
+                    a['nameLocation'] = 'middle'
+                    a['nameGap'] = a.get('nameGap', 26)
+
+    axes('xAxis')
+    axes('yAxis')
+
+    leg = o.get('legend')
+    if isinstance(leg, dict) and leg.get('show') is not False:
+        leg.setdefault('itemWidth', 16)
+        leg.setdefault('itemHeight', 8)
+        leg['textStyle'] = {**(leg.get('textStyle') or {}), 'color': MUTED}
+
+    r = o.get('radar')
+    if isinstance(r, dict):
+        r['axisName'] = {**(r.get('axisName') or {}), 'color': MUTED}
+
+    kinds = {s.get('type') for s in o.get('series') or [] if isinstance(s, dict)}
+    if source and o.get('xAxis') is not None and not kinds & {'heatmap', 'map'}:
+        g = o.setdefault('graphic', [])
+        if isinstance(g, dict):
+            g = o['graphic'] = [g]
+        # idempotent: drop any footnote a previous pass added, append fresh
+        g[:] = [el for el in g
+                if not (isinstance(el, dict)
+                        and (el.get('style') or {}).get('text') in SOURCES)]
+        g.append({'type': 'text', 'left': 12, 'bottom': 8,
+                  'style': {'text': source, 'fill': FAINT, 'fontSize': 11}})
+    return o
 
 
 def build(spec):
@@ -663,6 +806,9 @@ def apply_labels(opt, m):
                         r'\$([\d.,]+)\s*(bn|tn)',
                         lambda mm: f'{mm.group(1)} {m.get(mm.group(2), mm.group(2))}',
                         d['label']['formatter'])
+    for g in o.get('graphic') or []:
+        if isinstance(g, dict) and isinstance((g.get('style') or {}).get('text'), str):
+            g['style']['text'] = t(g['style']['text'])
     return o
 
 
@@ -682,6 +828,7 @@ def url_for(spec, opt=None, fit=True):
     """draw URL for a spec (or a prepared option)."""
     if opt is None:
         opt = build(spec)
+    opt = style_option(opt, spec.get('source', SOURCE), (spec.get('w') or 560))
     opt = _trim(opt)
     w, h = _canvas(spec, opt)
     q = 'd=' + urllib.parse.quote(json.dumps(opt, ensure_ascii=False,

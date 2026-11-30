@@ -76,8 +76,13 @@ def localize_page(page_dir, langs=('cn', 'es', 'ja', 'de'), dry=False):
             opt = option_of(en_url)
             w, h = canvas_of(en_url)
             loc = apply_labels(opt, vocab)
+
+            def enc(o, w=w, h=h):
+                c = o.get('_canvas') or {}
+                return encode(o, c.get('w') or w, c.get('h') or h)
+
             spec = {'w': w, 'h': h}
-            cand, url, bad = fit_labels(loc, spec, lambda o: encode(o, w, h))
+            cand, url, bad = fit_labels(loc, spec, enc)
             if bad:
                 print(f'  ! {page_dir}/{lang}: {len(bad)} label collisions left on {opt.get("title", {}).get("text", "")[:40]}')
             new_urls.append(url)
