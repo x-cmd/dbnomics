@@ -7,6 +7,10 @@ data:
       es: desempleo
       ja: 失業
       de: Arbeitslosigkeit
+      ko: 실업
+      pl: bezrobocie
+      pt-br: desemprego
+      pt-pt: desemprego
     qa:
       - id: what-is-unemployment-rate
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es la tasa de desempleo?
           ja: 失業率とは？
           de: Was ist die Arbeitslosenquote?
+          ko: 실업률이란 무엇입니까?
+          pl: Czym jest stopa bezrobocia?
+          pt-br: O que é a taxa de desemprego?
+          pt-pt: O que é a taxa de desemprego?
         answer:
           en: >
             People without a job who are actively looking for one, as a share of everyone in the labour force — that is, everyone who is working or looking. Someone who has stopped looking is not counted as unemployed, which is why the number understates slack in a weak economy. It is the number people feel first, because a job is where most income starts.
@@ -26,6 +34,14 @@ data:
             仕事がなく、そして找工作をしている人が、労働人口——働いている人と找工作をしている人の合計——に占める割合。找工作をやめた人は失業に数えないため、経済が弱いときにはこの数字は労働力の余裕を過小評価する。
           de: >
             Menschen ohne Arbeit, die aktiv nach einer suchen, als Anteil aller Erwerbstätigen — also aller, die arbeiten oder suchen. Wer die Suche aufgegeben hat, zählt nicht als arbeitslos, weshalb die Zahl in einer schwachen Wirtschaft die vorhandene Reserve unterschätzt. Es ist die Zahl, die Menschen zuerst spüren, denn die meisten Einkommen beginnen mit einem Job.
+          ko: >
+            일자리가 없으면서 적극적으로 일자리를 찾는 사람이 경제활동인구, 즉 일하고 있거나 일자리를 찾는 모든 사람에서 차지하는 비율입니다. 구직을 포기한 사람은 실업자로 잡히지 않기 때문에, 경기가 나쁠 때 실업률은 노동시장의 유휴 인력을 실제보다 적게 보여줍니다. 대부분의 소득이 일자리에서 시작되는 만큼, 사람들이 가장 먼저 체감하는 숫자이기도 합니다.
+          pl: >
+            To odsetek osób bez pracy, które aktywnie jej szukają, w całej sile roboczej – czyli wśród wszystkich, którzy pracują lub pracy szukają. Kto przestał szukać, nie jest liczony jako bezrobotny, dlatego w słabej gospodarce ten wskaźnik zaniża skalę niewykorzystanych zasobów pracy. To liczba, którą ludzie odczuwają najszybciej, bo od pracy zaczyna się większość dochodów.
+          pt-br: >
+            São as pessoas sem trabalho que estão procurando ativamente por um, como proporção de todos na força de trabalho, ou seja, todos que estão trabalhando ou procurando emprego. Quem desistiu de procurar não é contado como desempregado, e é por isso que o número subestima a ociosidade numa economia fraca. É o número que as pessoas sentem primeiro, porque é do emprego que vem a maior parte da renda.
+          pt-pt: >
+            São as pessoas sem emprego que estão ativamente à procura de um, em percentagem de toda a população ativa, ou seja, de todos os que estão a trabalhar ou à procura de trabalho. Quem deixou de procurar não conta como desempregado, razão pela qual o número subestima a folga numa economia fraca. É o indicador que as pessoas sentem primeiro, porque é no emprego que começa a maior parte do rendimento.
         confidence: 10
         reference:
           - docs/2-indicators/04-unemployment/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Por qué el desempleo de España ronda el 11% y el de Japón el 2,5%?
           ja: スペインの失業率は約 11%、日本は約 2.5% なのはなぜ？
           de: Warum liegt Spaniens Arbeitslosigkeit bei rund 11% und Japans bei rund 2,5%?
+          ko: 스페인의 실업률은 11% 안팎인데 일본은 왜 2.5% 안팎입니까?
+          pl: Dlaczego bezrobocie w Hiszpanii wynosi około 11%, a w Japonii około 2,5%?
+          pt-br: Por que o desemprego na Espanha está em torno de 11%, enquanto no Japão está perto de 2,5%?
+          pt-pt: Porque é que o desemprego em Espanha ronda os 11% e no Japão ronda os 2,5%?
         answer:
           en: >
             That gap is about institutions, not the business cycle: how expensive it is to fire someone, how young people get a first job, how the safety net works. Spain has been on a much higher path all along — 17.86% in 2009 and a peak of 26.09% in 2013 — while Japan has been on a low, slow-declining one since 2005. In 2025 the numbers are 11.2% for Spain against 2.5% for Japan.
@@ -49,6 +69,14 @@ data:
             この差は「制度」の問題であって、景気循環ではない。解雇のコストが高いか若者が最初の仕事を得る仕組み、社会保障網の仕組みが違う。スペインは最初からずっと高い軌道を歩んできた——2009 年 17.86%、2013 年には 26.09% まで上昇——に対し、日本は 2005 年から低位で緩やかに下降する軌道にある。2025 年の数字はスペイン 11.2%、日本 2.5%。
           de: >
             Diese Lücke hat mit Institutionen zu tun, nicht mit dem Konjunkturzyklus: wie teuer es ist, jemanden zu entlassen, wie junge Menschen eine erste Stelle bekommen, wie das Sicherheitsnetz funktioniert. Spanien ist von Anfang an auf einem viel höheren Pfad gelaufen — 17,86% im Jahr 2009 und ein Höchststand von 26,09% 2013 —, während Japan seit 2005 einen niedrigen, langsam fallenden Pfad nimmt. 2025 stehen 11,2% für Spanien 2,5% für Japan gegenüber.
+          ko: >
+            이 격차는 경기순환이 아니라 제도에서 나옵니다. 해고 비용이 얼마나 드는지, 청년이 첫 일자리를 어떻게 얻는지, 사회안전망이 어떻게 작동하는지의 문제입니다. 스페인은 줄곧 훨씬 높은 궤도에 있었습니다. 2009년 17.86%였고 2013년에는 26.09%로 정점을 찍었습니다. 반면 일본은 2005년 이후 낮은 수준에서 서서히 내려오는 흐름을 이어왔습니다. 2025년 수치는 스페인 11.2%, 일본 2.5%입니다.
+          pl: >
+            Ta różnica wynika z instytucji, a nie z cyklu koniunkturalnego: ile kosztuje zwolnienie pracownika, jak młodzi zdobywają pierwszą pracę, jak działa siatka zabezpieczeń socjalnych. Hiszpania od dawna porusza się po znacznie wyższej ścieżce – 17,86% w 2009 roku i szczyt na poziomie 26,09% w 2013 – a Japonia od 2005 roku po niskiej, powoli opadającej. W 2025 roku to 11,2% w Hiszpanii wobec 2,5% w Japonii.
+          pt-br: >
+            Essa diferença tem a ver com as instituições, não com o ciclo econômico: quanto custa demitir alguém, como os jovens conseguem o primeiro emprego, como funciona a rede de proteção social. A Espanha sempre esteve numa trajetória bem mais alta (17,86% em 2009 e um pico de 26,09% em 2013), enquanto o Japão segue numa trajetória baixa e em lenta queda desde 2005. Em 2025, os números são 11,2% para a Espanha contra 2,5% para o Japão.
+          pt-pt: >
+            Essa diferença tem a ver com as instituições, não com o ciclo económico: quanto custa despedir alguém, como os jovens conseguem o primeiro emprego, como funciona a rede de proteção social. Espanha esteve sempre numa trajetória muito mais alta (17,86% em 2009 e um pico de 26,09% em 2013), enquanto o Japão segue, desde 2005, uma trajetória baixa e em lenta descida. Em 2025, os números são 11,2% em Espanha contra 2,5% no Japão.
         confidence: 9
         reference:
           - docs/2-indicators/04-unemployment/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué es la ley de Okun y qué dice?
           ja: オーカンの法則とは何を言っているのか？
           de: Was ist das Okunsche Gesetz, und was sagt es?
+          ko: Okun's law(오쿤의 법칙)란 무엇이며, 어떤 내용입니까?
+          pl: Czym jest prawo Okuna i co mówi?
+          pt-br: O que é a lei de Okun, e o que ela diz?
+          pt-pt: O que é a lei de Okun, e o que diz?
         answer:
           en: >
             A rule of thumb that puts a price on unemployment: for every point of unemployment above the natural rate — the rate you would expect in a healthy economy — you lose roughly 2 points of GDP. It is not a law of nature but it has held up remarkably well in the data, and it is the reason governments care so much about the unemployment number.
@@ -72,6 +104,14 @@ data:
             失業に価格をつける経験則。「自然失業率」（健全な経済で想定される水準）を1ポイント上回るごとに、GDP はおよそ 2 ポイント失われる。物理法則ではないがデータではかなり安定して成り立ち、各国政府がこの数字を気にするのはそのため。
           de: >
             Eine Faustregel, die der Arbeitslosigkeit einen Preis gibt: Für jeden Punkt Arbeitslosigkeit über der natürlichen Rate — der Rate, die in einer gesunden Wirtschaft zu erwarten wäre — gehen rund 2 BIP-Punkte verloren. Kein Naturgesetz, aber in den Daten überraschend stabil; deshalb kümmern sich die Regierungen so sehr um die Arbeitslosenzahl.
+          ko: >
+            실업에 가격표를 붙이는 경험칙입니다. 실업률이 자연실업률(건강한 경제에서 예상되는 수준)을 1%포인트 웃돌 때마다 GDP를 대략 2%포인트 잃는다는 것입니다. 자연법칙은 아니지만 데이터에서 놀라울 만큼 잘 들어맞았고, 정부가 실업률 숫자에 그토록 신경 쓰는 이유이기도 합니다.
+          pl: >
+            To praktyczna reguła, która przykleja bezrobociu metkę z ceną: za każdy punkt bezrobocia powyżej stopy naturalnej – czyli takiej, jakiej należałoby się spodziewać w zdrowej gospodarce – traci się mniej więcej 2 punkty PKB. Nie jest to prawo natury, ale w danych sprawdza się zaskakująco dobrze i właśnie dlatego rządy tak bardzo przejmują się odczytami bezrobocia.
+          pt-br: >
+            É uma regra prática que põe um preço no desemprego: para cada ponto de desemprego acima da taxa natural (aquela que você esperaria numa economia saudável), perdem-se cerca de 2 pontos de PIB. Não é uma lei da natureza, mas tem se sustentado surpreendentemente bem nos dados, e é por isso que os governos se preocupam tanto com o número do desemprego.
+          pt-pt: >
+            É uma regra prática que põe um preço no desemprego: por cada ponto de desemprego acima da taxa natural (a que seria de esperar numa economia saudável), perdem-se cerca de 2 pontos de PIB. Não é uma lei da natureza, mas tem resistido notavelmente bem nos dados, e é por isso que os governos se preocupam tanto com o número do desemprego.
         confidence: 9
         reference:
           - docs/2-indicators/04-unemployment/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Por qué se disparó el desempleo en 2020 y por qué cayó tan rápido?
           ja: 2020 年に失業率が急上昇したのはなぜ？ なぜ戻りも早かったのか？
           de: Warum schoss die Arbeitslosigkeit 2020 hoch, und warum fiel sie so schnell zurück?
+          ko: 2020년에 실업률은 왜 급등했고, 왜 그렇게 빨리 다시 내려갔습니까?
+          pl: Dlaczego bezrobocie skoczyło w 2020 roku i dlaczego tak szybko spadło?
+          pt-br: Por que o desemprego disparou em 2020, e por que caiu tão rápido depois?
+          pt-pt: Porque é que o desemprego disparou em 2020, e porque recuou tão depressa?
         answer:
           en: >
             The 2020 spike was the lockdowns, not a normal recession: US unemployment went from 3.67% in 2019 to 8.09% in 2020, and Spain from 15.53% to 24.79%. It came back down fast because the lockdowns were temporary and, in many places, hiring subsidies kept firms attached to their workers. By the end of the cycle labour markets were unusually tight.
@@ -95,6 +139,14 @@ data:
             2020 年の一時的な急上昇はロックダウンによるもので、通常の不況ではない。米国の失業率は 2019 年の 3.67% から 2020 年の 8.09% へ、スペインは 15.53% から 24.79% へ上がった。戻りが速かったのは封鎖が一時的だったことと、各地で雇用維持補助金が出て企業が従業員を手放さなかったためである。このサイクルの終盤には、労働市場は異例に逼迫していた。
           de: >
             Der Ausschlag 2020 waren die Lockdowns, keine normale Rezession: Die Arbeitslosenquote in den USA stieg von 3,67% (2019) auf 8,09% (2020), in Spanien von 15,53% auf 24,79%. Sie fiel schnell zurück, weil die Lockdowns vorüber waren und in vielen Ländern Zuschüsse die Betriebe an ihre Beschäftigten banden. Am Ende des Zyklus waren die Arbeitsmärkte ungewöhnlich eng.
+          ko: >
+            2020년의 급등은 통상적인 경기침체가 아니라 봉쇄 조치 때문이었습니다. 미국의 실업률은 2019년 3.67%에서 2020년 8.09%로, 스페인은 15.53%에서 24.79%로 뛰었습니다. 빠르게 내려온 것은 봉쇄가 일시적이었고, 많은 곳에서 고용지원금 덕분에 기업이 직원을 붙잡아 둘 수 있었기 때문입니다. 이 국면이 끝날 무렵 노동시장은 이례적으로 빡빡해졌습니다.
+          pl: >
+            Skok z 2020 roku to efekt lockdownów, a nie zwykłej recesji: bezrobocie w USA wzrosło z 3,67% w 2019 do 8,09% w 2020 roku, a w Hiszpanii z 15,53% do 24,79%. Spadło szybko, bo lockdowny były tymczasowe, a w wielu krajach dopłaty do zatrudnienia utrzymały więź firm z pracownikami. Pod koniec cyklu rynki pracy były wyjątkowo napięte.
+          pt-br: >
+            O salto de 2020 foi obra dos lockdowns, não de uma recessão comum: o desemprego nos EUA passou de 3,67% em 2019 para 8,09% em 2020, e o da Espanha, de 15,53% para 24,79%. A queda foi rápida porque os lockdowns eram temporários e, em muitos lugares, subsídios ao emprego mantiveram os trabalhadores ligados às empresas. No fim do ciclo, os mercados de trabalho estavam excepcionalmente aquecidos.
+          pt-pt: >
+            O pico de 2020 deveu-se aos confinamentos, não a uma recessão normal: o desemprego nos EUA passou de 3,67% em 2019 para 8,09% em 2020, e o de Espanha de 15,53% para 24,79%. Desceu depressa porque os confinamentos foram temporários e, em muitos sítios, os apoios ao emprego mantiveram os trabalhadores ligados às empresas. No final do ciclo, os mercados de trabalho estavam invulgarmente apertados.
         confidence: 9
         reference:
           - docs/2-indicators/04-unemployment/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Por qué no hay línea de India en el gráfico de desempleo?
           ja: 失業率の図にインドの線がないのはなぜ？
           de: Warum gibt es im Arbeitslosigkeitsdiagramm keine Linie für Indien?
+          ko: 실업률 차트에는 왜 인도의 선이 없습니까?
+          pl: Dlaczego na wykresie bezrobocia nie ma linii dla Indii?
+          pt-br: Por que não há uma linha para a Índia no gráfico de desemprego?
+          pt-pt: Porque é que não há uma linha para a Índia no gráfico do desemprego?
         answer:
           en: >
             Because the IMF data behind these charts has no comparable series for India — the line would be blank, and a blank line invites the reader to misread it as zero unemployment. The same gap applies to China before 2017, which is why the Chinese line only starts there. India is a large economy whose unemployment is measured on a different definition, so the honest thing is to leave it out rather than draw a misleading line.
@@ -118,6 +174,14 @@ data:
             図の背後にある IMF のデータに、比較可能なインドの系列がないため。描くと空欄の線になり、空欄の線は「失業率ゼロ」と誤読されやすい。中国も同じで 2017 年まで系列がないため、線は 2017 年からしか始まらない。インドは大きな経済だが失業の定義が異なり、誤解を招く線を描かないのが誠実な対応だ。
           de: >
             Weil den IMF-Daten hinter diesen Diagrammen für Indien keine vergleichbare Serie zugrunde liegt — die Linie bliebe leer, und eine leere Linie liest man leicht als Arbeitslosigkeit von null. Dieselbe Lücke gilt für China vor 2017, weshalb dessen Linie erst dort beginnt. Indien ist eine große Volkswirtschaft mit einer anderen Definition von Arbeitslosigkeit; ehrlicher ist es, sie wegzulassen, statt eine irreführende Linie zu zeichnen.
+          ko: >
+            이 차트의 바탕인 IMF 데이터에 인도의 비교 가능한 시계열이 없기 때문입니다. 선이 비어 있게 되는데, 빈 선은 독자가 실업률 0%로 오해하기 쉽습니다. 2017년 이전의 중국도 같은 공백이 있어서 중국의 선은 그해부터 시작합니다. 인도는 실업률을 다른 정의로 측정하는 거대 경제이니, 오해를 부를 선을 그리느니 빼는 것이 정직한 선택입니다.
+          pl: >
+            Ponieważ w danych MFW, na których opierają się te wykresy, nie ma porównywalnego szeregu dla Indii – linia byłaby pusta, a pusta linia aż się prosi, by odczytać ją błędnie jako zerowe bezrobocie. Ta sama luka dotyczy Chin przed 2017 rokiem, dlatego chińska linia zaczyna się dopiero wtedy. Indie to duża gospodarka, w której bezrobocie mierzy się według innej definicji, więc uczciwiej je pominąć, niż rysować mylącą linię.
+          pt-br: >
+            Porque os dados do FMI por trás desses gráficos não têm uma série comparável para a Índia: a linha ficaria em branco, e uma linha em branco convida o leitor a entender, erroneamente, que o desemprego é zero. A mesma lacuna vale para a China antes de 2017, e é por isso que a linha chinesa só começa ali. A Índia é uma grande economia cujo desemprego é medido por outra definição, então o mais honesto é deixá-la de fora em vez de desenhar uma linha enganosa.
+          pt-pt: >
+            Porque os dados do FMI em que se baseiam estes gráficos não têm uma série comparável para a Índia: a linha ficaria em branco, e uma linha em branco convida o leitor a interpretá-la erradamente como desemprego zero. A mesma lacuna existe para a China antes de 2017, e por isso a linha chinesa só começa aí. A Índia é uma grande economia cujo desemprego é medido segundo uma definição diferente, pelo que o mais honesto é deixá-la de fora em vez de desenhar uma linha enganadora.
         confidence: 8
         reference:
           - docs/2-indicators/04-unemployment/en.md

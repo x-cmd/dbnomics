@@ -7,6 +7,10 @@ data:
       es: ley de Okun
       ja: オーカンの法則
       de: Okuns Gesetz
+      ko: Okun's law
+      pl: Prawo Okuna
+      pt-br: Lei de Okun
+      pt-pt: Lei de Okun
     qa:
       - id: does-okuns-law-still-hold
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿La ley de Okun sigue cumpliéndose?
           ja: オーカンの法則は今も成り立つか？
           de: Gilt Okuns Gesetz noch?
+          ko: Okun's law는 여전히 유효합니까?
+          pl: Czy prawo Okuna nadal działa?
+          pt-br: A lei de Okun ainda vale?
+          pt-pt: A lei de Okun ainda se verifica?
         answer:
           en: >
             In the US, yes, for 25 years. The blue cloud hugs a clean downward slope: in the 2010s, growth of 2% or more chewed through unemployment year after year, and the unemployment rate fell every year the economy grew. The two points that break the pattern are 2020 and 2021, when the lockdown switch was flipped and the labour market stopped working normally.
@@ -26,6 +34,14 @@ data:
             米国では 25 年間成り立っている。青い点塊はきれいな右下がりの傾きに沿っている。2010 年代は 2% 以上の成長が年々失業を食い、経済が成長した年には失業率が下がった。パターンを崩すのは 2020 年と 2021 年の 2 点だけで、ロックダウンというスイッチが切られ労働市場が正常に働かなくなった年だ。
           de: >
             In den USA ja, 25 Jahre lang. Die blaue Wolke schmiegt sich an eine saubere abwärts geneigte Gerade: In den 2010ern fraß Wachstum von 2% oder mehr die Arbeitslosigkeit Jahr für Jahr auf, und die Arbeitslosenquote sank in jedem Wachstumsjahr. Nur zwei Punkte durchbrechen das Muster — 2020 und 2021, als der Lockdown-Schalter umgelegt wurde und der Arbeitsmarkt nicht mehr normal funktionierte.
+          ko: >
+            미국에서는 25년 동안 그랬습니다. 파란 점 무리는 깔끔한 우하향 기울기에 바짝 붙어 있습니다. 2010년대에는 2% 이상의 성장이 해마다 실업을 갉아먹었고, 경제가 성장한 해에는 어김없이 실업률이 내려갔습니다. 이 패턴을 깨는 두 점은 2020년과 2021년으로, 봉쇄 스위치가 켜지면서 노동시장이 정상적으로 돌아가지 않던 때입니다.
+          pl: >
+            W USA tak, od 25 lat. Niebieska chmura punktów trzyma się wyraźnej linii opadającej: w latach 2010–2019 wzrost na poziomie 2% lub wyższym rok po roku przegryzał się przez bezrobocie, a stopa bezrobocia spadała w każdym roku, w którym gospodarka rosła. Dwa punkty wyłamujące się ze schematu to lata 2020 i 2021, kiedy przełączono wajchę na lockdown i rynek pracy przestał normalnie działać.
+          pt-br: >
+            Nos EUA, sim, há 25 anos. A nuvem azul abraça uma inclinação descendente bem definida: nos anos 2010, um crescimento de 2% ou mais foi devorando o desemprego ano após ano, e a taxa de desemprego caiu em todos os anos em que a economia cresceu. Os dois pontos que fogem do padrão são 2020 e 2021, quando a chave do lockdown foi acionada e o mercado de trabalho parou de funcionar normalmente.
+          pt-pt: >
+            Nos EUA, sim, há 25 anos. A nuvem azul acompanha de perto uma descida bem definida: na década de 2010, um crescimento de 2% ou mais foi roendo o desemprego ano após ano, e a taxa de desemprego caiu em todos os anos em que a economia cresceu. Os dois pontos que quebram o padrão são 2020 e 2021, quando se carregou no interruptor do confinamento e o mercado de trabalho deixou de funcionar normalmente.
         confidence: 9
         reference:
           - docs/3-macro-economics/02-okuns-law/en.md
@@ -37,6 +53,10 @@ data:
           es: ¿Qué significa exactamente que «el desempleo sube aproximadamente la mitad»?
           ja: 「失業率は約半分の速さで上がる」とはどういう意味か？
           de: Was bedeutet „die Arbeitslosigkeit steigt etwa halb so stark" genau?
+          ko: "\"실업률은 대략 절반만큼 오른다\"는 말은 정확히 무슨 뜻입니까?"
+          pl: Co właściwie znaczy, że „bezrobocie rośnie mniej więcej o połowę tej różnicy”?
+          pt-br: O que quer dizer, afinal, que o "desemprego sobe mais ou menos a metade disso"?
+          pt-pt: O que significa, afinal, “o desemprego sobe cerca de metade”?
         answer:
           en: >
             It is a rule of thumb about the gap between actual growth and normal growth. If the economy grows 2% less than it normally would, unemployment tends to rise by roughly 1 percentage point instead of by 2%. It is a rough average relationship, not a formula that predicts every single year.
@@ -48,6 +68,14 @@ data:
             実際の成長と通常の成長との差についての経験則である。平常より 2% 少ない成長だと、失業率は 2 ポイントではなく約 1 ポイント上昇しがちだ。的平均的な関係であって、毎年を当てる公式ではない。
           de: >
             Es eine Faustregel für die Lücke zwischen tatsächlichem und normalem Wachstum. Wächst die Wirtschaft um 2% weniger als üblich, steigt die Arbeitslosigkeit tendenziell um rund einen Prozentpunkt statt um zwei. Eine grobe Durchschnittsbeziehung, keine Formel, die jedes Jahr vorhersagt.
+          ko: >
+            실제 성장률과 평상시 성장률의 격차에 관한 경험칙입니다. 경제가 평상시보다 2% 덜 성장하면 실업률은 2%가 아니라 대략 1%포인트 오르는 경향이 있다는 뜻입니다. 대강의 평균적인 관계일 뿐, 해마다 결과를 맞히는 공식은 아닙니다.
+          pl: >
+            To praktyczna reguła dotycząca luki między faktycznym a normalnym wzrostem. Jeśli gospodarka rośnie o 2% wolniej niż zwykle, bezrobocie zazwyczaj zwiększa się o mniej więcej 1 punkt procentowy, a nie o 2. To zgrubna, uśredniona zależność, a nie wzór, który przewidzi każdy pojedynczy rok.
+          pt-br: >
+            É uma regra de bolso sobre a diferença entre o crescimento efetivo e o crescimento normal. Se a economia cresce 2% menos do que cresceria normalmente, o desemprego tende a subir cerca de 1 ponto percentual, e não 2%. É uma relação média aproximada, não uma fórmula que preveja cada ano.
+          pt-pt: >
+            É uma regra prática sobre a distância entre o crescimento efetivo e o crescimento normal. Se a economia crescer 2% menos do que cresceria normalmente, o desemprego tende a subir cerca de 1 ponto percentual, e não 2%. É uma relação média aproximada, não uma fórmula que preveja cada ano em particular.
         confidence: 8
         reference:
           - docs/3-macro-economics/02-okuns-law/en.md
@@ -59,6 +87,10 @@ data:
           es: ¿Por qué China rompe el patrón?
           ja: なぜ中国はパターンを崩すのか？
           de: Warum bricht China das Muster?
+          ko: 중국은 왜 이 패턴에서 벗어납니까?
+          pl: Dlaczego Chiny łamią ten schemat?
+          pt-br: Por que a China foge do padrão?
+          pt-pt: Porque é que a China foge ao padrão?
         answer:
           en: >
             Because growth stops turning into headcount. China's cloud sits up and to the right: in 2001, 6.75% growth still came with unemployment falling 0.07 points, but by 2004 the same economy needed 8.45% growth just to keep unemployment flat. A country in structural transition keeps hiring from a shrinking, ageing workforce, so each point of growth buys fewer jobs.
@@ -70,6 +102,14 @@ data:
             成長が人头に換算されなくなったためである。中国の点塊は右上にある。2001 年なら 6.75% の成長でも失業率は 0.07 ポイント下がっていたが、2004 年には同じ経済が失業率横ばいにするのに 8.45% の成長を必要とした。構造転換期の国は老齢化し減り続ける労働力から採用するため、成長 1 点当たり買う仕事は逆に減る。
           de: >
             Weil Wachstum nicht mehr in Arbeitsplätze übersetzt wird. Chinas Wolke liegt oben und rechts: 2001 senkte ein Wachstum von 6,75% die Arbeitslosigkeit noch um 0,07 Punkte, doch 2004 brauchte dieselbe Wirtschaft 8,45% Wachstum, nur um sie stabil zu halten. Ein Land im Strukturwandel rekrutiert aus einer schrumpfenden, alternden Erwerbsbevölkerung — deshalb kauft jeder Punkt Wachstum weniger Jobs.
+          ko: >
+            성장이 더 이상 일자리 머릿수로 바뀌지 않기 때문입니다. 중국의 점 무리는 오른쪽 위에 자리 잡고 있습니다. 2001년에는 6.75% 성장에도 실업률이 0.07포인트 내려갔지만, 2004년에는 같은 경제가 실업률을 제자리에 묶어 두는 데만 8.45% 성장이 필요했습니다. 구조 전환기에 있는 나라는 줄어들고 고령화하는 노동력 안에서 계속 사람을 뽑기 때문에, 성장 1포인트가 사들이는 일자리가 점점 줄어듭니다.
+          pl: >
+            Bo wzrost przestaje się tam przekładać na liczbę etatów. Chińska chmura leży wyżej i bardziej na prawo: w 2001 roku przy wzroście 6,75% bezrobocie jeszcze spadało o 0,07 punktu, ale w 2004 roku ta sama gospodarka potrzebowała już wzrostu 8,45%, żeby tylko utrzymać bezrobocie w miejscu. Kraj w trakcie przemian strukturalnych rekrutuje z kurczącej się i starzejącej siły roboczej, więc każdy punkt wzrostu „kupuje” mniej miejsc pracy.
+          pt-br: >
+            Porque o crescimento deixa de se traduzir em gente empregada. A nuvem da China fica no alto e à direita: em 2001, um crescimento de 6,75% ainda veio acompanhado de uma queda de 0,07 ponto no desemprego, mas em 2004 a mesma economia já precisava crescer 8,45% só para o desemprego não sair do lugar. Um país em transição estrutural continua contratando de uma força de trabalho que encolhe e envelhece, de modo que cada ponto de crescimento rende menos vagas.
+          pt-pt: >
+            Porque o crescimento deixa de se traduzir em postos de trabalho. A nuvem da China fica mais acima e mais à direita: em 2001, um crescimento de 6,75% ainda vinha acompanhado de uma descida do desemprego de 0,07 pontos, mas em 2004 a mesma economia já precisava de crescer 8,45% só para manter o desemprego estável. Um país em transição estrutural continua a contratar a partir de uma população ativa cada vez menor e mais envelhecida, pelo que cada ponto de crescimento compra menos empregos.
         confidence: 8
         reference:
           - docs/3-macro-economics/02-okuns-law/en.md
@@ -81,6 +121,10 @@ data:
           es: ¿Por qué la línea de la zona euro es más plana?
           ja: ユーロ圏のラインなぜ緩やかなのか？
           de: Warum ist die Linie der Eurozone flacher?
+          ko: 유로존의 선은 왜 더 완만합니까?
+          pl: Dlaczego linia dla strefy euro jest bardziej płaska?
+          pt-br: Por que a linha da zona do euro é mais achatada?
+          pt-pt: Porque é que a linha da área do euro é mais plana?
         answer:
           en: >
             Rigid labour markets cushion the link. In Europe it is harder to fire someone and easier to keep them on short-time work schemes, so firms absorb a slowdown by shortening hours rather than by cutting heads. That means unemployment moves less for a given change in growth, and the same growth shock leaves the unemployment rate where it started.
@@ -92,6 +136,14 @@ data:
             硬直的な労働市場が緩衝材になる。欧米では首を切るのが難しく、短時間勤務で据え置くのが容易なので、企業は減速时労働時間の削減で吸収し、人員削減は控える。结果として同じ成長変化でも失業率の反応は小さく、ショックが過ぎても失業率はほぼ元の位置に戻る。
           de: >
             Starre Arbeitsmärkte puffern den Zusammenhang. In Europa ist es schwerer, jemanden zu entlassen, und leichter, ihn in Kurzarbeit zu halten — Firmen fangen eine Abschwächung also durch kürzere Arbeitszeiten statt durch Stellenabbau auf. Deshalb bewegt sich die Arbeitslosigkeit bei gleicher Wachstumsänderung weniger, und ein Schock lässt die Quote im Wesentlichen dort, wo sie war.
+          ko: >
+            경직된 노동시장이 둘 사이의 연결에 완충 작용을 하기 때문입니다. 유럽에서는 해고가 더 어렵고 조업단축 제도로 고용을 유지하기가 더 쉬워서, 기업은 경기 둔화를 감원이 아니라 근로시간 단축으로 흡수합니다. 그래서 성장률이 똑같이 변해도 실업률은 덜 움직이고, 성장 충격이 와도 실업률은 출발한 자리에 머뭅니다.
+          pl: >
+            Sztywne rynki pracy amortyzują tę zależność. W Europie trudniej kogoś zwolnić, a łatwiej zatrzymać go w programie skróconego czasu pracy, więc firmy przeczekują spowolnienie, tnąc godziny, a nie etaty. W efekcie bezrobocie słabiej reaguje na daną zmianę wzrostu, a ten sam wstrząs w gospodarce potrafi zostawić stopę bezrobocia tam, gdzie była.
+          pt-br: >
+            A rigidez do mercado de trabalho amortece a relação. Na Europa, é mais difícil demitir e mais fácil manter o funcionário em regimes de jornada reduzida, então as empresas absorvem uma desaceleração cortando horas em vez de cabeças. Isso significa que o desemprego se mexe menos para uma dada variação do crescimento, e o mesmo choque de crescimento deixa a taxa de desemprego onde estava.
+          pt-pt: >
+            A rigidez dos mercados de trabalho amortece a ligação. Na Europa é mais difícil despedir e mais fácil manter os trabalhadores em regimes de redução do horário, como o lay-off, pelo que as empresas absorvem um abrandamento cortando horas em vez de cabeças. Isso significa que o desemprego se mexe menos para uma mesma variação do crescimento, e o mesmo choque no crescimento deixa a taxa de desemprego onde estava.
         confidence: 8
         reference:
           - docs/3-macro-economics/02-okuns-law/en.md
@@ -103,6 +155,10 @@ data:
           es: ¿Cómo se lee este gráfico?
           ja: この図は要怎么読む？
           de: Wie liest man dieses Diagramm?
+          ko: 이 차트는 어떻게 읽습니까?
+          pl: Jak czytać ten wykres?
+          pt-br: Como leio este gráfico?
+          pt-pt: Como é que leio este gráfico?
         answer:
           en: >
             Each point is one year: x is real GDP growth that year, y is how much the unemployment rate changed from the year before, in percentage points. So a point to the lower right means growth was high and joblessness shrank; a point to the upper left means growth was weak and joblessness grew. The cloud around that line is what tells you how tight the relationship is.
@@ -114,6 +170,14 @@ data:
             1 点が 1 年を表す。x はその年の実質 GDP 成長、y は前年に比べ失業率が何ポイント動いたか。右下なら成長が高く失業が減った点、左上なら成長が弱く失業が増えた点。その直線の周りの点塊が、関係の強さを示している。
           de: >
             Jeder Punkt ist ein Jahr: x ist das reale BIP-Wachstum, y die Veränderung der Arbeitslosenquote gegenüber dem Vorjahr in Prozentpunkten. Ein Punkt rechts unten bedeutet hohes Wachstum und weniger Arbeitslosigkeit; links oben schwaches Wachstum und mehr Arbeitslosigkeit. Die Wolke um die Linie zeigt, wie eng der Zusammenhang ist.
+          ko: >
+            점 하나가 한 해입니다. x축은 그해의 실질 GDP 성장률이고, y축은 실업률이 전년보다 얼마나 변했는지를 %포인트로 나타낸 것입니다. 따라서 오른쪽 아래의 점은 성장률이 높고 실업이 줄었다는 뜻이고, 왼쪽 위의 점은 성장이 부진하고 실업이 늘었다는 뜻입니다. 선 주위에 점들이 얼마나 모여 있는지가 관계가 얼마나 긴밀한지를 말해 줍니다.
+          pl: >
+            Każdy punkt to jeden rok: na osi x jest realny wzrost PKB w tym roku, na osi y to, o ile zmieniła się stopa bezrobocia względem roku poprzedniego, w punktach procentowych. Punkt na dole po prawej oznacza więc wysoki wzrost i kurczące się bezrobocie, a punkt na górze po lewej słaby wzrost i bezrobocie w górę. To, jak bardzo chmura rozprasza się wokół linii, mówi, jak ścisła jest ta zależność.
+          pt-br: >
+            Cada ponto é um ano: x é o crescimento do PIB real naquele ano, y é quanto a taxa de desemprego mudou em relação ao ano anterior, em pontos percentuais. Assim, um ponto embaixo à direita significa que o crescimento foi alto e o desemprego encolheu; um ponto no alto à esquerda significa que o crescimento foi fraco e o desemprego aumentou. É a nuvem em torno da linha que mostra quão estreita é a relação.
+          pt-pt: >
+            Cada ponto é um ano: x é o crescimento do PIB real nesse ano, y é quanto a taxa de desemprego variou face ao ano anterior, em pontos percentuais. Assim, um ponto em baixo à direita significa que o crescimento foi elevado e o desemprego encolheu; um ponto em cima à esquerda significa que o crescimento foi fraco e o desemprego aumentou. É a nuvem em torno dessa linha que te diz quão estreita é a relação.
         confidence: 9
         reference:
           - docs/3-macro-economics/02-okuns-law/en.md

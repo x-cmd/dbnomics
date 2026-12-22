@@ -8,7 +8,7 @@ https://x-cmd.com/draw/echarts?d=%7B%22title%22%3A%7B%22text%22%3A%22G20%20%C2%B
 
 <a href="https://x-cmd.com/draw/explore/echarts?d=%7B%22title%22%3A%7B%22text%22%3A%22G20%20%C2%B7%20PIB%20nominal%202025%20%28bilh%C3%B5es%20de%20USD%29%22%2C%22left%22%3A%22center%22%2C%22top%22%3A8%2C%22textStyle%22%3A%7B%22color%22%3A%22%231F2421%22%2C%22fontSize%22%3A15%2C%22fontWeight%22%3A600%7D%7D%2C%22color%22%3A%5B%22%232563eb%22%5D%2C%22xAxis%22%3A%7B%22data%22%3A%5B%22EUA%22%2C%22China%22%2C%22Alemanha%22%2C%22Jap%C3%A3o%22%2C%22India%22%2C%22Reino%20Unido%22%2C%22Fran%C3%A7a%22%2C%22It%C3%A1lia%22%2C%22Canad%C3%A1%22%2C%22Brasil%22%2C%22R%C3%BAssia%22%2C%22Coreia%22%2C%22Australia%22%2C%22M%C3%A9xico%22%2C%22Indonesia%22%2C%22Turquia%22%2C%22Ar%C3%A1bia%20Saudita%22%2C%22%C3%81frica%20do%20Sul%22%5D%2C%22axisLabel%22%3A%7B%22interval%22%3A0%2C%22rotate%22%3A90%2C%22color%22%3A%22%23646D68%22%7D%2C%22axisTick%22%3A%7B%22show%22%3Afalse%7D%2C%22axisLine%22%3A%7B%22lineStyle%22%3A%7B%22color%22%3A%22%23E6E2DC%22%7D%7D%2C%22splitLine%22%3A%7B%22show%22%3Afalse%7D%7D%2C%22yAxis%22%3A%7B%22name%22%3A%22bilh%C3%B5es%20de%20USD%22%2C%22axisLabel%22%3A%7B%22color%22%3A%22%23646D68%22%7D%2C%22axisTick%22%3A%7B%22show%22%3Afalse%7D%2C%22axisLine%22%3A%7B%22show%22%3Afalse%7D%2C%22splitLine%22%3A%7B%22lineStyle%22%3A%7B%22color%22%3A%22%23E6E2DC%22%2C%22type%22%3A%22dashed%22%7D%7D%2C%22nameTextStyle%22%3A%7B%22color%22%3A%22%23646D68%22%7D%7D%2C%22series%22%3A%5B%7B%22type%22%3A%22bar%22%2C%22data%22%3A%5B30337.2%2C19534.9%2C4921.6%2C4389.3%2C4271.9%2C3730.3%2C3283.4%2C2459.6%2C2330.3%2C2307.2%2C2195.7%2C1947.1%2C1881.1%2C1817.8%2C1492.6%2C1455.4%2C1136.6%2C418.0%5D%7D%5D%2C%22backgroundColor%22%3A%22%23FAF8F5%22%2C%22animation%22%3Afalse%2C%22textStyle%22%3A%7B%22color%22%3A%22%231F2421%22%2C%22fontFamily%22%3A%22%27PingFang%20SC%27%2C%27Microsoft%20YaHei%27%2C%27Noto%20Sans%20CJK%20SC%27%2Csans-serif%22%7D%2C%22graphic%22%3A%5B%7B%22type%22%3A%22text%22%2C%22left%22%3A12%2C%22bottom%22%3A8%2C%22style%22%3A%7B%22text%22%3A%22Fonte%3A%20DBnomics%22%2C%22fill%22%3A%22%238C857B%22%2C%22fontSize%22%3A11%7D%7D%5D%7D&w=560&h=320"><img src="https://x-cmd.com/draw/echarts?d=%7B%22title%22%3A%7B%22text%22%3A%22G20%20%C2%B7%20PIB%20nominal%202025%20%28bilh%C3%B5es%20de%20USD%29%22%2C%22left%22%3A%22center%22%2C%22top%22%3A8%2C%22textStyle%22%3A%7B%22color%22%3A%22%231F2421%22%2C%22fontSize%22%3A15%2C%22fontWeight%22%3A600%7D%7D%2C%22color%22%3A%5B%22%232563eb%22%5D%2C%22xAxis%22%3A%7B%22data%22%3A%5B%22EUA%22%2C%22China%22%2C%22Alemanha%22%2C%22Jap%C3%A3o%22%2C%22India%22%2C%22Reino%20Unido%22%2C%22Fran%C3%A7a%22%2C%22It%C3%A1lia%22%2C%22Canad%C3%A1%22%2C%22Brasil%22%2C%22R%C3%BAssia%22%2C%22Coreia%22%2C%22Australia%22%2C%22M%C3%A9xico%22%2C%22Indonesia%22%2C%22Turquia%22%2C%22Ar%C3%A1bia%20Saudita%22%2C%22%C3%81frica%20do%20Sul%22%5D%2C%22axisLabel%22%3A%7B%22interval%22%3A0%2C%22rotate%22%3A90%2C%22color%22%3A%22%23646D68%22%7D%2C%22axisTick%22%3A%7B%22show%22%3Afalse%7D%2C%22axisLine%22%3A%7B%22lineStyle%22%3A%7B%22color%22%3A%22%23E6E2DC%22%7D%7D%2C%22splitLine%22%3A%7B%22show%22%3Afalse%7D%7D%2C%22yAxis%22%3A%7B%22name%22%3A%22bilh%C3%B5es%20de%20USD%22%2C%22axisLabel%22%3A%7B%22color%22%3A%22%23646D68%22%7D%2C%22axisTick%22%3A%7B%22show%22%3Afalse%7D%2C%22axisLine%22%3A%7B%22show%22%3Afalse%7D%2C%22splitLine%22%3A%7B%22lineStyle%22%3A%7B%22color%22%3A%22%23E6E2DC%22%2C%22type%22%3A%22dashed%22%7D%7D%2C%22nameTextStyle%22%3A%7B%22color%22%3A%22%23646D68%22%7D%7D%2C%22series%22%3A%5B%7B%22type%22%3A%22bar%22%2C%22data%22%3A%5B30337.2%2C19534.9%2C4921.6%2C4389.3%2C4271.9%2C3730.3%2C3283.4%2C2459.6%2C2330.3%2C2307.2%2C2195.7%2C1947.1%2C1881.1%2C1817.8%2C1492.6%2C1455.4%2C1136.6%2C418.0%5D%7D%5D%2C%22backgroundColor%22%3A%22%23FAF8F5%22%2C%22animation%22%3Afalse%2C%22textStyle%22%3A%7B%22color%22%3A%22%231F2421%22%2C%22fontFamily%22%3A%22%27PingFang%20SC%27%2C%27Microsoft%20YaHei%27%2C%27Noto%20Sans%20CJK%20SC%27%2Csans-serif%22%7D%2C%22graphic%22%3A%5B%7B%22type%22%3A%22text%22%2C%22left%22%3A12%2C%22bottom%22%3A8%2C%22style%22%3A%7B%22text%22%3A%22Fonte%3A%20DBnomics%22%2C%22fill%22%3A%22%238C857B%22%2C%22fontSize%22%3A11%7D%7D%5D%7D&w=560&h=320" width="760" alt="gdp_g20"></a>
 
-O G20 é o clube das maiores economias do mundo — dezenove países (EUA, China, Alemanha, Japão, Índia, Reino Unido, França, Itália, Brasil, Rússia, Coreia, Canadá, Austrália, México, Indonésia, Turquia, Arábia Saudita, África do Sul, Argentina) mais a UE e a União Africana. É um fórum de cooperação, não um mercado nem um órgão de votação. Ordene-os pelo PIB deste ano e aparece um penhasco: Estados Unidos e China juntos chegam perto de metade do clube, e depois o terceiro lugar, a Alemanha, chega com menos que um sexto do tamanho do líder. Médias são para quem vende meias.
+O G20 é o clube das maiores economias do mundo — dezenove países (EUA, China, Alemanha, Japão, Índia, Reino Unido, França, Itália, Brasil, Rússia, Coreia, Canadá, Austrália, México, Indonésia, Turquia, Arábia Saudita, África do Sul, Argentina) mais a UE e a União Africana. É um fórum de cooperação, não um mercado nem um órgão de votação. Ordene-os pelo PIB deste ano e aparece um penhasco: Estados Unidos e China juntos chegam perto de metade do clube, e depois o terceiro lugar, a Alemanha, chega com menos de um sexto do tamanho do líder. Médias são para quem vende médias.
 
 ```text
 https://x-cmd.com/draw/echarts?d=%7B%22title%22%3A%7B%22text%22%3A%22Top%2010%20do%20PIB%202025%20%C2%B7%20nominal%20vs.%20PPA%20%28bilh%C3%B5es%20de%20USD%29%22%2C%22left%22%3A%22center%22%2C%22top%22%3A8%2C%22textStyle%22%3A%7B%22color%22%3A%22%231F2421%22%2C%22fontSize%22%3A15%2C%22fontWeight%22%3A600%7D%7D%2C%22color%22%3A%5B%22%232563eb%22%2C%22%23dc2626%22%5D%2C%22xAxis%22%3A%7B%22data%22%3A%5B%22China%22%2C%22EUA%22%2C%22India%22%2C%22R%C3%BAssia%22%2C%22Jap%C3%A3o%22%2C%22Alemanha%22%2C%22Indonesia%22%2C%22Brasil%22%2C%22Fran%C3%A7a%22%2C%22Reino%20Unido%22%5D%2C%22axisLabel%22%3A%7B%22interval%22%3A0%2C%22rotate%22%3A60%2C%22color%22%3A%22%23646D68%22%7D%2C%22axisTick%22%3A%7B%22show%22%3Afalse%7D%2C%22axisLine%22%3A%7B%22lineStyle%22%3A%7B%22color%22%3A%22%23E6E2DC%22%7D%7D%2C%22splitLine%22%3A%7B%22show%22%3Afalse%7D%7D%2C%22yAxis%22%3A%7B%22name%22%3A%22bilh%C3%B5es%20de%20USD%22%2C%22axisLabel%22%3A%7B%22color%22%3A%22%23646D68%22%7D%2C%22axisTick%22%3A%7B%22show%22%3Afalse%7D%2C%22axisLine%22%3A%7B%22show%22%3Afalse%7D%2C%22splitLine%22%3A%7B%22lineStyle%22%3A%7B%22color%22%3A%22%23E6E2DC%22%2C%22type%22%3A%22dashed%22%7D%7D%2C%22nameTextStyle%22%3A%7B%22color%22%3A%22%23646D68%22%7D%7D%2C%22legend%22%3A%7B%22itemWidth%22%3A16%2C%22itemHeight%22%3A8%2C%22textStyle%22%3A%7B%22color%22%3A%22%23646D68%22%7D%7D%2C%22series%22%3A%5B%7B%22name%22%3A%22nominal%22%2C%22type%22%3A%22bar%22%2C%22data%22%3A%5B19534.9%2C30337.2%2C4271.9%2C2195.7%2C4389.3%2C4921.6%2C1492.6%2C2307.2%2C3283.4%2C3730.3%5D%7D%2C%7B%22name%22%3A%22PPA%22%2C%22type%22%3A%22bar%22%2C%22data%22%3A%5B39438.1%2C30337.2%2C17364.8%2C7129.7%2C6767.7%2C6174.7%2C4983.4%2C4890.9%2C4485.4%2C4424.7%5D%7D%5D%2C%22backgroundColor%22%3A%22%23FAF8F5%22%2C%22animation%22%3Afalse%2C%22textStyle%22%3A%7B%22color%22%3A%22%231F2421%22%2C%22fontFamily%22%3A%22%27PingFang%20SC%27%2C%27Microsoft%20YaHei%27%2C%27Noto%20Sans%20CJK%20SC%27%2Csans-serif%22%7D%2C%22graphic%22%3A%5B%7B%22type%22%3A%22text%22%2C%22left%22%3A12%2C%22bottom%22%3A8%2C%22style%22%3A%7B%22text%22%3A%22Fonte%3A%20DBnomics%22%2C%22fill%22%3A%22%238C857B%22%2C%22fontSize%22%3A11%7D%7D%5D%7D&w=560&h=320
@@ -47,24 +47,24 @@ E esta é a frase que você já deve ter ouvido: a China superou os Estados Unid
 | País | PIB nominal | PIB PPA | % do G20 |
 |---|---|---|---|
 | EUA | 30,337.2 | 30,337.2 | 33.7% |
-| China | 19,534.9 | 39,438.1 | 21.7% |
-| Alemanha | 4,921.6 | 6,174.7 | 5.5% |
-| Japão | 4,389.3 | 6,767.7 | 4.9% |
-| Índia | 4,271.9 | 17,364.8 | 4.8% |
+| China | 19.534,9 | 39.438,1 | 21,7% |
+| Alemanha | 4.921,6 | 6.174,7 | 5,5% |
+| Japão | 4.389,3 | 6.767,7 | 4,9% |
+| Índia | 4.271,9 | 17.364,8 | 4,8% |
 | Reino Unido | 3,730.3 | 4,424.7 | 4.1% |
-| França | 3,283.4 | 4,485.4 | 3.7% |
-| Itália | 2,459.6 | 3,691.2 | 2.7% |
-| Canadá | 2,330.3 | 2,692.1 | 2.6% |
-| Brazil | 2,307.2 | 4,890.9 | 2.6% |
-| Rússia | 2,195.7 | 7,129.7 | 2.4% |
-| Coreia | 1,947.1 | 3,389.4 | 2.2% |
-| Austrália | 1,881.1 | 1,973.3 | 2.1% |
-| México | 1,817.8 | 3,408.4 | 2.0% |
-| Indonésia | 1,492.6 | 4,983.4 | 1.7% |
-| Turquia | 1,455.4 | 3,614.6 | 1.6% |
-| Arábia Saudita | 1,136.6 | 2,249.6 | 1.3% |
-| África do Sul | 418.0 | 1,026.9 | 0.5% |
+| França | 3.283,4 | 4.485,4 | 3,7% |
+| Itália | 2.459,6 | 3.691,2 | 2,7% |
+| Canadá | 2.330,3 | 2.692,1 | 2,6% |
+| Brasil | 2.307,2 | 4.890,9 | 2,6% |
+| Rússia | 2.195,7 | 7.129,7 | 2,4% |
+| Coreia | 1.947,1 | 3.389,4 | 2,2% |
+| Austrália | 1.881,1 | 1.973,3 | 2,1% |
+| México | 1.817,8 | 3.408,4 | 2,0% |
+| Indonésia | 1.492,6 | 4.983,4 | 1,7% |
+| Turquia | 1.455,4 | 3.614,6 | 1,6% |
+| Arábia Saudita | 1.136,6 | 2.249,6 | 1,3% |
+| África do Sul | 418,0 | 1.026,9 | 0,5% |
 
-**Conclusão.** O tamanho é um fato; a classificação é um argumento. O número do PIB não está em disputa — o que está em disputa é com o quê você o compara. Então, quando você se deparar com uma afirmação sobre quem é maior, mais rico ou quem está ganhando, faça duas perguntas: qual régua e qual data. Com os dados de hoje, os Estados Unidos continuam sendo a maior economia a taxas de mercado, a China é a maior em poder de compra, e o G20 como um todo é mais desigual do que os seus membros gostam de admitir.
+**Conclusão.** O tamanho é um fato; a classificação é um argumento. O número do PIB não está em disputa — o que está em disputa é com o que você o compara. Então, quando você se deparar com uma afirmação sobre quem é maior, mais rico ou quem está ganhando, faça duas perguntas: qual régua e qual data. Com os dados de hoje, os Estados Unidos continuam sendo a maior economia a taxas de mercado, a China é a maior em poder de compra, e o G20 como um todo é mais desigual do que os seus membros gostam de admitir.
 
-**Dados**: FMI WEO (NGDPD / PPPGDP), 2025.
+**Dados**: FMI WEO (NGDPD / PPPGDP), 2025. **Reproduzir**: `x dbnomics align imf.us.gdp imf.cn.gdp imf.de.gdp imf.jp.gdp`

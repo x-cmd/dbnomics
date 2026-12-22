@@ -7,6 +7,10 @@ data:
       es: la curva de tipos de EE. UU.
       ja: 美国的イールドカーブ
       de: die US-Zinskurve
+      ko: 미국 수익률 곡선
+      pl: amerykańska krzywa dochodowości
+      pt-br: a curva de juros dos EUA
+      pt-pt: a curva de rendimentos dos EUA
     qa:
       - id: what-is-an-inversion
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué significa que la curva se invierta?
           ja: イールドカーブが「逆張り」になるというのはどういうこと？
           de: Was bedeutet es, wenn die Kurve invertiert?
+          ko: 곡선이 역전되면 무슨 뜻인가요?
+          pl: Co to znaczy, że krzywa się odwraca?
+          pt-br: O que significa a curva se inverter?
+          pt-pt: O que significa a inversão da curva?
         answer:
           en: >
             It means short-term rates sit above long-term rates: the 3-month Treasury yield is higher than the 10-year yield. That is an unusual arrangement — normally you get paid more for locking money up for ten years — and it says traders expect the central bank to cut soon. The chart measures it as the 10-year minus the 3-month spread; a negative number (the red bars) means inversion. In 2023 the spread was −1.42 percentage points, the deepest in the series.
@@ -26,6 +34,14 @@ data:
             短期金利が長期金利を上回ること——3 か月国債利回りが 10 年国債より高い状態。通常の契約では 10 年固定にするほうが利回りが高いので、これは異常な並びで、トレーダーが中央銀行の利下げを近いと期待しているしるしだ。グラフは「10 年物マイナス 3 か月物」の利差で示しており、マイナス（赤い棒）が逆張りを意味する。2023 年の利差は −1.42 パーセントポイントで、系列内で最も深い逆張りだった。
           de: >
             Es bedeutet, dass die Kurzfristen über den Langfristen liegen: Die 3-Monats-Rendite liegt über der 10-Jahres-Rendite. Das ist eine ungewöhnliche Anordnung — normalerweise zahlt man mehr, wenn man das Geld zehn Jahre festlegt — und sie sagt, dass Händler mit einer baldigen Zinssenkung rechnen. Die Grafik misst das als Abstand zwischen 10-Jahres- und 3-Monats-Rendite; ein negativer Wert (die roten Balken) bedeutet Inversion. 2023 lag der Abstand bei −1,42 Prozentpunkten, dem tiefsten der Reihe.
+          ko: >
+            단기금리가 장기금리보다 높다는 뜻, 즉 3개월물 국채 수익률이 10년물 수익률을 웃돈다는 뜻입니다. 이는 이례적인 모양입니다. 보통은 돈을 10년 묶어두면 더 많이 받기 때문입니다. 따라서 역전은 트레이더들이 중앙은행이 곧 금리를 내릴 것으로 예상한다는 신호입니다. 차트는 이를 10년물에서 3개월물을 뺀 스프레드로 측정하며, 음수(빨간 막대)는 역전을 뜻합니다. 2023년 스프레드는 −1.42%포인트로, 시계열에서 가장 깊은 역전이었습니다.
+          pl: >
+            To znaczy, że stopy krótkoterminowe są wyższe od długoterminowych: rentowność 3-miesięcznych papierów skarbowych przewyższa rentowność 10-letnich. To układ nietypowy – zwykle za zamrożenie pieniędzy na dziesięć lat dostaje się więcej – i mówi on, że inwestorzy spodziewają się rychłych obniżek stóp przez bank centralny. Wykres mierzy to jako spread 10-letnie minus 3-miesięczne; liczba ujemna (czerwone słupki) oznacza inwersję. W 2023 roku spread wyniósł −1,42 punktu procentowego, najgłębiej w całym szeregu.
+          pt-br: >
+            Significa que os juros de curto prazo estão acima dos de longo prazo: o rendimento do título do Tesouro de 3 meses é maior que o de 10 anos. É um arranjo incomum, pois normalmente você ganha mais para deixar o dinheiro preso por dez anos, e indica que os operadores esperam que o banco central corte os juros em breve. O gráfico mede isso pelo spread entre 10 anos e 3 meses; um número negativo (as barras vermelhas) significa inversão. Em 2023, o spread foi de −1,42 ponto percentual, o mais profundo da série.
+          pt-pt: >
+            Significa que as taxas de curto prazo estão acima das de longo prazo: a yield das obrigações do Tesouro a 3 meses é mais alta do que a das obrigações a 10 anos. É uma situação invulgar — normalmente, recebes mais por imobilizar o dinheiro durante dez anos — e indica que os investidores esperam que o banco central corte as taxas em breve. O gráfico mede-a através do spread entre os 10 anos e os 3 meses; um número negativo (as barras vermelhas) significa inversão. Em 2023, o spread foi de −1,42 pontos percentuais, o mais fundo da série.
         confidence: 10
         reference:
           - docs/5-us-casestudy/02-us-yield-curve/en.md
@@ -38,6 +54,10 @@ data:
           es: La curva se invirtió en 2023–24 pero no vino ninguna recesión. ¿Se rompió la señal?
           ja: 2023–24 年に逆張りになったのに不況は来なかった。シグナルは壊れたのか？
           de: Die Kurve invertierte 2023–24, aber es kam keine Rezession. Ist das Signal kaputt?
+          ko: 2023~24년에 곡선이 역전됐지만 경기침체는 오지 않았습니다. 신호가 고장 난 걸까요?
+          pl: Krzywa odwróciła się w latach 2023–24, a recesji nie było. Czy sygnał się zepsuł?
+          pt-br: A curva se inverteu em 2023–24, mas a recessão não veio. O sinal quebrou?
+          pt-pt: A curva inverteu-se em 2023–24, mas não veio nenhuma recessão. O sinal avariou?
         answer:
           en: >
             The page's answer is that the predictor is not broken, the clock just ran slower. Two things are usually missed: the lead time between inversion and recession is 6–24 months, so the 2023–24 inversion was still inside its window, and this time AI capital spending kept growth alive. Fiscal policy — the structural deficit that never goes away — plus AI investment slowed the countdown rather than stopping it.
@@ -49,6 +69,14 @@ data:
             このページの判断は、予知計が壊れたのではなく時計が遅く流れただけだというものである。見落とされがちなのが 2 つある。逆張りと不況との先行時間は 6–24 か月であり、2023–24 年の逆張りはまだその窓の中にあった；另外、今回は AI の設備投資が成長を維持した。財政政策（消えない構造的赤字）に AI 投資が加わり、カウントダウンを止めたのではなく遅らせただけだ。
           de: >
             Die Antwort der Seite: Der Indikator ist nicht kaputt, die Uhr ging nur langsamer. Zwei Dinge werden üblicherweise übersehen: Die Vorlaufzeit zwischen Inversion und Rezession beträgt 6–24 Monate, die Inversion von 2023–24 lag also noch innerhalb ihres Fensters, und diesmal hielt KI-Investitionsausgabe das Wachstum am Leben. Fiskalpolitik — das strukturelle Defizit, das nie verschwindet — plus KI-Investition verlangsamten den Countdown, statt ihn zu stoppen.
+          ko: >
+            이 페이지의 답은 예측 지표가 고장 난 것이 아니라 시계가 느리게 갔을 뿐이라는 것입니다. 흔히 놓치는 점이 두 가지 있습니다. 역전에서 침체까지의 시차는 6~24개월이어서 2023~24년의 역전은 아직 유효 기간 안에 있었고, 이번에는 AI 설비투자가 성장을 떠받쳤습니다. 재정정책(좀처럼 사라지지 않는 구조적 적자)과 AI 투자가 카운트다운을 멈춘 것이 아니라 늦춘 것입니다.
+          pl: >
+            Odpowiedź tej strony brzmi: prognosta się nie zepsuł, tylko zegar chodził wolniej. Zwykle umykają dwie rzeczy: od inwersji do recesji mija od 6 do 24 miesięcy, więc inwersja z lat 2023–24 wciąż mieściła się w swoim oknie, a tym razem nakłady inwestycyjne na AI podtrzymały wzrost. Polityka fiskalna – deficyt strukturalny, który nigdy nie znika – wraz z inwestycjami w AI spowolniły odliczanie, ale go nie zatrzymały.
+          pt-br: >
+            A resposta da página é que o indicador não quebrou, o relógio só andou mais devagar. Duas coisas costumam passar batidas: o intervalo entre a inversão e a recessão é de 6 a 24 meses, de modo que a inversão de 2023–24 ainda estava dentro do prazo, e desta vez o investimento em IA manteve o crescimento vivo. A política fiscal (o déficit estrutural que nunca vai embora) somada ao investimento em IA desacelerou a contagem regressiva em vez de interrompê-la.
+          pt-pt: >
+            A resposta desta página é que o indicador não está avariado, o relógio é que andou mais devagar. Costumam escapar duas coisas: o intervalo entre a inversão e a recessão é de 6–24 meses, pelo que a inversão de 2023–24 ainda estava dentro do prazo, e desta vez o investimento em IA manteve o crescimento vivo. A política orçamental — o défice estrutural que nunca desaparece —, juntamente com o investimento em IA, abrandou a contagem decrescente em vez de a parar.
         confidence: 9
         reference:
           - docs/5-us-casestudy/02-us-yield-curve/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué inversiones anticiparon de verdad una recesión?
           ja: 逆張りのうち、実際に不況を予知したのはどれ？
           de: Welche Inversionen kündigten tatsächlich eine Rezession an?
+          ko: 역전 가운데 실제로 의미가 있었던 것은 어느 것인가요?
+          pl: Które inwersje naprawdę miały znaczenie?
+          pt-br: Quais inversões realmente importaram?
+          pt-pt: Quais foram as inversões que realmente contaram?
         answer:
           en: >
             Three since 1995, and each was followed by trouble: 2000 (the dot-com bust), 2006–07 (the financial crisis), and 2019 (before the pandemic). In the spread chart the red bars fall in 2000, 2006, 2022 and 2023, the two most recent being the deepest at −0.74 and −1.42 percentage points; 2024 sits at exactly 0.00 and 2025 at +0.46 as the curve re-steepened. Over 60 years every US recession was preceded by an inversion, with no false positives.
@@ -72,6 +104,14 @@ data:
             1995 年以降で 3 回あり、いずれも実際のあとに続いた。2000 年（ドットコムバブルの崩壊）、2006–07 年（金融危機）、2019 年（パンデミ前）だ。利差グラフの赤い棒は 2000、2006、2022、2023 年にあり、直近の 2 つが最も深く、それぞれ −0.74 と −1.42 パーセントポイントだった。2024 年はちょうど 0.00、2025 年は +0.46 で逆張りが解消された。60 年間、アメリカの不況はすべて逆張りに先導され、偽陽性例は一つもない。
           de: >
             Drei seit 1995, und jedes Mal folgten Probleme: 2000 (Dotcom-Crash), 2006–07 (die Finanzkrise) und 2019 (vor der Pandemie). Im Spread-Diagramm liegen die roten Balken in 2000, 2006, 2022 und 2023; die beiden jüngsten und tiefsten sind mit −0,74 und −1,42 Prozentpunkten die markantesten. 2024 liegt bei exakt 0,00 und 2025 bei +0,46, die Kurve steigt wieder. In 60 Jahren ging jeder US-Rezession eine Inversion voraus, ohne Fehlsignale.
+          ko: >
+            1995년 이후 세 번이며, 매번 뒤에 탈이 났습니다. 2000년(닷컴 버블 붕괴), 2006~07년(금융위기), 2019년(팬데믹 직전)입니다. 스프레드 차트에서 빨간 막대는 2000년, 2006년, 2022년, 2023년에 나타나는데, 가장 최근의 두 해가 −0.74, −1.42%포인트로 가장 깊습니다. 곡선이 다시 가팔라지면서 2024년은 정확히 0.00, 2025년은 +0.46입니다. 지난 60년간 미국의 모든 경기침체에는 역전이 선행했고, 거짓 신호(false positive)는 없었습니다.
+          pl: >
+            Trzy od 1995 roku i po każdej przyszły kłopoty: 2000 (pęknięcie bańki internetowej), 2006–07 (kryzys finansowy) i 2019 (przed pandemią). Na wykresie spreadu czerwone słupki przypadają na lata 2000, 2006, 2022 i 2023, przy czym dwa ostatnie są najgłębsze: −0,74 i −1,42 punktu procentowego; w 2024 roku jest równo 0,00, a w 2025 +0,46, gdy krzywa ponownie się wystromiła. Przez 60 lat każdą recesję w USA poprzedzała inwersja, bez ani jednego fałszywego alarmu.
+          pt-br: >
+            Três desde 1995, e todas seguidas de problemas: 2000 (o estouro da bolha pontocom), 2006–07 (a crise financeira) e 2019 (antes da pandemia). No gráfico do spread, as barras vermelhas aparecem em 2000, 2006, 2022 e 2023, sendo as duas mais recentes as mais profundas, com −0,74 e −1,42 ponto percentual; 2024 fica exatamente em 0,00 e 2025 em +0,46, com a curva voltando a se inclinar. Ao longo de 60 anos, toda recessão nos EUA foi precedida por uma inversão, sem nenhum falso positivo.
+          pt-pt: >
+            Três desde 1995, e a todas se seguiram problemas: 2000 (o rebentar da bolha das dot-com), 2006–07 (a crise financeira) e 2019 (antes da pandemia). No gráfico do spread, as barras vermelhas surgem em 2000, 2006, 2022 e 2023, sendo as duas mais recentes as mais fundas, com −0,74 e −1,42 pontos percentuais; 2024 fica em exatamente 0,00 e 2025 em +0,46, com a curva a ganhar de novo inclinação. Ao longo de 60 anos, todas as recessões nos EUA foram precedidas por uma inversão, sem falsos positivos.
         confidence: 9
         reference:
           - docs/5-us-casestudy/02-us-yield-curve/en.md
@@ -84,6 +124,10 @@ data:
           es: El gráfico solo muestra instantáneas de fin de año. ¿Se está ocultando algo?
           ja: グラフは年末のスナップショットだけ。何かを見落としているのではないか？
           de: Die Grafik zeigt nur Jahresendstände. Wird etwas verdeckt?
+          ko: 차트는 연말 시점의 값만 보여줍니다. 그 때문에 가려지는 것은 없나요?
+          pl: Wykres pokazuje tylko stan na koniec roku. Czy coś przez to umyka?
+          pt-br: O gráfico só mostra fotografias de fim de ano. Isso esconde alguma coisa?
+          pt-pt: O gráfico só mostra valores de fim de ano. Isso esconde alguma coisa?
         answer:
           en: >
             Yes, quite a lot. Every point is the last trading day of the year, so the chart cannot show an inversion that lasted only a few months and healed before December 31. The 2022–23 episode is the clearest case: on a year-end basis 2022 reads −0.74 and 2023 reads −1.42, but the curve was inverted for much of 2023 and into early 2024, and the red bars therefore mark the years the inversion touched rather than the whole episode. The same applies to the level chart: a rate that spiked in the middle of a year and fell back by December leaves only its year-end value behind.
@@ -95,6 +139,14 @@ data:
             かなりある。各点はすべてその年の最後の営業日なので、数か月しか続かず 12 月 31 日前に解消した逆張りは図に出ない。2022–23 年の局面が典型的な例だ——年末ベースでは 2022 年が −0.74、2023 年が −1.42 と出るが、実際には 2023 年の長いあいだと 2024 年初めにも逆張りだった。つまり赤い棒は「逆張りが及んだ年」を示すのであって、局面全体ではない。金利水準のグラフも同様で、年の途中で上昇し年末には戻った金利は、年末の値しか残らない。
           de: >
             Ja,quiteviel. Jeder Punkt ist der letzte Handelstag des Jahres, die Grafik kann also eine Inversion nicht zeigen, die nur wenige Monate anhielt und sich vor dem 31. Dezember wieder auflöste. Das Geschehen von 2022–23 ist der deutlichste Fall: Auf Jahresendbasis liest man für 2022 −0,74 und für 2023 −1,42, die Kurve war aber einen großen Teil von 2023 und noch einmal Anfang 2024 invertiert. Die roten Balken markieren also die Jahre, die die Inversion berührte, nicht das ganze Geschehen. Für die Zinsniveaugrafik gilt dasselbe: Ein Zins, der zur Jahresmitte hochschnellte und bis Dezember zurückfiel, hinterlässt nur seinen Jahresendwert.
+          ko: >
+            있습니다. 그것도 꽤 많습니다. 모든 점은 그해 마지막 거래일의 값이므로, 몇 달만 이어지다가 12월 31일 전에 해소된 역전은 차트에 나타날 수 없습니다. 2022~23년이 가장 분명한 사례입니다. 연말 기준으로는 2022년이 −0.74, 2023년이 −1.42이지만, 곡선은 2023년 상당 기간과 2024년 초까지 역전돼 있었습니다. 따라서 빨간 막대는 역전 국면 전체가 아니라 역전이 걸쳐 있던 해를 표시합니다. 금리 수준 차트도 마찬가지입니다. 연중에 급등했다가 12월까지 되내린 금리는 연말 값만 남깁니다.
+          pl: >
+            Tak, całkiem sporo. Każdy punkt to ostatni dzień sesyjny w roku, więc wykres nie pokaże inwersji, która trwała tylko kilka miesięcy i zniknęła przed 31 grudnia. Najlepiej widać to na przykładzie lat 2022–23: na koniec roku 2022 pokazuje −0,74, a 2023 −1,42, ale krzywa była odwrócona przez dużą część 2023 roku i na początku 2024, więc czerwone słupki zaznaczają lata, o które inwersja zahaczyła, a nie cały epizod. To samo dotyczy wykresu poziomów: stopa, która wystrzeliła w środku roku i opadła przed grudniem, zostawia po sobie tylko wartość z końca roku.
+          pt-br: >
+            Sim, bastante. Cada ponto é o último pregão do ano, então o gráfico não consegue mostrar uma inversão que durou só alguns meses e se desfez antes de 31 de dezembro. O episódio de 2022–23 é o caso mais claro: pelo critério de fim de ano, 2022 marca −0,74 e 2023 marca −1,42, mas a curva ficou invertida durante boa parte de 2023 e até o início de 2024, de modo que as barras vermelhas indicam os anos que a inversão tocou, e não o episódio inteiro. O mesmo vale para o gráfico de níveis: uma taxa que disparou no meio do ano e recuou até dezembro deixa registrado apenas o valor do fim do ano.
+          pt-pt: >
+            Sim, bastante. Cada ponto corresponde ao último dia de negociação do ano, pelo que o gráfico não consegue mostrar uma inversão que tenha durado apenas alguns meses e desaparecido antes de 31 de dezembro. O episódio de 2022–23 é o caso mais claro: em valores de fim de ano, 2022 marca −0,74 e 2023 marca −1,42, mas a curva esteve invertida durante grande parte de 2023 e até ao início de 2024, pelo que as barras vermelhas assinalam os anos em que a inversão tocou e não o episódio completo. O mesmo se aplica ao gráfico de níveis: uma taxa que tenha disparado a meio do ano e recuado até dezembro deixa apenas o seu valor de fim de ano.
         confidence: 8
         reference:
           - docs/5-us-casestudy/02-us-yield-curve/en.md
@@ -107,6 +159,10 @@ data:
           es: '¿Qué significa una inversión para la gente normal: mi hipoteca, mis ahorros, mi trabajo?'
           ja: 逆張りは一般人に何をもたらすか——住宅ローン、貯金、仕事に？
           de: 'Was bedeutet eine Inversion für normale Leute: meine Hypothek, meine Ersparnisse, mein Job?'
+          ko: 역전은 보통 사람에게 무엇을 뜻하나요? 내 주택담보대출, 저축, 일자리에는요?
+          pl: Co inwersja oznacza dla zwykłych ludzi – dla mojego kredytu hipotecznego, oszczędności i pracy?
+          pt-br: "O que uma inversão significa para as pessoas comuns: meu financiamento imobiliário, minha poupança, meu emprego?"
+          pt-pt: O que significa uma inversão para as pessoas comuns — para o meu crédito à habitação, as minhas poupanças, o meu emprego?
         answer:
           en: >
             The curve is a forecast, so it does not change your rent, but it changes what the forecast is likely to be. An inversion says the Fed is expected to cut, and lower policy rates feed through to mortgages, credit cards and deposit rates. On this page the 3-month bill sits at 3.68% at end-2025 while the 10-year is at 4.14% — a positive spread again, which is the market pricing a slow return to easier money rather than a recession. For your job, the useful reading is the historical pattern: the signal has been about employment and activity 6–24 months after the inversion, not on the day the red bar appears.
@@ -118,6 +174,14 @@ data:
             イールドカーブは予測であって家賃を変えるものではないが、「予測の中身」を変える。逆張りは Fed の利下げが近いことを意味し、政策金利は住宅ローン・クレジットカード・預金金利に伝播する。このページでは 2025 年末に 3 か月国庫券 3.68%、10 年国債 4.14% で、利差は再びプラス——市場は不況ではなく「缓慢な緩和への回帰」を織り込んでいる。至于仕事だが、有用な読み方は歴史的なパターンで、このシグナルは赤棒が出た日ではなく、逆張りから 6–24 か月後の雇用と経済活動を示していた。
           de: >
             Die Kurve ist eine Prognose, sie ändert also nicht Ihre Miete — aber sie ändert, was die Prognose sein wird. Eine Inversion sagt, dass von der Fed Zinssenkungen erwartet werden, und niedrigere Leitzinsen schlagen auf Hypotheken, Kreditkarten und Einlagenzinsen durch. Auf dieser Seite liegt der 3-Monats-Bill zum Jahresende 2025 bei 3,68% und die 10-Jahres-Rendite bei 4,14% — der Abstand ist wieder positiv, das heißt der Markovt preist eine langsame Rückkehr zu lockerem Geld ein, keine Rezession. Für Ihren Job ist der nützliche Blick der historische Musterabgleich: Das Signal hat auf Beschäftigung und Aktivität 6–24 Monate nach der Inversion gezeigt, nicht auf den Tag, an dem der rote Balken erscheint.
+          ko: >
+            곡선은 예측이므로 월세를 바꾸지는 않지만, 앞으로의 전망이 어느 쪽일지는 바꿉니다. 역전은 Fed가 금리를 내릴 것으로 예상된다는 뜻이고, 정책금리 인하는 주택담보대출, 신용카드, 예금 금리로 전달됩니다. 이 페이지에서 2025년 말 3개월물은 3.68%, 10년물은 4.14%입니다. 스프레드가 다시 플러스로 돌아선 것인데, 이는 시장이 경기침체가 아니라 완화적 통화환경으로의 느린 복귀를 가격에 반영하고 있다는 의미입니다. 일자리와 관련해 쓸모 있는 해석은 과거의 패턴입니다. 이 신호는 빨간 막대가 뜬 날이 아니라 역전 후 6~24개월 뒤의 고용과 경제활동에 관한 것이었습니다.
+          pl: >
+            Krzywa to prognoza, więc twojego czynszu nie zmieni, ale zmienia to, jaka ta prognoza może być. Inwersja mówi, że oczekuje się obniżek stóp przez Fed, a niższe stopy banku centralnego przekładają się na kredyty hipoteczne, karty kredytowe i oprocentowanie depozytów. Na tej stronie 3-miesięczne bony skarbowe dają na koniec 2025 roku 3,68%, a 10-latki 4,14% – spread znów jest dodatni, czyli rynek wycenia raczej powolny powrót do łatwiejszego pieniądza niż recesję. Dla twojej pracy przydatna jest historyczna prawidłowość: sygnał dotyczył zatrudnienia i aktywności w okresie od 6 do 24 miesięcy po inwersji, a nie dnia, w którym pojawia się czerwony słupek.
+          pt-br: >
+            A curva é uma previsão, então ela não muda seu aluguel, mas muda o que provavelmente vem pela frente. Uma inversão indica que se espera um corte de juros pelo Fed, e juros básicos menores chegam aos financiamentos imobiliários, aos cartões de crédito e à remuneração dos depósitos. Nesta página, o título de 3 meses está em 3,68% no fim de 2025, enquanto o de 10 anos está em 4,14%: um spread positivo de novo, ou seja, o mercado precificando uma volta lenta ao dinheiro mais barato, e não uma recessão. Para o seu emprego, a leitura útil é o padrão histórico: o sinal tem falado sobre emprego e atividade de 6 a 24 meses depois da inversão, não no dia em que a barra vermelha aparece.
+          pt-pt: >
+            A curva é uma previsão, por isso não altera a tua renda, mas altera o que a previsão tem mais probabilidades de ser. Uma inversão diz que se espera que a Fed corte as taxas, e taxas diretoras mais baixas acabam por chegar aos créditos à habitação, aos cartões de crédito e aos juros dos depósitos. Nesta página, os bilhetes do Tesouro a 3 meses estão em 3,68% no final de 2025, enquanto as obrigações a 10 anos estão em 4,14% — um spread novamente positivo, ou seja, o mercado está a descontar um regresso lento a dinheiro mais barato e não uma recessão. Para o teu emprego, a leitura útil é o padrão histórico: o sinal tem dito respeito ao emprego e à atividade 6–24 meses após a inversão, não ao dia em que aparece a barra vermelha.
         confidence: 8
         reference:
           - docs/5-us-casestudy/02-us-yield-curve/en.md

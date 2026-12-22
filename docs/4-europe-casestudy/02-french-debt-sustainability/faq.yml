@@ -7,6 +7,10 @@ data:
       es: deuda francesa
       ja: フランスの債務
       de: französische Staatsverschuldung
+      ko: 프랑스 부채
+      pl: Francuski dług
+      pt-br: Dívida francesa
+      pt-pt: Dívida francesa
     qa:
       - id: what-is-r-minus-g
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué significa r − g y por qué lo decide todo?
           ja: r − g とは何で、なぜすべてを左右するのか？
           de: Was bedeutet r − g und warum entscheidet es alles?
+          ko: r − g는 무슨 뜻이며, 왜 이것이 모든 것을 좌우하나요?
+          pl: Co oznacza r − g i dlaczego to ono o wszystkim decyduje?
+          pt-br: O que significa r − g e por que isso decide tudo?
+          pt-pt: O que significa r − g e porque é que decide tudo?
         answer:
           en: >
             It is the gap between the interest rate you pay on debt (r) and the growth rate of the economy (g). If r sits below g, the economy grows faster than your interest bill compounds, so the debt-to-GDP ratio drifts down even while you keep spending. If r is above g, interest compounds faster than the economy grows and the ratio climbs without anyone voting for it. It is the reason a country can run a permanent deficit and still be fine, or blow up doing nothing dramatic.
@@ -26,6 +34,14 @@ data:
             債務の和金利（r）と経済の成長率（g）の差のことである。r が g を下回っていれば、経済が利子不多的速さで伸びるため、支出を続けたままでも債務対 GDP 比は自分で下がる。逆に r が g を上回ると、利子の積み上がりが経済成長より速く、誰も投票していないのに比率が上昇する。同じ赤字でも、この算術が違えば明と暗が分かれる。
           de: >
             Es die Differenz zwischen dem Zinssatz, den man auf Schulden zahlt (r), und der Wachstumsrate der Wirtschaft (g). Liegt r unter g, wächst die Wirtschaft schneller als die Zinsrechnung aufläuft, und die Schuldenquote sinkt von selbst, auch wenn man weiter ausgibt. Liegt r über g, wächst die Zinslast schneller als die Wirtschaft, und die Quote steigt, ohne dass jemand dafür gestimmt hat. Deshalb kann ein Land dauerhaft Defizite machen und gut dastehen — oder eskalieren, ohne etwas Dramatisches getan zu haben.
+          ko: >
+            부채에 내는 이자율(r)과 경제 성장률(g)의 차이입니다. r이 g보다 낮으면 이자가 불어나는 속도보다 경제가 빨리 커지므로, 지출을 계속해도 GDP 대비 부채비율은 서서히 내려갑니다. r이 g보다 높으면 이자가 경제 성장보다 빠르게 불어나, 누가 찬성표를 던진 적이 없어도 비율이 올라갑니다. 한 나라가 만성 적자를 내고도 멀쩡할 수 있고, 별다른 일을 벌이지 않았는데도 터질 수 있는 이유입니다.
+          pl: >
+            To różnica między oprocentowaniem, które płacisz od długu (r), a tempem wzrostu gospodarki (g). Jeśli r jest niższe od g, gospodarka rośnie szybciej, niż narastają odsetki, więc relacja długu do PKB powoli spada, nawet jeśli nadal wydajesz. Jeśli r jest wyższe od g, odsetki narastają szybciej, niż rośnie gospodarka, i relacja pnie się w górę, choć nikt za tym nie głosował. Dlatego kraj może mieć permanentny deficyt i mieć się dobrze albo wylecieć w powietrze, nie robiąc nic spektakularnego.
+          pt-br: >
+            É a diferença entre a taxa de juros que você paga sobre a dívida (r) e a taxa de crescimento da economia (g). Se r fica abaixo de g, a economia cresce mais rápido do que a conta de juros se acumula, e a relação dívida/PIB vai caindo aos poucos mesmo que você continue gastando. Se r está acima de g, os juros se acumulam mais depressa do que a economia cresce e a relação sobe sem que ninguém tenha votado por isso. É por essa razão que um país pode ter déficit permanente e continuar bem, ou explodir sem ter feito nada de dramático.
+          pt-pt: >
+            É a diferença entre a taxa de juro que pagas pela dívida (r) e a taxa de crescimento da economia (g). Se r for inferior a g, a economia cresce mais depressa do que se acumula a fatura dos juros, pelo que o rácio da dívida em relação ao PIB vai descendo, mesmo que continues a gastar. Se r for superior a g, os juros acumulam-se mais depressa do que a economia cresce e o rácio sobe sem que ninguém o tenha votado. É por isso que um país pode ter um défice permanente e não haver problema, ou rebentar sem fazer nada de dramático.
         confidence: 10
         reference:
           - docs/4-europe-casestudy/02-french-debt-sustainability/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Qué cambió exactamente después de 2010?
           ja: 2010 年以降、何が変わったのか？
           de: Was hat sich nach 2010 genau umgedreht?
+          ko: 2010년 이후 정확히 무엇이 뒤집혔나요?
+          pl: Co dokładnie odwróciło się po 2010 roku?
+          pt-br: O que exatamente virou depois de 2010?
+          pt-pt: O que mudou exatamente depois de 2010?
         answer:
           en: >
             The two ends of the equation moved apart. In the 2000s France grew 2–4% a year while borrowing costs were low, so r was clearly below g and the debt ratio never went above about 70% of GDP. After 2010 growth settled near 1% while the debt ratio climbed past 120%. Two jumps stand out: the ratio leapt from 68.9% of GDP in 2008 to 83.1% in 2009 as the financial-crisis recession cut tax revenue, and it jumped again from 97.6% in 2019 to 114.6% in 2020, when pandemic support sent the deficit to 5.9% of GDP. Deficits of 5.9% and 5.1% in 2020 and 2021 are why the ratio never fell back.
@@ -49,6 +69,14 @@ data:
             式の両端が引き離れた。2000 年代はフランスが毎年 2〜4% 伸びる一方で借入コストは低く、r は明確に g を下回っていたため、債務率は GDP の 70% 前後で頭打ちだった。2010 年以降は成長が約 1% に落ち着く一方、債務率は 120% を超えた。跳びが二つ目立つ。一つは金融危機期で、2008 年の 68.9% から 2009 年の 83.1% へ——不況で税収が落ちたためだ。もう一つはコロナで、2019 年の 97.6% から 2020 年の 114.6% へ——救助支出で赤字が GDP 比 5.9% に達した。2020 年 5.9%、2021 年 5.1% の赤字があるため、債務率は元の水準に戻らなかった。
           de: >
             Die beiden Enden der Gleichung gingen auseinander. In den 2000ern wuchs Frankreich mit 2–4% pro Jahr bei niedrigen Finanzierungskosten, r lag also klar unter g, und die Schuldenquote überschritt nie etwa 70% des BIP. Nach 2010 pendelte sich das Wachstum bei etwa 1% ein, während die Schuldenquote über 120% kletterte. Zwei Sprünge fallen auf: Die Quote sprang 2008 von 68,9% des BIP auf 83,1% im Jahr 2009, als die Rezession der Finanzkrise die Steuereinnahmen schrumpfen ließ, und erneut von 97,6% (2019) auf 114,6% (2020), als die Pandemiehilfen das Defizit auf 5,9% des BIP trieben. Die Defizite von 5,9% und 5,1% in 2020 und 2021 sind der Grund, warum die Quote nie wieder fiel.
+          ko: >
+            방정식의 양 끝이 서로 멀어졌습니다. 2000년대 프랑스는 차입 비용이 낮은 가운데 연 2~4% 성장했기 때문에 r이 g보다 확실히 낮았고, 부채비율은 GDP의 약 70%를 넘은 적이 없었습니다. 2010년 이후 성장률은 1% 안팎에 자리 잡은 반면 부채비율은 120%를 넘어섰습니다. 두 번의 급등이 눈에 띕니다. 금융위기발 경기침체로 세수가 줄면서 비율이 2008년 GDP의 68.9%에서 2009년 83.1%로 뛰었고, 팬데믹 지원으로 적자가 GDP의 5.9%까지 불어나면서 2019년 97.6%에서 2020년 114.6%로 다시 뛰었습니다. 2020년과 2021년의 5.9%, 5.1% 적자가 비율이 끝내 되돌아오지 못한 이유입니다.
+          pl: >
+            Obie strony równania się rozjechały. W latach 2000. Francja rosła o 2–4% rocznie przy niskich kosztach finansowania, więc r było wyraźnie niższe od g, a relacja długu nigdy nie przekroczyła mniej więcej 70% PKB. Po 2010 roku wzrost ustabilizował się w okolicach 1%, a relacja długu wspięła się powyżej 120%. Wyróżniają się dwa skoki: z 68,9% PKB w 2008 roku do 83,1% w 2009 roku, gdy recesja po kryzysie finansowym uszczupliła wpływy podatkowe, i ponownie z 97,6% w 2019 roku do 114,6% w 2020 roku, gdy pandemiczne wsparcie wywindowało deficyt do 5,9% PKB. To deficyty 5,9% i 5,1% w latach 2020 i 2021 sprawiły, że relacja już nie wróciła w dół.
+          pt-br: >
+            Os dois lados da equação se afastaram. Nos anos 2000, a França crescia de 2% a 4% ao ano com custo de financiamento baixo, de modo que r ficava claramente abaixo de g e a relação dívida/PIB nunca passou de cerca de 70% do PIB. Depois de 2010, o crescimento se acomodou perto de 1%, enquanto a relação dívida/PIB passou de 120%. Dois saltos se destacam: a relação pulou de 68,9% do PIB em 2008 para 83,1% em 2009, quando a recessão da crise financeira derrubou a arrecadação, e saltou de novo de 97,6% em 2019 para 114,6% em 2020, quando o apoio da pandemia levou o déficit a 5,9% do PIB. Déficits de 5,9% e 5,1% em 2020 e 2021 explicam por que a relação nunca voltou a cair.
+          pt-pt: >
+            Os dois lados da equação afastaram-se. Nos anos 2000, a França crescia 2–4% ao ano e os custos de financiamento eram baixos, pelo que r estava claramente abaixo de g e o rácio da dívida nunca ultrapassou cerca de 70% do PIB. Depois de 2010, o crescimento estabilizou perto de 1%, enquanto o rácio da dívida subiu para lá dos 120%. Há dois saltos que se destacam: o rácio disparou de 68,9% do PIB em 2008 para 83,1% em 2009, quando a recessão provocada pela crise financeira reduziu a receita fiscal, e voltou a saltar de 97,6% em 2019 para 114,6% em 2020, quando os apoios durante a pandemia fizeram o défice chegar aos 5,9% do PIB. Os défices de 5,9% e 5,1% em 2020 e 2021 explicam porque é que o rácio nunca voltou a descer.
         confidence: 9
         reference:
           - docs/4-europe-casestudy/02-french-debt-sustainability/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Un 115% del PIB es automáticamente una crisis?
           ja: GDP 比 115% ならそれ自体が危機なのか？
           de: Sind 115% des BIP automatisch eine Krise?
+          ko: GDP의 115%면 자동으로 위기인가요?
+          pl: Czy 115% PKB to automatycznie kryzys?
+          pt-br: Uma dívida de 115% do PIB é automaticamente uma crise?
+          pt-pt: Uma dívida de 115% do PIB é automaticamente uma crise?
         answer:
           en: >
             No. The ratio alone is not the verdict — what matters is who holds the debt, at what rate and for how long. Japan sits near 250% of GDP and is stable because the debt is held by domestic savers at low rates. France's problem is not that its debt is large in isolation but the combination: 115–124% debt, 5–6% deficits and roughly 1% growth, with rates now normalising rather than staying at the 2010s floor. That combination, not the headline number, is what the downgrades are pricing.
@@ -72,6 +104,14 @@ data:
             そうではない。比率だけで判決は出ない——重要なのは債務を誰が保有しているか、どの金利で、どれだけの期間借りられるかである。日本は GDP 比 250% 近くでも安定している——債務は国内の貯蓄者が低金利で保有しているからである。フランスの問題は債務が大きいこと自体ではなく、その組み合わせにある——債務 115〜124%、赤字 5〜6%、成長約 1%、しかも金利は 2010 年代の底値にとどまらず正常化しつつある。格付けの格下げが織り込んでいるのはこの組み合わせであって、見出しの数字ではない。
           de: >
             Nein. Die Quote allein ist kein Urteil — entscheidend ist, wer die Schulden hält, zu welchem Zins und über welche Laufzeit. Japan liegt bei rund 250% des BIP und bleibt stabil, weil die Schulden von heimischen Sparern zu niedrigen Zinsen gehalten werden. Das französische Problem ist nicht die Größe der Schulden für sich genommen, sondern die Kombination: 115–124% Schulden, 5–6% Defizite und rund 1% Wachstum — bei Zinsen, die normalisieren statt auf dem Boden der 2010er zu bleiben. Genau diese Kombination, nicht die Schlagzahl, bewerten die Ratingagenturen ab.
+          ko: >
+            아닙니다. 비율 하나만으로 판결이 나지는 않습니다. 중요한 것은 누가, 어떤 금리로, 얼마나 오래 그 부채를 들고 있느냐입니다. 일본은 GDP의 250% 가까운 수준에서도 안정적인데, 국내 저축자들이 낮은 금리로 부채를 보유하고 있기 때문입니다. 프랑스의 문제는 부채만 따로 놓고 볼 때 크다는 데 있지 않고 그 조합에 있습니다. 부채 115~124%, 적자 5~6%, 성장률 약 1%인 데다 금리는 2010년대의 바닥에 머물지 않고 이제 정상화되고 있습니다. 신용등급 강등이 가격에 반영하는 것은 헤드라인 숫자가 아니라 바로 이 조합입니다.
+          pl: >
+            Nie. Sama relacja nie przesądza o wyroku – liczy się to, kto trzyma dług, na jaki procent i na jak długo. Japonia ma dług bliski 250% PKB i jest stabilna, bo trzymają go krajowi oszczędzający przy niskich stopach. Problem Francji nie polega na tym, że jej dług jest duży sam w sobie, lecz na kombinacji: dług 115–124%, deficyty 5–6% i wzrost około 1%, a do tego stopy, które się normalizują, zamiast trzymać się dna z lat 2010. To tę kombinację, a nie liczbę z nagłówków, wyceniają obniżki ratingu.
+          pt-br: >
+            Não. A relação sozinha não dá o veredito: o que importa é quem detém a dívida, a que taxa e por quanto tempo. O Japão está perto de 250% do PIB e se mantém estável porque a dívida está nas mãos de poupadores locais, a juros baixos. O problema da França não é ter uma dívida grande por si só, mas a combinação: dívida de 115% a 124%, déficits de 5% a 6% e crescimento de cerca de 1%, com juros que agora estão se normalizando em vez de ficar no piso dos anos 2010. É essa combinação, e não o número da manchete, que os rebaixamentos de nota estão precificando.
+          pt-pt: >
+            Não. O rácio, por si só, não dita a sentença — o que conta é quem detém a dívida, a que taxa e por quanto tempo. O Japão anda perto dos 250% do PIB e mantém-se estável porque a dívida está nas mãos de aforradores nacionais, a taxas baixas. O problema da França não é ter uma dívida grande em si mesma, mas a combinação: dívida de 115–124%, défices de 5–6% e um crescimento de cerca de 1%, com as taxas agora a normalizar em vez de ficarem no mínimo da década de 2010. É essa combinação, e não o número dos títulos de jornal, que as descidas de rating estão a refletir.
         confidence: 8
         reference:
           - docs/4-europe-casestudy/02-french-debt-sustainability/en.md
@@ -84,6 +124,10 @@ data:
           es: Si la aritmética es tan mala, ¿quién acaba pagando los intereses?
           ja: bole 算術没那么好，谁最后付利息？
           de: Wenn die Arithmetik so schlecht ist, wer zahlt am Ende die Zinsen?
+          ko: 셈법이 그렇게 나쁘다면, 이자는 결국 누가 내나요?
+          pl: Skoro arytmetyka jest aż tak zła, to kto w końcu zapłaci odsetki?
+          pt-br: Se a conta é tão ruim assim, quem acaba pagando os juros?
+          pt-pt: Se as contas são assim tão más, quem acaba por pagar os juros?
         answer:
           en: >
             Two ways, and which one applies is a political question rather than an economic one. The government can raise taxes or cut spending to shrink the deficit — the arithmetic then improves, but households feel it. Or it can borrow more and let the debt ratio keep drifting up, which is what France did through the 2010s: growth of roughly 1–2%, deficits still in the 1.4–6.1% range, and the ratio sliding from 85.2% of GDP in 2010 to 97.6% in 2019. The chart shows the second path, with deficits of 5.5% of GDP in both 2024 and 2025.
@@ -95,6 +139,14 @@ data:
             道は二つあるが、どちらを取るかは経済ではなく政治の問題である。政府が税率を上げるか支出を削って赤字を圧縮すれば算術は改善する 대신、家計がその代价を払う。あるいはもっと借りに回り、債務比率が上昇し続けることを許す——フランスは 2010 年代にこの道を取った。成長は 1〜2% 程度、赤字は 1.4〜6.1% の範囲にとどまり、債務比率は 2010 年の 85.2% から 2019 年の 97.6% へ滑り落ちた。図が示しているのはこの側であり、2024 年と 2025 年の赤字はともに GDP 比 5.5% である。
           de: >
             Zwei Wege stehen offen, und welcher gewählt wird, ist eher eine politische als eine ökonomische Frage. Die Regierung kann Steuern erhöhen oder Ausgaben kürzen, um das Defizit zu verkleinern — die Arithmetik bessert sich, aber die Haushalte spüren es. Oder sie leiht weiter und lässt die Schuldenquote weiter steigen, wie Frankreich es in den 2010ern tat: Wachstum von etwa 1–2%, Defizite weiterhin in der Spanne von 1,4–6,1% und eine Quote, die von 85,2% des BIP (2010) auf 97,6% (2019) wegglitt. Das Diagramm zeigt diesen zweiten Weg, mit Defiziten von 5,5% des BIP in 2024 und 2025.
+          ko: >
+            길은 두 가지이며, 어느 쪽이 될지는 경제보다 정치의 문제입니다. 정부가 증세나 지출 삭감으로 적자를 줄이면 셈법은 나아지지만 가계가 그 부담을 체감합니다. 아니면 더 빌려서 부채비율이 계속 올라가도록 둘 수도 있습니다. 프랑스가 2010년대 내내 택한 길입니다. 성장률은 대략 1~2%, 적자는 여전히 1.4~6.1% 범위였고, 비율은 2010년 GDP의 85.2%에서 2019년 97.6%로 슬금슬금 올랐습니다. 차트가 보여주는 것은 두 번째 경로로, 2024년과 2025년 모두 적자가 GDP의 5.5%입니다.
+          pl: >
+            Są dwie drogi, a to, która zostanie wybrana, jest kwestią bardziej polityczną niż ekonomiczną. Rząd może podnieść podatki albo ciąć wydatki, żeby zmniejszyć deficyt – arytmetyka się wtedy poprawia, ale gospodarstwa domowe to odczują. Może też pożyczać więcej i pozwolić, by relacja długu dalej pełzła w górę, co Francja robiła przez lata 2010.: wzrost rzędu 1–2%, deficyty wciąż w przedziale 1,4–6,1% i relacja przesuwająca się z 85,2% PKB w 2010 roku do 97,6% w 2019 roku. Wykres pokazuje tę drugą ścieżkę, z deficytami na poziomie 5,5% PKB zarówno w 2024, jak i w 2025 roku.
+          pt-br: >
+            Há dois caminhos, e qual deles vale é uma questão política, mais do que econômica. O governo pode aumentar impostos ou cortar gastos para reduzir o déficit; a aritmética melhora, mas as famílias sentem no bolso. Ou pode se endividar mais e deixar a relação dívida/PIB continuar subindo, que foi o que a França fez ao longo dos anos 2010: crescimento de cerca de 1% a 2%, déficits ainda na faixa de 1,4% a 6,1% e a relação escorregando de 85,2% do PIB em 2010 para 97,6% em 2019. O gráfico mostra o segundo caminho, com déficits de 5,5% do PIB tanto em 2024 quanto em 2025.
+          pt-pt: >
+            Há duas vias, e saber qual se aplica é uma questão mais política do que económica. O governo pode aumentar impostos ou cortar na despesa para reduzir o défice — as contas melhoram, mas as famílias sentem-no. Ou pode endividar-se mais e deixar o rácio da dívida continuar a subir, que foi o que a França fez ao longo da década de 2010: crescimento de cerca de 1–2%, défices ainda no intervalo de 1,4–6,1% e o rácio a deslizar de 85,2% do PIB em 2010 para 97,6% em 2019. O gráfico mostra o segundo caminho, com défices de 5,5% do PIB tanto em 2024 como em 2025.
         confidence: 8
         reference:
           - docs/4-europe-casestudy/02-french-debt-sustainability/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Entra Francia en default? ¿Qué significa realmente «la primera prueba de resistencia»?
           ja: フランスはデフォルトするのか。所谓「最初のストレステスト」とは何か？
           de: Ist Frankreich ausfallgefährdet? Was bedeutet „der erste Stresstest" genau?
+          ko: 프랑스가 디폴트를 낼까요? "첫 번째 스트레스 테스트"란 실제로 무슨 뜻인가요?
+          pl: Czy Francja zbankrutuje? Co właściwie oznaczałby „pierwszy test warunków skrajnych”?
+          pt-br: A França vai dar calote? O que o "primeiro teste de estresse" significaria de fato?
+          pt-pt: A França vai entrar em incumprimento? O que significaria, na prática, o “primeiro teste de esforço”?
         answer:
           en: >
             France has its own currency and is a member of the world's largest central banking club, so this is not a euro-area "too big to fail" story. Calling it a stress test means the arithmetic is under strain, not that default is imminent: the ratio no longer falls on its own, each downgrade raises the cost of new borrowing, and a bad growth surprise turns a manageable deficit into an unserviceable one. The chart's job is to show why the margin for error is thin — the debt ratio was still drifting down from 114.6% (2020) to 109.9% (2023) before climbing back to 115.3% in 2025.
@@ -118,6 +174,14 @@ data:
             フランスは独自の通貨を持ち、世界最大の中央銀行クラブの一員でもあるから、これはユーロ圏の「大きすぎて倒れない」型の話ではない。ストレステストと呼ぶのは算術が緊張しているという意味であって、デフォルトが近いという意味ではない——債務比率は自分で下がらなくなり、格下げのたびに新たな借入コストが上がり、成長が一度でも下振れすれば、手のひらの赤字ですらない赤字が返せない赤字に化ける。図の役割は余裕のなさを示すことにある——債務比率は 2020 年の 114.6% から 2023 年の 109.9% まで下がり、2025 年にまた 115.3% まで戻った。
           de: >
             Frankreich hat eine eigene Währung und gehört zum größten Notenbankclub der Welt — das ist also keine „too big to fail"-Geschichte des Euroraums. Der Ausdruck Stresstest bedeutet, dass die Arithmetik unter Druck steht, nicht dass die Zahlungsunfähigkeit unmittelbar bevorsteht: Die Quote sinkt nicht mehr von selbst, jede Ratingabsenkung verteuert neue Kredite, und eine Wachstumsenttäuschung macht aus einem handhabbaren Defizit ein nicht bedienbares. Die Aufgabe des Diagramms ist zu zeigen, wie dünn der Puffer ist — die Quote fiel noch von 114,6% (2020) auf 109,9% (2023), bevor sie 2025 wieder auf 115,3% stieg.
+          ko: >
+            프랑스는 자국 통화를 가지고 있고 세계 최대 중앙은행 클럽의 회원이므로, 이는 유로존판 "대마불사" 이야기가 아닙니다. 스트레스 테스트라고 부르는 것은 디폴트가 임박했다는 뜻이 아니라 셈법에 무리가 가고 있다는 뜻입니다. 부채비율은 더 이상 저절로 내려가지 않고, 등급이 강등될 때마다 신규 차입 비용이 오르며, 성장률이 예상 밖으로 나빠지면 감당할 만하던 적자가 감당 불가능한 적자로 바뀝니다. 차트의 역할은 왜 여유가 얼마 없는지를 보여주는 것입니다. 부채비율은 114.6%(2020년)에서 109.9%(2023년)까지는 내려가는 흐름이었지만, 2025년에 115.3%로 다시 올라섰습니다.
+          pl: >
+            Francja ma własną walutę i należy do największego na świecie klubu banków centralnych, więc nie jest to historia ze strefy euro typu „zbyt duży, by upaść”. Nazwanie tego testem warunków skrajnych oznacza, że arytmetyka jest pod presją, a nie że bankructwo jest tuż-tuż: relacja nie spada już sama z siebie, każda obniżka ratingu podnosi koszt nowego zadłużenia, a przykra niespodzianka po stronie wzrostu zamienia deficyt do opanowania w deficyt nie do udźwignięcia. Zadaniem wykresu jest pokazać, dlaczego margines błędu jest wąski – relacja długu jeszcze powoli spadała ze 114,6% (2020) do 109,9% (2023), po czym wróciła w górę do 115,3% w 2025 roku.
+          pt-br: >
+            A França tem sua própria moeda e faz parte do maior clube de bancos centrais do mundo, portanto esta não é uma história de "grande demais para quebrar" da zona do euro. Chamar isso de teste de estresse significa que a aritmética está sob pressão, não que o calote seja iminente: a relação dívida/PIB já não cai sozinha, cada rebaixamento encarece os novos empréstimos e uma surpresa ruim no crescimento transforma um déficit administrável em um impossível de sustentar. O papel do gráfico é mostrar por que a margem de erro é estreita: a relação dívida/PIB ainda vinha caindo de 114,6% (2020) para 109,9% (2023) antes de voltar a subir para 115,3% em 2025.
+          pt-pt: >
+            A França tem a sua própria moeda e é membro do maior clube de bancos centrais do mundo, por isso esta não é uma história de “demasiado grande para falir” da área do euro. Chamar-lhe um teste de esforço significa que as contas estão sob pressão, não que o incumprimento esteja iminente: o rácio já não desce sozinho, cada descida de rating encarece a nova dívida e uma má surpresa no crescimento transforma um défice gerível num défice incomportável. A função do gráfico é mostrar porque é que a margem de erro é tão estreita — o rácio da dívida ainda vinha a descer de 114,6% (2020) para 109,9% (2023), antes de voltar a subir para 115,3% em 2025.
         confidence: 8
         reference:
           - docs/4-europe-casestudy/02-french-debt-sustainability/en.md

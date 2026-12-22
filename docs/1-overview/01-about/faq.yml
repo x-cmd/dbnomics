@@ -7,6 +7,10 @@ data:
       es: sobre este sitio
       ja: このサイトについて
       de: über diese Seite
+      ko: 이 사이트 소개
+      pl: o tej stronie
+      pt-br: sobre este site
+      pt-pt: sobre este site
     qa:
       - id: what-is-dbnomics
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es DBnomics?
           ja: DBnomics とは？
           de: Was ist DBnomics?
+          ko: DBnomics란 무엇입니까?
+          pl: Czym jest DBnomics?
+          pt-br: O que é o DBnomics?
+          pt-pt: O que é o DBnomics?
         answer:
           en: >
             A free library of economic statistics. It collects time series from official publishers — the IMF, the World Bank, OECD, Eurostat, central banks — and puts them all behind one API, a single doorway you can call to get the numbers.
@@ -26,6 +34,14 @@ data:
             無料の経済統計ライブラリ。IMF・世界銀行・OECD・Eurostat・中央銀行といった公的機関の時系列を 1 つの API にまとめている。数字を取りにいく門が 1 つあるようなものだ。
           de: >
             Eine kostenlose Bibliothek wirtschaftlicher Statistiken. Sie sammelt Zeitreihen von amtlichen Herausgebern — IWF, Weltbank, OECD, Eurostat, Notenbanken — und stellt alles hinter eine API, also eine einzige Tür zu den Zahlen.
+          ko: >
+            누구나 무료로 이용할 수 있는 경제통계 도서관입니다. IMF, 세계은행, OECD, Eurostat, 각국 중앙은행 등 공식 발표 기관의 시계열을 모아 하나의 API 뒤에 담았습니다. 이 창구 하나만 두드리면 숫자를 받아 볼 수 있습니다.
+          pl: >
+            To darmowa biblioteka statystyk gospodarczych. Zbiera szeregi czasowe od oficjalnych wydawców – MFW, Banku Światowego, OECD, Eurostatu, banków centralnych – i udostępnia je wszystkie przez jedno API: jedne drzwi, do których wystarczy zapukać, żeby dostać liczby.
+          pt-br: >
+            Uma biblioteca gratuita de estatísticas econômicas. Ele reúne séries temporais de fontes oficiais (FMI, Banco Mundial, OCDE, Eurostat, bancos centrais) e coloca todas atrás de uma única API, uma porta só em que você bate para pegar os números.
+          pt-pt: >
+            Uma biblioteca gratuita de estatísticas económicas. Recolhe séries temporais de fontes oficiais (o FMI, o Banco Mundial, a OCDE, o Eurostat, bancos centrais) e reúne-as todas numa única API, uma só porta a que podes bater para obter os números.
         confidence: 9
         reference:
           - docs/1-overview/01-about/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Por qué cada gráfico del sitio es solo un enlace?
           ja: なぜこのサイトの図はすべてリンクなのか？
           de: Warum ist jedes Diagramm auf dieser Seite nur ein Link?
+          ko: 이 사이트의 차트는 왜 전부 링크입니까?
+          pl: Dlaczego każdy wykres na tej stronie jest po prostu linkiem?
+          pt-br: Por que todo gráfico deste site é só um link?
+          pt-pt: Porque é que todos os gráficos deste site são apenas uma ligação?
         answer:
           en: >
             Because the picture is rendered from the link itself: the URL carries the chart option, and that option holds the numbers. Open it and you get a static picture; paste it into a document and it still works; an AI agent can read the data straight out of the link.
@@ -49,6 +69,14 @@ data:
             図がリンクそのものから描かれるため。URL にグラフの設定が入っており、その中に数値がある。開けば静的な図になり、どの文書に貼ってもそのまま機能し、AI もリンクから数値を直接読み取れる。
           de: >
             Weil das Diagramm aus dem Link selbst erzeugt wird: Die URL trägt die Diagrammeinstellung, und darin stecken die Zahlen. Öffnen liefert ein statisches Bild, in ein Dokument eingefügt funktioniert es weiter, und ein KI-Agent liest die Daten direkt aus dem Link.
+          ko: >
+            그림이 링크 자체에서 그려지기 때문입니다. URL에 차트 옵션이 담겨 있고, 그 옵션 안에 숫자가 들어 있습니다. 링크를 열면 정적인 그림이 나오고, 문서에 붙여 넣어도 그대로 작동하며, AI 에이전트는 링크에서 데이터를 곧바로 읽어낼 수 있습니다.
+          pl: >
+            Bo obrazek powstaje z samego linku: adres URL zawiera opcje wykresu, a w nich siedzą liczby. Po otwarciu dostajesz statyczny obraz, po wklejeniu do dokumentu nadal działa, a agent AI może odczytać dane prosto z linku.
+          pt-br: >
+            Porque a imagem é desenhada a partir do próprio link: a URL carrega a configuração do gráfico, e essa configuração guarda os números. Abra o link e você vê uma imagem estática; cole-o em um documento e ele continua funcionando; um agente de IA consegue ler os dados direto do link.
+          pt-pt: >
+            Porque a imagem é gerada a partir da própria ligação: o URL transporta a opção do gráfico, e essa opção contém os números. Se a abrires, vês uma imagem estática; se a colares num documento, continua a funcionar; e um agente de IA consegue ler os dados diretamente na ligação.
         confidence: 9
         reference:
           - docs/1-overview/01-about/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Cómo obtengo los datos yo mismo?
           ja: 自分でデータを取るには？
           de: Wie hole ich mir die Daten selbst?
+          ko: 데이터를 직접 가져오려면 어떻게 합니까?
+          pl: Jak samodzielnie pobrać dane?
+          pt-br: Como faço para buscar os dados por conta própria?
+          pt-pt: Como posso obter os dados por minha conta?
         answer:
           en: >
             With the x-cmd module. `x dbnomics data imf.us.gdp.growth` fetches one series, `x dbnomics align imf.us.gdp imf.cn.gdp` aligns several side by side, and `x dbnomics alias` prints the preset alias table. Full help lives at x-cmd.com/mod/dbnomics.
@@ -72,6 +104,14 @@ data:
             x-cmd モジュールを使う。`x dbnomics data imf.us.gdp.growth` で 1 系列、`x dbnomics align imf.us.gdp imf.cn.gdp` で複数系列を横に揃えて取る、`x dbnomics alias` でalias表を表示。詳しいヘルプは x-cmd.com/mod/dbnomics。
           de: >
             Mit dem x-cmd-Modul. `x dbnomics data imf.us.gdp.growth` holt eine Serie, `x dbnomics align imf.us.gdp imf.cn.gdp` richtet mehrere nebeneinander aus, `x dbnomics alias` druckt die Alias-Tabelle. Die vollständige Hilfe steht unter x-cmd.com/mod/dbnomics.
+          ko: >
+            x-cmd 모듈을 사용하면 됩니다. `x dbnomics data imf.us.gdp.growth`는 시계열 하나를 가져오고, `x dbnomics align imf.us.gdp imf.cn.gdp`는 여러 시계열을 나란히 정렬하며, `x dbnomics alias`는 미리 설정된 별칭 표를 출력합니다. 전체 도움말은 x-cmd.com/mod/dbnomics에 있습니다.
+          pl: >
+            Za pomocą modułu x-cmd. `x dbnomics data imf.us.gdp.growth` pobiera jeden szereg, `x dbnomics align imf.us.gdp imf.cn.gdp` zestawia kilka obok siebie, a `x dbnomics alias` wyświetla tabelę gotowych aliasów. Pełną pomoc znajdziesz pod adresem x-cmd.com/mod/dbnomics.
+          pt-br: >
+            Com o módulo x-cmd. `x dbnomics data imf.us.gdp.growth` busca uma série, `x dbnomics align imf.us.gdp imf.cn.gdp` coloca várias lado a lado, e `x dbnomics alias` mostra a tabela de apelidos predefinidos. A ajuda completa está em x-cmd.com/mod/dbnomics.
+          pt-pt: >
+            Com o módulo x-cmd. `x dbnomics data imf.us.gdp.growth` vai buscar uma série, `x dbnomics align imf.us.gdp imf.cn.gdp` alinha várias lado a lado e `x dbnomics alias` mostra a tabela de aliases predefinidos. A ajuda completa está em x-cmd.com/mod/dbnomics.
         confidence: 10
         reference:
           - docs/1-overview/01-about/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿De dónde vienen los datos y qué tan frescos están?
           ja: データはどこから来て、最新度は？
           de: Woher kommen die Daten, und wie aktuell sind sie?
+          ko: 데이터는 어디서 오며, 얼마나 최신입니까?
+          pl: Skąd pochodzą dane i jak bardzo są aktualne?
+          pt-br: De onde vêm os dados, e quão atualizados eles são?
+          pt-pt: De onde vêm os dados e quão atualizados estão?
         answer:
           en: >
             From the IMF's World Economic Outlook (2025 edition, forecasts included) and BIS policy rates. Every chart uses 2025 as its latest year.
@@ -95,6 +139,14 @@ data:
             IMF の『世界経済展望』(2025 年版、予測込み)と BIS の政策金利。すべてのグラフは 2025 年を最新年としている。
           de: >
             Aus dem World Economic Outlook des IWF (Ausgabe 2025, mit Prognosen) und von den Leitzinsen des BIS. Jedes Diagramm nutzt 2025 als letztes Jahr.
+          ko: >
+            IMF의 세계경제전망(World Economic Outlook, 2025년판, 전망치 포함)과 BIS 정책금리에서 가져옵니다. 모든 차트는 2025년을 가장 최근 연도로 삼습니다.
+          pl: >
+            Z World Economic Outlook MFW (edycja 2025, łącznie z prognozami) oraz ze stóp procentowych banków centralnych publikowanych przez BIS. Na każdym wykresie ostatnim rokiem jest 2025.
+          pt-br: >
+            Do World Economic Outlook do FMI (edição de 2025, com projeções) e das taxas básicas de juros compiladas pelo BIS. Em todos os gráficos, 2025 é o ano mais recente.
+          pt-pt: >
+            Do World Economic Outlook do FMI (edição de 2025, previsões incluídas) e das taxas diretoras compiladas pelo BIS. Em todos os gráficos, 2025 é o ano mais recente.
         confidence: 9
         reference:
           - docs/1-overview/01-about/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Cómo uso este sitio con un agente de IA?
           ja: AI エージェントでこのサイトを使うには？
           de: Wie nutze ich diese Seite mit einem KI-Agenten?
+          ko: 이 사이트를 AI 에이전트와 함께 쓰려면 어떻게 합니까?
+          pl: Jak korzystać z tej strony z agentem AI?
+          pt-br: Como uso este site com um agente de IA?
+          pt-pt: Como uso este site com um agente de IA?
         answer:
           en: >
             Point the agent at the draw skill (the SKILL.md file linked on this page) and ask for the chart you want — for example, a US-versus-China GDP chart. The agent reads the numbers out of the link and renders the chart itself.
@@ -118,6 +174,14 @@ data:
             このページでリンクされている draw スキル(SKILL.md ファイル)をエージェントに読ませ、欲しい図を依頼する——たとえば「アメリカと中国の GDP をグラフ化して」。エージェントがリンクから数値を読み、自力で図を描く。
           de: >
             Richte den Agenten auf die draw skill (die auf dieser Seite verlinkte SKILL.md-Datei) und bitte ihn um das gewünschte Diagramm — etwa USA gegen China BIP. Der Agent liest die Zahlen aus dem Link und zeichnet den Chart selbst.
+          ko: >
+            에이전트에게 draw 스킬(이 페이지에 링크된 SKILL.md 파일)을 알려 주고 원하는 차트를 요청하면 됩니다. 예를 들어 미국과 중국의 GDP 비교 차트를 달라고 하면 됩니다. 에이전트가 링크에서 숫자를 읽어 직접 차트를 그립니다.
+          pl: >
+            Wskaż agentowi skill draw (plik SKILL.md, do którego link jest na tej stronie) i poproś o wybrany wykres – na przykład porównanie PKB USA i Chin. Agent sam odczyta liczby z linku i narysuje wykres.
+          pt-br: >
+            Aponte o agente para a skill draw (o arquivo SKILL.md com link nesta página) e peça o gráfico que quiser, por exemplo, um do PIB dos Estados Unidos contra o da China. O agente lê os números no link e desenha o gráfico sozinho.
+          pt-pt: >
+            Indica ao agente a skill draw (o ficheiro SKILL.md com ligação nesta página) e pede o gráfico que quiseres, por exemplo, um gráfico do PIB dos EUA contra o da China. O agente lê os números na ligação e desenha ele próprio o gráfico.
         confidence: 9
         reference:
           - docs/1-overview/01-about/en.md

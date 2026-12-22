@@ -7,6 +7,10 @@ data:
       es: EE. UU., Europa y China
       ja: 米国・欧州・中国
       de: USA, Europa und China
+      ko: 미국, 유럽, 중국
+      pl: USA, Europa i Chiny
+      pt-br: EUA, Europa e China
+      pt-pt: os EUA, a Europa e a China
     qa:
       - id: why-these-three
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Por qué comparar estas tres economías?
           ja: なぜこの 3 つを比較するのか?
           de: Warum gerade diese drei Volkswirtschaften?
+          ko: 왜 이 세 경제를 비교합니까?
+          pl: Po co porównywać te trzy gospodarki?
+          pt-br: Por que comparar essas três economias?
+          pt-pt: Porquê comparar estas três economias?
         answer:
           en: >
             They are the three economies that set the tone for the rest of the world — together about half of global output — and each stands for a different model: a market economy that runs permanent deficits, a monetary union with one shared central bank, and a state-directed economy still growing fast. Put on the same dials, they separate the claims that usually get mixed up.
@@ -26,6 +34,14 @@ data:
             世界全体の調律を決める 3 つの経済体で、合わせて世界の生産の半分程度を占めます。それぞれ別のモデルを表します —— 恒常的な赤字で動く市場経済、1 つの中央銀行を持つ貨幣同盟、そしてまだ速く成長する国家主導型経済。同じ目盛りに並べると、つい混同される主張が切り離されます。
           de: >
             Sie drei Volkswirtschaften bestimmen den Ton für den Rest der Welt — zusammen rund die Hälfte der Weltproduktion — und stehen für je ein Modell: eine Marktwirtschaft mit dauerhaften Defiziten, eine Währungsunion mit nur einer Notenbank und eine staatlich gelenkte Wirtschaft, die noch schnell wächst. Auf derselben Skala trennen sich die Behauptungen, die sonst vermischt werden.
+          ko: >
+            세계 나머지 나라의 분위기를 좌우하는 세 경제권이기 때문입니다. 합치면 세계 생산의 약 절반을 차지하고, 각기 다른 모델을 대표합니다. 만성적인 적자를 안고 가는 시장경제, 하나의 중앙은행을 공유하는 통화동맹, 여전히 빠르게 성장하는 국가 주도 경제입니다. 같은 계기판에 올려놓으면 흔히 뒤섞이는 주장들이 깔끔하게 갈라집니다.
+          pl: >
+            Bo to one nadają ton reszcie świata – razem wytwarzają około połowy globalnej produkcji – a każda reprezentuje inny model: gospodarkę rynkową z permanentnymi deficytami, unię walutową ze wspólnym bankiem centralnym i sterowaną przez państwo gospodarkę, która wciąż szybko rośnie. Gdy przyłożyć do nich te same wskaźniki, łatwo rozdzielić tezy, które zwykle się mieszają.
+          pt-br: >
+            São as três economias que dão o tom para o resto do mundo (juntas, cerca de metade da produção global), e cada uma representa um modelo diferente: uma economia de mercado que vive no déficit, uma união monetária com um único banco central e uma economia dirigida pelo Estado que ainda cresce rápido. Medidas pelos mesmos ponteiros, elas ajudam a separar afirmações que costumam vir misturadas.
+          pt-pt: >
+            São as três economias que marcam o ritmo ao resto do mundo (juntas, representam cerca de metade do produto mundial) e cada uma encarna um modelo diferente: uma economia de mercado com défices permanentes, uma união monetária com um banco central comum e uma economia dirigida pelo Estado que continua a crescer depressa. Medidas pelos mesmos indicadores, permitem separar afirmações que costumam andar misturadas.
         confidence: 9
         reference:
           - docs/1-overview/03-three-economies/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿El desempleo chino es comparable con el de EE. UU. y Europa?
           ja: 中国の失業率は米国や欧州と直接比べられるか?
           de: Ist Chinas Arbeitslosenquote mit den USA und Europa vergleichbar?
+          ko: 중국의 실업률은 미국이나 유럽과 비교할 수 있습니까?
+          pl: Czy stopę bezrobocia w Chinach można porównywać z tą w USA i Europie?
+          pt-br: A taxa de desemprego da China é comparável à dos EUA e à da Europa?
+          pt-pt: A taxa de desemprego da China é comparável com as dos EUA e da Europa?
         answer:
           en: >
             Not really. The IMF number for China comes from a survey of urban workers, the series only starts in 2017, and it says nothing about migrant workers or graduates who cannot find a job. The US and euro-area numbers compare with each other much better: the euro area entered this century with 9.1% against America's 4.0%, and by 2013 it had reached 12.1%.
@@ -49,6 +69,14 @@ data:
             いいえ —— そもそも同じ物差しで測れません。IMF の中国値は都市労働者の調査にもとづき、系列は 2017 年からしかなく、农民工や就職できない卒業生は含みません。米国とユーロ圏の数字どうしはかなり比較可能です。本世紀の入口でユーロ圏 9.1%、米国 4.0%、2013 年にはユーロ圏が 12.1% まで上がりました。
           de: >
             Eigentlich nicht. Die chinesische Zahl des IWF stammt aus einer Erhebung bei städtischen Arbeitnehmern, die Reihe beginnt erst 2017, und sie sagt nichts über Wanderarbeiter oder Absolventen ohne Job. Die Zahlen für USA und Eurozone sind untereinander weit besser vergleichbar: Die Eurozone startete ins Jahrhundert mit 9,1% gegenüber 4,0% in den USA, 2013 stand sie bei 12,1%.
+          ko: >
+            그렇다고 보기 어렵습니다. 중국의 IMF 수치는 도시 근로자 조사에서 나온 것으로, 시계열이 2017년에야 시작되며 농민공이나 일자리를 못 구한 졸업생에 대해서는 아무것도 말해 주지 않습니다. 미국과 유로존 수치는 서로 비교하기가 훨씬 낫습니다. 유로존은 9.1%, 미국은 4.0%로 이번 세기를 시작했고, 유로존은 2013년 12.1%까지 치솟았습니다.
+          pl: >
+            Raczej nie. Liczba MFW dla Chin pochodzi z badania pracowników w miastach, szereg zaczyna się dopiero w 2017 r. i nic nie mówi o pracownikach migrujących ani o absolwentach, którzy nie mogą znaleźć pracy. Dane dla USA i strefy euro dają się porównywać znacznie lepiej: strefa euro weszła w ten wiek z bezrobociem 9,1% wobec 4,0% w Ameryce, a do 2013 r. doszła do 12,1%.
+          pt-br: >
+            Na verdade, não. O número do FMI para a China vem de uma pesquisa com trabalhadores urbanos, a série só começa em 2017 e não diz nada sobre trabalhadores migrantes nem sobre recém-formados que não conseguem emprego. Já os números dos EUA e da zona do euro se comparam muito melhor entre si: a zona do euro entrou neste século com 9,1%, contra 4,0% dos Estados Unidos, e em 2013 tinha chegado a 12,1%.
+          pt-pt: >
+            Nem por isso. O número do FMI para a China vem de um inquérito aos trabalhadores urbanos, a série só começa em 2017 e nada diz sobre os trabalhadores migrantes nem sobre os diplomados que não encontram emprego. Os números dos EUA e da área do euro comparam-se muito melhor entre si: a área do euro entrou neste século com 9,1%, contra 4,0% nos Estados Unidos, e em 2013 já tinha chegado aos 12,1%.
         confidence: 9
         reference:
           - docs/1-overview/03-three-economies/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué país tuvo peor inflación entre 2021 y 2023?
           ja: 2021–23 年は誰のインフレが厳しかったか?
           de: Wessen Inflation war 2021-23 am schlimmsten?
+          ko: 2021-23년 인플레이션은 어디가 가장 심했습니까?
+          pl: Czyja inflacja w latach 2021–23 była najgorsza?
+          pt-br: Quem teve a pior inflação em 2021-23?
+          pt-pt: Quem teve a pior inflação em 2021-23?
         answer:
           en: >
             Europe and the US, but for different reasons. America peaked at 8.0% in 2022 on strong demand and a tight labour market; the euro area at 8.4% on the energy shock. China barely moved (2.0% in 2022), and by 2023 its problem was the opposite one: consumer prices up just 0.2%. By 2025 all three were back near target — 1.9% in America, 2.0% in the euro area, 1.7% in China.
@@ -72,6 +104,14 @@ data:
             欧州と米国。ただし理由は異なります。米国が 2022 年に 8.0% まで上がったのは、力強い需要と張り詰めた労働市場。ユーロ圏が 8.4% へ跳ねたのはエネルギー・ショックです。中国はほぼ動かず (2022 年 2.0%)、2023 年には問題が逆でした。消費価格は 0.2% しか上がらなかったのです。2025 年には三家とも目標圏に戻っています。米国 1.9%、ユーロ圏 2.0%、中国 1.7%。
           de: >
             Europa und die USA, allerdings aus unterschiedlichen Gründen. Amerika erreichte 2022 die 8,0% — starke Nachfrage und ein angespannter Arbeitsmarkt; die Eurozone die 8,4% — der Energieschock. China blieb fast unberührt (2,0% 2022) und hatte 2023 das gegenteilige Problem: Die Verbraucherpreise stiegen nur um 0,2%. 2025 lagen alle drei wieder am Ziel: 1,9% in den USA, 2,0% in der Eurozone, 1,7% in China.
+          ko: >
+            유럽과 미국이지만 이유는 달랐습니다. 미국은 강한 수요와 빡빡한 노동시장 탓에 2022년 8.0%로 정점을 찍었고, 유로존은 에너지 충격으로 8.4%까지 올랐습니다. 중국은 거의 움직이지 않았고(2022년 2.0%), 2023년에는 오히려 정반대가 문제였습니다. 소비자물가가 0.2% 오르는 데 그친 것입니다. 2025년에는 셋 모두 목표 부근으로 돌아왔습니다. 미국 1.9%, 유로존 2.0%, 중국 1.7%입니다.
+          pl: >
+            Europy i USA, ale z różnych powodów. W Ameryce szczyt wyniósł 8,0% w 2022 r. przy silnym popycie i napiętym rynku pracy, w strefie euro 8,4% w wyniku szoku energetycznego. W Chinach ceny ledwie drgnęły (2,0% w 2022 r.), a w 2023 r. problem był już odwrotny: ceny konsumpcyjne wzrosły zaledwie o 0,2%. W 2025 r. wszystkie trzy gospodarki były z powrotem blisko celu – 1,9% w Ameryce, 2,0% w strefie euro, 1,7% w Chinach.
+          pt-br: >
+            Europa e EUA, mas por motivos diferentes. Nos Estados Unidos, o pico foi de 8,0% em 2022, puxado por demanda forte e mercado de trabalho aquecido; na zona do euro, de 8,4%, por causa do choque de energia. A China mal se mexeu (2,0% em 2022) e, em 2023, seu problema era o oposto: os preços ao consumidor subiram só 0,2%. Em 2025, os três já estavam de volta para perto da meta: 1,9% nos Estados Unidos, 2,0% na zona do euro e 1,7% na China.
+          pt-pt: >
+            A Europa e os EUA, mas por razões diferentes. Os Estados Unidos atingiram o pico de 8,0% em 2022, devido à procura forte e a um mercado de trabalho apertado; a área do euro chegou aos 8,4% com o choque energético. A China mal mexeu (2,0% em 2022) e, em 2023, o seu problema era o oposto: os preços no consumidor subiram apenas 0,2%. Em 2025, as três já estavam de volta às imediações da meta: 1,9% nos Estados Unidos, 2,0% na área do euro e 1,7% na China.
         confidence: 9
         reference:
           - docs/1-overview/03-three-economies/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Quién está creciendo de verdad?
           ja: 実際に伸びているのは誰か?
           de: Wächst überhaupt noch jemand?
+          ko: 실제로 성장하는 곳은 어디입니까?
+          pl: Kto tak naprawdę rośnie?
+          pt-br: Quem está crescendo de verdade?
+          pt-pt: Quem está realmente a crescer?
         answer:
           en: >
             China — but less than it used to. In 2025 it grew 4.5% against America's 2.2% and the euro area's 1.2%, yet that is roughly half the 8.5% it managed in 2000. The euro area has been the laggard for fifteen years, bar the reopening bounce of 2021 (+6.2%).
@@ -95,6 +139,14 @@ data:
             中国 —— ただし往年ほどではありません。2025 年は中国 4.5%、米国 2.2%、ユーロ圏 1.2% で、2000 年の 8.5% のほぼ半分です。ユーロ圏は 15 年続けて後れを取り続けていて、2021 年の再開相場 (+6.2%) だけが例外でした。
           de: >
             China — aber langsamer als früher. 2025 wuchs China um 4,5% gegenüber 2,2% in den USA und 1,2% in der Eurozone; das ist aber etwa die Hälfte der 8,5% aus dem Jahr 2000. Die Eurozone hinkt seit fünfzehn Jahren hinterher, einzige Ausnahme ist der Wiedereröffnungs-Schub 2021 (+6,2%).
+          ko: >
+            중국입니다. 다만 예전만은 못합니다. 2025년 성장률은 4.5%로 미국의 2.2%, 유로존의 1.2%를 웃돌았지만, 2000년에 기록한 8.5%의 절반 수준입니다. 유로존은 경제 재개 반등이 나타난 2021년(+6.2%)을 빼면 15년째 뒤처져 있습니다.
+          pl: >
+            Chiny – choć wolniej niż kiedyś. W 2025 r. urosły o 4,5% wobec 2,2% w Ameryce i 1,2% w strefie euro, ale to mniej więcej połowa z 8,5%, które osiągały w 2000 r. Strefa euro od piętnastu lat wlecze się w ogonie, nie licząc odbicia po otwarciu gospodarek w 2021 r. (+6,2%).
+          pt-br: >
+            A China, mas menos do que antes. Em 2025 ela cresceu 4,5%, contra 2,2% dos Estados Unidos e 1,2% da zona do euro, mas isso é mais ou menos a metade dos 8,5% que conseguia em 2000. A zona do euro é a lanterninha há quinze anos, tirando o repique da reabertura em 2021 (+6,2%).
+          pt-pt: >
+            A China, mas menos do que antes. Em 2025 cresceu 4,5%, contra 2,2% dos Estados Unidos e 1,2% da área do euro, mas isso é cerca de metade dos 8,5% que conseguia em 2000. A área do euro anda há quinze anos na cauda, com exceção do salto da reabertura em 2021 (+6,2%).
         confidence: 9
         reference:
           - docs/1-overview/03-three-economies/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Cuánta deuda pública tiene realmente China?
           ja: 中国の政府債務は実際にどのくらいか?
           de: Wie viel Staatsschuld hat China wirklich?
+          ko: 중국의 정부부채는 실제로 얼마나 됩니까?
+          pl: Ile długu publicznego naprawdę mają Chiny?
+          pt-br: Qual é, afinal, o tamanho da dívida pública da China?
+          pt-pt: Quanta dívida pública tem realmente a China?
         answer:
           en: >
             The official number is 94% of GDP in 2025, up from 23% in 2000 — now above the euro area's 88%, though still far below America's 124%. The debate is about what counts: the official figure includes the financing vehicles local governments lean on, which many analysts treat as off-budget debt, and a wider count pushes the number considerably higher.
@@ -118,6 +174,14 @@ data:
             公式数字は 2025 年の GDP 比 94%、2000 年は 23% で、ユーロ圏の 88% を上回りつつも米国の 124% には遠く及びません。議論の焦点は何を数えるかです。公式数字には地方政府の融資平台が含まれており、多くのアナリストは予算外債務とみなします。より広く数えれば数は considerably っと高くなります。
           de: >
             Die offizielle Zahl sind 94% des BIP 2025, nach 23% im Jahr 2000 — damit über den 88% der Eurozone, aber weit unter den 124% der USA. Streitig ist, was mitgezählt wird: Die offizielle Rechnung enthält die Finanzierungsgesellschaften der Kommunen, die viele Ökonomen als Budgetverschuldung außerhalb des Haushalts behandeln; zählt man sie breiter, liegt die Zahl deutlich höher.
+          ko: >
+            공식 수치는 2000년 GDP의 23%에서 2025년 94%로 높아졌습니다. 이제 유로존의 88%를 넘어섰지만 미국의 124%에는 여전히 크게 못 미칩니다. 쟁점은 무엇을 셈에 넣느냐입니다. 공식 수치에는 지방정부가 기대는 자금조달기구가 포함되는데, 많은 분석가는 이를 예산 외 부채로 보며, 범위를 더 넓혀 세면 수치는 상당히 높아집니다.
+          pl: >
+            Oficjalnie 94% PKB w 2025 r., wobec 23% w 2000 r. – to już więcej niż 88% w strefie euro, choć wciąż dużo mniej niż 124% w Ameryce. Spór dotyczy tego, co należy wliczać: oficjalna liczba obejmuje wehikuły finansowe, na których opierają się samorządy lokalne i które wielu analityków traktuje jako dług pozabudżetowy, a szersze ujęcie podnosi ten wynik znacznie wyżej.
+          pt-br: >
+            O número oficial é de 94% do PIB em 2025, contra 23% em 2000, já acima dos 88% da zona do euro, embora ainda muito abaixo dos 124% dos Estados Unidos. A discussão é sobre o que entra na conta: o dado oficial inclui os veículos de financiamento em que os governos locais se apoiam, que muitos analistas tratam como dívida fora do orçamento, e uma conta mais ampla empurra o número bem para cima.
+          pt-pt: >
+            O número oficial é de 94% do PIB em 2025, contra 23% em 2000: já está acima dos 88% da área do euro, embora ainda muito abaixo dos 124% dos Estados Unidos. O debate é sobre o que conta: o valor oficial inclui os veículos de financiamento a que os governos locais recorrem, que muitos analistas tratam como dívida fora do orçamento, e uma contagem mais ampla faz subir consideravelmente o número.
         confidence: 8
         reference:
           - docs/1-overview/03-three-economies/en.md
@@ -130,6 +194,10 @@ data:
           es: Entonces, ¿quién está ganando?
           ja: では誰の勝ちなのか?
           de: Wer gewinnt also?
+          ko: 그래서 누가 이기고 있습니까?
+          pl: Kto więc wygrywa?
+          pt-br: Então, quem está ganhando?
+          pt-pt: Então quem está a ganhar?
         answer:
           en: >
             By jobs, America. By prices, nobody — all three are at target. By growth, China. By debt, the euro area. Each side keeps picking the dial that flatters it, which is why the argument never ends. Putting the three on one page lets you see which dial you had been choosing all along.
@@ -141,6 +209,14 @@ data:
             雇用なら米国。物価なら勝者なし、三家とも目標圏です。成長なら中国。債務ならユーロ圏。各国は自分に都合のよい目盛りを選び続けるので、議論は終わりません。三つを 1 ページに並べれば、自分がずっと選んでいた目盛りが目に入るはずです。
           de: >
             Bei Jobs die USA. Bei Preisen niemand — alle drei am Ziel. Beim Wachstum China. Bei der Schuldenlast die Eurozone. Jede Seite greift zu der Skala, die ihr schmeichelt, deshalb endet die Debatte nie. Alle drei auf einer Seite zu haben zeigt, welche Skala man die ganze Zeit gewählt hat.
+          ko: >
+            일자리로는 미국입니다. 물가로는 승자가 없습니다. 셋 다 목표 수준이기 때문입니다. 성장으로는 중국, 부채로는 유로존입니다. 저마다 자기에게 유리한 계기판만 골라 드니 논쟁이 끝날 리 없습니다. 세 곳을 한 페이지에 올려놓으면 그동안 내가 어떤 계기판을 골라 보고 있었는지가 드러납니다.
+          pl: >
+            Pod względem miejsc pracy – Ameryka. Pod względem cen – nikt, bo wszyscy trzej są przy celu. Pod względem wzrostu – Chiny. Pod względem długu – strefa euro. Każda strona wybiera ten wskaźnik, który jej schlebia, i dlatego spór nigdy się nie kończy. Zestawienie całej trójki na jednej stronie pozwala zobaczyć, po który wskaźnik sięgało się przez cały ten czas.
+          pt-br: >
+            No emprego, os Estados Unidos. Nos preços, ninguém: os três estão na meta. No crescimento, a China. Na dívida, a zona do euro. Cada lado sempre escolhe o ponteiro que o deixa melhor na foto, e por isso a discussão nunca termina. Colocar os três em uma mesma página permite ver qual ponteiro você vinha escolhendo o tempo todo.
+          pt-pt: >
+            No emprego, os Estados Unidos. Nos preços, ninguém: os três estão na meta. No crescimento, a China. Na dívida, a área do euro. Cada lado escolhe sempre o indicador que o favorece, e é por isso que a discussão nunca acaba. Pôr os três na mesma página permite-te ver que indicador andavas a escolher este tempo todo.
         confidence: 9
         reference:
           - docs/1-overview/03-three-economies/en.md
@@ -153,6 +229,10 @@ data:
           es: ¿Cómo se puntúa el gráfico de radar y por qué parece relativo?
           ja: レーダーチャートはどう採点されているのか。なぜ相対的に見えるのか。
           de: Wie wird das Radar-Diagramm bewertet, und warum wirkt es relativ?
+          ko: 레이더 차트는 점수를 어떻게 매기며, 왜 상대적으로 보입니까?
+          pl: Jak punktowany jest wykres radarowy i dlaczego pokazuje wartości względne?
+          pt-br: Como é calculada a nota do gráfico de radar, e por que ele parece relativo?
+          pt-pt: Como é pontuado o gráfico de radar e porque parece relativo?
         answer:
           en: >
             The radar puts the United States, the euro area and China on four axes: jobs (unemployment, 2025: 4.4% / 6.4% / 5.1%), prices (inflation 2025: 1.9% / 2.0% / 1.7%, scored by distance from the 2% target), growth (real GDP, 2023-25 average: 2.6% / 0.8% / 4.9%) and fiscal space (government debt as a share of GDP, 2025: 124% / 88% / 94%). Each axis is rescaled between the best and the worst of the three: 100 is the leader on that dial, 0 the laggard, and every axis runs so that more is better (less unemployment, closer to 2%, faster growth, less debt). So the shapes show relative standing, not absolute levels: America tops the jobs axis and bottoms the debt axis; the euro area tops prices and debt and is last on jobs and growth; China tops growth and is last on prices. The area of a shape is not a score - read the shapes, not the areas. That is the point of the chart: each of the three wins one argument and loses another, which is why no single scoreboard can settle the debate.
@@ -164,6 +244,14 @@ data:
             レーダーチャートは米国、ユーロ圏、中国を四本の軸に置く:雇用(失業率、2025 年:4.4% / 6.4% / 5.1%)、物価(インフレ率 2025 年:1.9% / 2.0% / 1.7%、2% 目標からの距離で採点)、成長(実質 GDP、2023–25 年の平均:2.6% / 0.8% / 4.9%)、財政の余力(政府債務の GDP 比、2025 年:124% / 88% / 94%)。各軸は三者の最良と最悪の間で目盛りを取る:100 はそのメーターのリーダー、0 は後れ取りで、どの軸も「大きいほど良い」方向(失業は少ない、2% に近い、成長は速い、債務は少ない)に合わせてある。つまり図形が示すのは相対的な位置であって水準そのものではない。米国は雇用でトップ、債務で最下位、ユーロ圏は物価と債務でトップ、雇用と成長で最下位、中国は成長でトップ、物価で最下位。図形の面積はスコアではない——面積ではなく形を読む。これがこの図の意図で、三者はそれぞれ一つの論争に勝ち一つの論争に負ける。だから一枚のランキングでは議論は決着しない。
           de: >
             Das Radar-Diagramm setzt die USA, die Eurozone und China auf vier Achsen: Beschäftigung (Arbeitslosenquote 2025: 4,4 % / 6,4 % / 5,1 %), Preise (Inflation 2025: 1,9 % / 2,0 % / 1,7 %, bewertet nach dem Abstand zum 2-%-Ziel), Wachstum (realtes BIP, Mittel 2023-25: 2,6 % / 0,8 % / 4,9 %) und finanzieller Spielraum (Staatsverschuldung als Anteil des BIP, 2025: 124 % / 88 % / 94 %). Jede Achse wird zwischen dem Besten und dem Schlechtesten der drei neu skaliert: 100 ist der Führende auf dieser Skala, 0 der Zurückliegende, und jede Achse läuft in der Richtung, in der mehr besser ist (weniger Arbeitslosigkeit, näher an 2 %, mehr Wachstum, weniger Schulden). Die Formen zeigen also relative Positionen, keine absoluten Niveaus: Die USA führen bei der Beschäftigung und liegen bei den Schulden hinten; die Eurozone führt bei Preisen und Schulden und liegt bei Beschäftigung und Wachstum hinten; China führt beim Wachstum und liegt bei den Preisen hinten. Die Fläche einer Form ist keine Punktzahl - lesen Sie die Formen, nicht die Flächen. Genau darum geht es auf der Grafik: Jede der drei gewinnt ein Argument und verliert ein anderes, und deshalb kann keine Tabelle die Debatte entscheiden.
+          ko: >
+            레이더 차트는 미국, 유로존, 중국을 네 개의 축에 놓습니다. 일자리(2025년 실업률: 4.4% / 6.4% / 5.1%), 물가(2025년 인플레이션: 1.9% / 2.0% / 1.7%, 2% 목표와의 거리로 채점), 성장(실질 GDP, 2023-25년 평균: 2.6% / 0.8% / 4.9%), 재정 여력(2025년 GDP 대비 정부부채: 124% / 88% / 94%)입니다. 각 축은 세 곳 중 최고와 최저를 기준으로 다시 환산합니다. 100은 그 계기판의 선두, 0은 꼴찌이며, 모든 축은 값이 클수록 좋도록 맞췄습니다(실업은 적을수록, 물가는 2%에 가까울수록, 성장은 빠를수록, 부채는 적을수록). 따라서 도형은 절대 수준이 아니라 상대적 위치를 보여줍니다. 미국은 일자리 축에서 1위, 부채 축에서 꼴찌입니다. 유로존은 물가와 부채에서 1위, 일자리와 성장에서 꼴찌입니다. 중국은 성장에서 1위, 물가에서 꼴찌입니다. 도형의 면적은 점수가 아니므로 면적이 아니라 모양을 읽어야 합니다. 이것이 이 차트의 핵심입니다. 셋 다 어떤 논쟁에서는 이기고 다른 논쟁에서는 지기 때문에, 점수판 하나로는 승부를 가릴 수 없습니다.
+          pl: >
+            Radar ustawia Stany Zjednoczone, strefę euro i Chiny na czterech osiach: praca (bezrobocie w 2025 r.: 4,4% / 6,4% / 5,1%), ceny (inflacja w 2025 r.: 1,9% / 2,0% / 1,7%, punktowana według odległości od 2-procentowego celu), wzrost (realny PKB, średnia z lat 2023–25: 2,6% / 0,8% / 4,9%) i przestrzeń fiskalna (dług publiczny jako odsetek PKB w 2025 r.: 124% / 88% / 94%). Każda oś jest przeskalowana między najlepszym a najgorszym wynikiem z tej trójki: 100 to lider danego wskaźnika, 0 to maruder, a na każdej osi więcej znaczy lepiej (niższe bezrobocie, bliżej 2%, szybszy wzrost, mniejszy dług). Kształty pokazują więc pozycję względną, a nie poziomy bezwzględne: Ameryka jest pierwsza na osi pracy i ostatnia na osi długu; strefa euro prowadzi w cenach i długu, a zamyka stawkę w pracy i wzroście; Chiny wygrywają we wzroście i są ostatnie w cenach. Pole figury nie jest wynikiem punktowym – należy czytać kształty, a nie pola. I o to właśnie chodzi w tym wykresie: każdy z trójki wygrywa jeden spór, a przegrywa inny, dlatego żadna pojedyncza tablica wyników nie rozstrzygnie tej debaty.
+          pt-br: >
+            O radar coloca Estados Unidos, zona do euro e China em quatro eixos: emprego (desemprego, 2025: 4,4% / 6,4% / 5,1%), preços (inflação 2025: 1,9% / 2,0% / 1,7%, pontuada pela distância da meta de 2%), crescimento (PIB real, média de 2023-25: 2,6% / 0,8% / 4,9%) e espaço fiscal (dívida pública como proporção do PIB, 2025: 124% / 88% / 94%). Cada eixo é reescalado entre o melhor e o pior dos três: 100 é o líder naquele ponteiro, 0 é o último colocado, e em todos os eixos mais é melhor (menos desemprego, mais perto de 2%, crescimento mais rápido, menos dívida). Por isso os formatos mostram a posição relativa, e não níveis absolutos: os Estados Unidos ficam no topo no eixo do emprego e no fundo no da dívida; a zona do euro lidera em preços e dívida e é a última em emprego e crescimento; a China lidera em crescimento e é a última em preços. A área de uma figura não é uma nota: leia os formatos, não as áreas. É esse o sentido do gráfico: cada um dos três ganha uma discussão e perde outra, e é por isso que nenhum placar único resolve o debate.
+          pt-pt: >
+            O radar coloca os Estados Unidos, a área do euro e a China em quatro eixos: emprego (taxa de desemprego, 2025: 4,4% / 6,4% / 5,1%), preços (inflação em 2025: 1,9% / 2,0% / 1,7%, pontuada pela distância à meta de 2%), crescimento (PIB real, média de 2023-25: 2,6% / 0,8% / 4,9%) e margem orçamental (dívida pública em percentagem do PIB, 2025: 124% / 88% / 94%). Cada eixo é reescalado entre o melhor e o pior dos três: 100 é quem lidera nesse indicador, 0 é o último, e em todos os eixos mais é melhor (menos desemprego, mais perto dos 2%, crescimento mais rápido, menos dívida). Por isso, as formas mostram posições relativas e não níveis absolutos: os Estados Unidos são primeiros no eixo do emprego e últimos no da dívida; a área do euro é primeira nos preços e na dívida e última no emprego e no crescimento; a China é primeira no crescimento e última nos preços. A área de uma forma não é uma pontuação: lê as formas, não as áreas. É esse o sentido do gráfico: cada um dos três ganha uma discussão e perde outra, e é por isso que nenhum marcador único consegue encerrar o debate.
         confidence: 9
         reference:
           - docs/1-overview/03-three-economies/en.md

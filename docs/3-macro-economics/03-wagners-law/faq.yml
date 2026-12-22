@@ -6,6 +6,10 @@ data:
       es: ley de Wagner
       ja: ワーグナーの法則
       de: Wagners Gesetz
+      ko: Wagner's law
+      pl: Prawo Wagnera
+      pt-br: Lei de Wagner
+      pt-pt: Lei de Wagner
     qa:
       - id: does-wagners-law-still-hold
         question:
@@ -14,6 +18,10 @@ data:
           es: ¿La ley de Wagner sigue cumpliéndose?
           ja: ワーグナーの法則は今も成り立つか？
           de: Gilt Wagners Gesetz noch?
+          ko: Wagner's law는 여전히 유효합니까?
+          pl: Czy prawo Wagnera nadal działa?
+          pt-br: A lei de Wagner ainda vale?
+          pt-pt: A lei de Wagner ainda se verifica?
         answer:
           en: >
             Yes, and China is the textbook case: per-capita GDP went from $951 in 2000 to $12,969 in 2024 while the government revenue share doubled from 13.4% to 26.4%. Urbanisation, social insurance and infrastructure all swelled together with incomes. The law says richer people ask for more public services, and the government ends up taking a bigger slice of the economy.
@@ -25,6 +33,14 @@ data:
             成り立ち、中国が教科書の例になっている。人当たり GDP は 2000 年の 951 ドルから 2024 年の 12,969 ドルへ、政府収入の比率は 13.4% から 26.4% へ倍増した。都市化、社会保障、インフラが所得と一緒に膨らんだ。この法則は「豊かになるほど公的サービスを多く求めるので、政府が経済から取る割合も大きくなる」という意味である。
           de: >
             Ja, und China ist der Lehrbuchfall: Das BIP pro Kopf stieg von 951 Dollar (2000) auf 12.969 (2024), während der Anteil der Staatseinnahmen am BIP sich von 13,4% auf 26,4% verdoppelte. Urbanisierung, Sozialversicherung und Infrastruktur wuchsen gemeinsam mit den Einkommen. Das Gesetz besagt: Wer reicher wird, verlangt mehr öffentliche Leistungen, und so nimmt der Staat einen größeren Teil der Wirtschaft.
+          ko: >
+            그렇습니다. 중국이 교과서 같은 사례입니다. 1인당 GDP가 2000년 951달러에서 2024년 12,969달러로 늘어나는 동안 정부 수입 비중은 13.4%에서 26.4%로 두 배가 됐습니다. 도시화와 사회보험, 인프라가 소득과 함께 한꺼번에 불어났습니다. 이 법칙은 사람들이 부유해질수록 더 많은 공공서비스를 요구하고, 결국 정부가 경제에서 더 큰 몫을 가져간다고 말합니다.
+          pl: >
+            Tak, a Chiny to przykład podręcznikowy: PKB na mieszkańca wzrósł z 951 USD w 2000 roku do 12 969 USD w 2024, a udział dochodów sektora rządowego w PKB podwoił się z 13,4% do 26,4%. Urbanizacja, ubezpieczenia społeczne i infrastruktura pęczniały razem z dochodami. Prawo to mówi, że bogatsi ludzie chcą więcej usług publicznych, więc państwo w końcu wykrawa dla siebie większy kawałek gospodarki.
+          pt-br: >
+            Sim, e a China é o exemplo de manual: o PIB per capita passou de US$ 951 em 2000 para US$ 12.969 em 2024, enquanto a parcela da receita do governo dobrou, de 13,4% para 26,4%. Urbanização, previdência social e infraestrutura incharam junto com a renda. A lei diz que gente mais rica pede mais serviços públicos, e o governo acaba abocanhando uma fatia maior da economia.
+          pt-pt: >
+            Sim, e a China é o caso de manual: o PIB per capita passou de 951 dólares em 2000 para 12 969 dólares em 2024, enquanto o peso das receitas públicas duplicou, de 13,4% para 26,4%. Urbanização, segurança social e infraestruturas incharam ao mesmo ritmo dos rendimentos. A lei diz que as pessoas mais ricas pedem mais serviços públicos, e o Estado acaba por ficar com uma fatia maior da economia.
         confidence: 9
         reference:
           - docs/3-macro-economics/03-wagners-law/en.md
@@ -36,6 +52,10 @@ data:
           es: ¿Por qué la línea de EE. UU. es casi vertical?
           ja: なぜ米国のラインはほぼ垂直なのか？
           de: Warum ist die US-Linie fast senkrecht?
+          ko: 미국의 선은 왜 거의 수직입니까?
+          pl: Dlaczego linia dla USA jest prawie pionowa?
+          pt-br: Por que a linha dos EUA é quase vertical?
+          pt-pt: Porque é que a linha dos EUA é quase vertical?
         answer:
           en: >
             Because the US is already far along the curve. Its per-capita GDP rose from about $37,101 in 2000 to $89,678 in 2024 - more than a doubling - yet the revenue share stayed flat around 30%, moving only between 28.2% and 32.4%. A country that is already rich keeps its government at roughly the same size: that is the second half of Wagner's story, government size converging in rich economies.
@@ -47,6 +67,14 @@ data:
             米国はすでにこの曲線のかなり後方にあるためである。人当たり GDP は 2000 年の 37,101 ドルから 2024 年の 89,678 ドルへ 2 倍以上伸びたのに、政府収入の比率は 30% 前後で平坦のまま、28.2% から 32.4% の間でしか動いていない。すでに豊かな国は政府の規模をほぼ一定に保つ。これがワーグナーの法則の後半、富裕経済で政府規模が収束する部分である。
           de: >
             Weil die USA auf dieser Kurve schon weit vorn sind. Ihr BIP pro Kopf stieg von rund 37.101 Dollar (2000) auf 89.678 (2024) - mehr als eine Verdopplung -, doch der Anteil blieb flach um 30% und bewegte sich nur zwischen 28,2% und 32,4%. Ein bereits reiches Land hält seinen Staat ungefähr gleich groß: das ist die zweite Hälfte von Wagners Gesetz, die Konvergenz der Staatsgröße in reichen Volkswirtschaften.
+          ko: >
+            미국은 이미 곡선을 한참 지나온 나라이기 때문입니다. 1인당 GDP는 2000년 약 37,101달러에서 2024년 89,678달러로 두 배 넘게 늘었지만, 정부 수입 비중은 28.2%에서 32.4% 사이를 오갔을 뿐 30% 안팎에서 제자리였습니다. 이미 부유한 나라는 정부 크기를 대체로 비슷하게 유지합니다. 부유한 경제에서는 정부 규모가 수렴한다는, Wagner 이야기의 후반부입니다.
+          pl: >
+            Bo USA są już daleko na tej krzywej. Ich PKB na mieszkańca wzrósł z około 37 101 USD w 2000 roku do 89 678 USD w 2024, czyli ponad dwukrotnie, a mimo to udział dochodów państwa trzymał się w okolicach 30%, wahając się tylko między 28,2% a 32,4%. Kraj, który już jest bogaty, utrzymuje państwo mniej więcej w tym samym rozmiarze: to druga połowa opowieści Wagnera, o tym, że wielkość sektora publicznego w bogatych gospodarkach się stabilizuje i upodabnia.
+          pt-br: >
+            Porque os EUA já estão bem adiantados na curva. Seu PIB per capita subiu de cerca de US$ 37.101 em 2000 para US$ 89.678 em 2024, mais que o dobro, mas a parcela da receita ficou estável em torno de 30%, oscilando apenas entre 28,2% e 32,4%. Um país que já é rico mantém o governo mais ou menos do mesmo tamanho: é a segunda metade da história de Wagner, a convergência do tamanho do governo nas economias ricas.
+          pt-pt: >
+            Porque os EUA já vão muito adiantados na curva. O seu PIB per capita subiu de cerca de 37 101 dólares em 2000 para 89 678 dólares em 2024 (mais do que duplicou), mas o peso das receitas manteve-se estável em torno dos 30%, oscilando apenas entre 28,2% e 32,4%. Um país que já é rico mantém o Estado mais ou menos do mesmo tamanho: é a segunda metade da história de Wagner, a convergência da dimensão do Estado nas economias ricas.
         confidence: 9
         reference:
           - docs/3-macro-economics/03-wagners-law/en.md
@@ -58,6 +86,10 @@ data:
           es: ¿Por qué la cuota de ingresos de la zona euro es del 46%?
           ja: ユーロ圏の政府収入比率はなぜ 46% なのか？
           de: Warum beträgt der Einnahmenanteil der Eurozone 46%?
+          ko: 유로존의 정부 수입 비중은 왜 46%나 됩니까?
+          pl: Dlaczego w strefie euro udział dochodów państwa wynosi 46%?
+          pt-br: Por que a parcela da receita na zona do euro é de 46%?
+          pt-pt: Porque é que o peso das receitas na área do euro é de 46%?
         answer:
           en: >
             It is the largest of the three and it has been stable for decades - the top plateau of the curve. Long-established welfare states collect a high and remarkably steady share of GDP, so on this chart the euro area sits well above the US and China without moving. Note that this is revenue, not spending: the euro area also carries the heaviest tax burden in this group.
@@ -69,6 +101,14 @@ data:
             三者の中で最も高く、数十年安定している。曲線の上部の台地がこれである。成熟した福祉国家は GDP の高位かつ異常に安定した割合を徴収し続けるため、この図ではユーロ圏は動かずに米国や中国を大きく上回る。注意すべきは、政府支出ではなく収入だということ。ユーロ圏はこのグループの中で租税負担も最も重い。
           de: >
             Der höchste der drei und seit Jahrzehnten stabil - das obere Plateau der Kurve. Etablierte Wohlfahrtsstaaten erheben einen hohen und bemerkenswert stabilen Anteil am BIP, weshalb die Eurozone im Diagramm deutlich über den USA und China liegt, ohne sich zu bewegen. Beachten Sie: das ist Einnahme, nicht Ausgabe; die Eurozone trägt in dieser Gruppe auch die schwerste Steuerlast.
+          ko: >
+            셋 가운데 가장 크며 수십 년 동안 안정적이었습니다. 곡선 꼭대기의 평탄한 고원인 셈입니다. 오래전에 자리 잡은 복지국가들은 GDP의 높고도 놀랄 만큼 일정한 몫을 거둬들이기 때문에, 이 차트에서 유로존은 움직임 없이 미국과 중국보다 한참 위에 있습니다. 이것은 지출이 아니라 수입이라는 점에 유의해야 합니다. 유로존은 이 그룹에서 조세 부담도 가장 무겁습니다.
+          pl: >
+            To najwyższy poziom w tej trójce i od dziesięcioleci stabilny, czyli górny płaskowyż krzywej. Państwa opiekuńcze z długim stażem ściągają dużą i zadziwiająco stałą część PKB, dlatego na tym wykresie strefa euro leży wyraźnie nad USA i Chinami i nigdzie się nie rusza. Uwaga: chodzi o dochody, nie o wydatki. Strefa euro dźwiga też w tej grupie najcięższe brzemię podatkowe.
+          pt-br: >
+            É a maior das três e está estável há décadas: é o platô no topo da curva. Estados de bem-estar social consolidados há muito tempo arrecadam uma parcela alta e notavelmente constante do PIB, por isso neste gráfico a zona do euro fica bem acima dos EUA e da China sem sair do lugar. Repare que se trata de receita, não de gasto: a zona do euro também carrega a carga tributária mais pesada do grupo.
+          pt-pt: >
+            É o maior dos três e tem-se mantido estável há décadas: o patamar no topo da curva. Os Estados-providência há muito consolidados arrecadam uma fatia do PIB elevada e notavelmente constante, pelo que neste gráfico a área do euro fica bem acima dos EUA e da China sem sair do sítio. Repara que se trata de receitas, não de despesa: a área do euro suporta também a carga fiscal mais pesada deste grupo.
         confidence: 8
         reference:
           - docs/3-macro-economics/03-wagners-law/en.md
@@ -80,6 +120,10 @@ data:
           es: ¿Una cuota de ingresos del 26% significa que el Gobierno gasta el 26% del PIB?
           ja: 収入比率 26% とは、政府が GDP の 26% を使うことを意味するか？
           de: Heißt ein Einnahmenanteil von 26%, dass der Staat auch 26% des BIP ausgibt?
+          ko: 수입 비중이 26%라면 정부가 GDP의 26%를 쓴다는 뜻입니까?
+          pl: Czy udział dochodów na poziomie 26% oznacza, że państwo wydaje 26% PKB?
+          pt-br: Uma parcela de receita de 26% significa que o governo gasta 26% do PIB?
+          pt-pt: Um peso das receitas de 26% significa que o Estado gasta 26% do PIB?
         answer:
           en: >
             No. The chart measures government revenue - the money that flows in - not what the government spends. Revenue and spending differ by the deficit: a government can collect 26% of GDP and spend more than that, which is how a deficit appears. The page also uses government revenue deliberately, because revenue is what ties directly to the size of the state in Wagner's argument.
@@ -91,6 +135,14 @@ data:
             違う。この図が測るのは政府収入（入ってくるお金）であって、政府の支出ではない。収入と支出の差が赤字であり、政府は GDP の 26% を集めてそれ以上を使うこともある。本ページが収入口径を採るのは、ワーグナーの議論では国家規模に直接結びつくのが収入だからである。
           de: >
             Nein. Das Diagramm misst die Staatseinnahmen - das Geld, das hereinkommt - nicht das, was der Staat ausgibt. Einnahmen und Ausgaben unterscheiden sich um das Defizit: Ein Staat kann 26% des BIP einnehmen und mehr ausgeben, so entsteht das Defizit. Die Seite verwendet bewusst Einnahmen, weil in Wagners Argument genau sie mit der Größe des Staates zusammenhängen.
+          ko: >
+            아닙니다. 이 차트가 재는 것은 정부가 쓰는 돈이 아니라 정부 수입, 즉 들어오는 돈입니다. 수입과 지출은 적자만큼 차이가 납니다. 정부는 GDP의 26%를 거두고 그보다 더 많이 쓸 수 있으며, 그렇게 해서 적자가 생깁니다. 이 페이지가 일부러 정부 수입을 쓰는 이유도 있습니다. Wagner의 논리에서 국가의 크기와 직접 맞닿는 것이 수입이기 때문입니다.
+          pl: >
+            Nie. Wykres mierzy dochody sektora rządowego, czyli pieniądze, które do niego wpływają, a nie to, ile wydaje. Dochody i wydatki różnią się o deficyt: państwo może zebrać 26% PKB i wydać więcej, i właśnie tak powstaje deficyt. Strona celowo posługuje się dochodami, bo to one w rozumowaniu Wagnera bezpośrednio wiążą się z rozmiarem państwa.
+          pt-br: >
+            Não. O gráfico mede a receita do governo, ou seja, o dinheiro que entra, e não o que o governo gasta. Receita e gasto diferem pelo déficit: um governo pode arrecadar 26% do PIB e gastar mais que isso, e é assim que surge um déficit. A página também usa a receita do governo de propósito, porque é a receita que se liga diretamente ao tamanho do Estado no argumento de Wagner.
+          pt-pt: >
+            Não. O gráfico mede as receitas públicas (o dinheiro que entra), não o que o Estado gasta. A diferença entre receitas e despesa é o défice: um governo pode arrecadar 26% do PIB e gastar mais do que isso, e é assim que surge um défice. A página também usa as receitas públicas de propósito, porque são as receitas que se ligam diretamente à dimensão do Estado no argumento de Wagner.
         confidence: 8
         reference:
           - docs/3-macro-economics/03-wagners-law/en.md
@@ -102,6 +154,10 @@ data:
           es: ¿Un Gobierno más grande es un Gobierno mejor?
           ja: 政府が大きいほどいいのか？
           de: Ist ein größerer Staat ein besserer Staat?
+          ko: 정부가 클수록 더 좋은 정부입니까?
+          pl: Czy większe państwo to lepsze państwo?
+          pt-br: Um governo maior significa um governo melhor?
+          pt-pt: Um Estado maior é um Estado melhor?
         answer:
           en: >
             No. Wagner's law is a description, not a recommendation: it says government size tends to grow with income, not that it should. Whether a larger public sector is good or bad depends on what it buys - and the answer differs by country. The chart also cannot tell you that a bigger share caused faster growth; the euro area has the largest revenue share of the three, and China the fastest growth, so the two plainly do not line up.
@@ -113,6 +169,14 @@ data:
             できない。ワーグナーの法則は説明であって推奨ではない。政府の規模は所得とともに大きくなる傾向を示すのであり、そうあるべきだと言っているのではない。大きな公共部門がよいかはどれだけ買い物をするかで、答えは国ごとに違う。この図から「比率が高いほど成長が速かった」とは言えない。ユーロ圏の収入比率は三者で最大、中国の成長は最速で、両者は単純には対応していない。
           de: >
             Nein. Wagners Gesetz ist eine Beschreibung, keine Empfehlung: Es sagt, dass die Staatsgröße mit dem Einkommen wächst, nicht dass sie wachsen sollte. Ob ein größerer öffentlicher Sektor gut oder schlecht ist, hängt davon ab, was er einkauft - und die Antwort unterscheidet sich von Land zu Land. Aus dem Diagramm lässt sich auch nicht ablesen, dass ein größerer Anteil schnelleres Wachstum verursacht habe: Die Eurozone hat den größten Einnahmenanteil, China das schnellste Wachstum; beides passt schlicht nicht zusammen.
+          ko: >
+            아닙니다. Wagner's law는 권고가 아니라 묘사입니다. 정부 규모가 소득과 함께 커지는 경향이 있다는 말이지, 커져야 한다는 말이 아닙니다. 공공부문이 큰 것이 좋은지 나쁜지는 그 돈으로 무엇을 사느냐에 달려 있고, 답은 나라마다 다릅니다. 또 이 차트는 정부 비중이 커서 성장이 빨라졌다고 말해 주지도 못합니다. 셋 중 수입 비중이 가장 큰 곳은 유로존이고 성장이 가장 빠른 곳은 중국이니, 둘은 분명히 따로 놉니다.
+          pl: >
+            Nie. Prawo Wagnera to opis, a nie zalecenie: mówi, że państwo zwykle rośnie wraz z dochodami, a nie że powinno. To, czy większy sektor publiczny jest dobry czy zły, zależy od tego, co za te pieniądze dostajemy, a odpowiedź różni się w zależności od kraju. Wykres nie powie też, że większy udział państwa przyspieszył wzrost; strefa euro ma najwyższy udział dochodów z tej trójki, a Chiny najszybszy wzrost, więc jedno z drugim ewidentnie się nie pokrywa.
+          pt-br: >
+            Não. A lei de Wagner é uma descrição, não uma recomendação: ela diz que o tamanho do governo tende a crescer com a renda, não que deveria crescer. Se um setor público maior é bom ou ruim depende do que ele compra, e a resposta muda de país para país. O gráfico também não permite dizer que uma fatia maior causou crescimento mais rápido; a zona do euro tem a maior parcela de receita das três, e a China, o crescimento mais rápido, então está claro que uma coisa não acompanha a outra.
+          pt-pt: >
+            Não. A lei de Wagner é uma descrição, não uma recomendação: diz que a dimensão do Estado tende a crescer com o rendimento, não que o deva fazer. Se um setor público maior é bom ou mau depende do que compra, e a resposta varia de país para país. O gráfico também não te pode dizer que uma fatia maior tenha causado um crescimento mais rápido; a área do euro tem o maior peso das receitas dos três e a China o crescimento mais rápido, pelo que é evidente que as duas coisas não andam alinhadas.
         confidence: 8
         reference:
           - docs/3-macro-economics/03-wagners-law/en.md
