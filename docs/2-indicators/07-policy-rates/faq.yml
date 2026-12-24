@@ -7,6 +7,10 @@ data:
       es: los tipos oficiales
       ja: 政策金利
       de: die Leitzinsen
+      ko: 정책금리
+      pl: stopy procentowe banków centralnych
+      pt-br: taxas básicas de juros
+      pt-pt: taxas diretoras
     qa:
       - id: what-is-policy-rate
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es un tipo oficial?
           ja: 政策金利とは？
           de: Was ist ein Leitzins?
+          ko: 정책금리란 무엇입니까?
+          pl: Czym jest stopa referencyjna?
+          pt-br: O que é a taxa básica de juros?
+          pt-pt: O que é uma taxa diretora?
         answer:
           en: >
             The price central banks charge for overnight money — the interest rate banks pay to borrow from the central bank. It is the anchor every other price leans on: your mortgage, your savings account, the exchange rate, and what stocks and houses are worth.
@@ -26,6 +34,14 @@ data:
             中央銀行が一晩のお金に対して設定する価格——銀行が中央銀行から借りる際に支払う金利のこと。住宅ローン、預金金利、為替レート、株式や住宅の価値がすべてここに依拠する。
           de: >
             Der Preis, den Zentralbanken für Geld über Nacht berechnen — der Zins, den Banken an die Zentralbank zahlen. Er ist der Anker, an dem sich jeder andere Preis ausrichtet: Ihre Hypothek, Ihr Sparkonto, der Wechselkurs und der Wert von Aktien und Immobilien.
+          ko: >
+            중앙은행이 하루짜리 자금에 매기는 가격, 즉 은행이 중앙은행에서 돈을 빌릴 때 내는 금리입니다. 다른 모든 가격이 기대는 닻과 같아서 주택담보대출, 예금 계좌, 환율, 그리고 주식과 주택의 가치가 여기에 달려 있습니다.
+          pl: >
+            To cena, jaką bank centralny ustala dla pieniądza na jedną noc – oprocentowanie, po którym banki pożyczają od banku centralnego. To kotwica, o którą opierają się wszystkie inne ceny: twój kredyt hipoteczny, konto oszczędnościowe, kurs walutowy oraz to, ile warte są akcje i domy.
+          pt-br: >
+            É o preço que os bancos centrais cobram pelo dinheiro de um dia para o outro: os juros que os bancos pagam para tomar emprestado do banco central. É a âncora em que todos os outros preços se apoiam: seu financiamento imobiliário, sua conta de poupança, a taxa de câmbio e quanto valem ações e imóveis.
+          pt-pt: >
+            É o preço que os bancos centrais cobram pelo dinheiro a um dia: a taxa de juro que os bancos pagam para se financiarem junto do banco central. É a âncora em que se apoiam todos os outros preços: o teu crédito à habitação, a tua conta poupança, a taxa de câmbio e o valor das ações e das casas.
         confidence: 10
         reference:
           - docs/2-indicators/07-policy-rates/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Cuáles son los tres actos de la última década de tipos oficiales?
           ja: 過去 10 年の政策金利の「3 幕」とは？
           de: Welches sind die drei Akte des vergangenen Jahrzehnts bei den Leitzinsen?
+          ko: 지난 10년 정책금리의 3막은 무엇입니까?
+          pl: Jakie są trzy akty ostatniej dekady w historii stóp procentowych?
+          pt-br: Quais são os três atos da última década nas taxas básicas de juros?
+          pt-pt: Quais são os três atos da última década nas taxas diretoras?
         answer:
           en: >
             A slow return to normal after the financial crisis (2015–19), the epic 2022–23 hikes against inflation (the Fed from 0 to 5.5%), and the last exit — the Bank of Japan leaving ultra-easy policy in 2024, ending a 30-year experiment. The ECB followed the Fed, but in smaller steps.
@@ -49,6 +69,14 @@ data:
             金融危機後のゆっくりした正常化への復帰(2015–19)、2022–23 年のインフレ対策の大幅引き上げ(Fed は 0 から 5.5% へ)、そして最後の幕——日本銀行が 2024 年に超宽松政策を撤回し、30 年の実験を終わらせた。ECB は Fed にならい、より小さなステップで追従した。
           de: >
             Die langsame Rückkehr zur Normalität nach der Finanzkrise (2015–19), die gewaltigen Erhöhungen 2022–23 gegen die Inflation (die Fed von 0 auf 5,5%) und der letzte Ausstieg — die Bank von Japan beendete 2024 die ultra-lockere Geldpolitik und damit ein 30-jähriges Experiment. Die EZB folgte der Fed, aber in kleineren Schritten.
+          ko: >
+            금융위기 이후의 더딘 정상화(2015~19년), 물가와 싸운 2022~23년의 기록적인 금리 인상(Fed는 0에서 5.5%까지), 그리고 마지막 퇴장입니다. 일본은행이 2024년 초완화 정책에서 빠져나오며 30년에 걸친 실험을 끝낸 것입니다. ECB는 Fed를 따랐지만 보폭은 더 작았습니다.
+          pl: >
+            Powolny powrót do normalności po kryzysie finansowym (2015–19), epickie podwyżki z lat 2022–23 w walce z inflacją (Fed od 0 do 5,5%) i ostatnie wyjście – Bank Japonii w 2024 roku porzucił ultraluźną politykę, kończąc 30-letni eksperyment. EBC poszedł w ślady Fed, ale mniejszymi krokami.
+          pt-br: >
+            Uma lenta volta ao normal depois da crise financeira (2015–19), a épica alta de 2022–23 contra a inflação (o Fed, de 0 a 5,5%) e a última saída: o Bank of Japan abandonando a política ultrafrouxa em 2024, o que encerrou um experimento de 30 anos. O ECB seguiu o Fed, mas em passos menores.
+          pt-pt: >
+            Um lento regresso à normalidade depois da crise financeira (2015–19), as subidas épicas de 2022–23 contra a inflação (a Fed de 0 para 5,5%) e a última saída: o Banco do Japão a abandonar a política ultraexpansionista em 2024, pondo fim a uma experiência de 30 anos. O BCE seguiu a Fed, mas em passos mais pequenos.
         confidence: 10
         reference:
           - docs/2-indicators/07-policy-rates/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Por qué la Fed bajó su tipo a cero después de 2008?
           ja: 2008 年後に Fed がゼロまで利下げしたのはなぜ？
           de: Warum senkte die Fed ihren Zins nach 2008 auf null?
+          ko: Fed는 2008년 이후 왜 금리를 0까지 내렸습니까?
+          pl: Dlaczego po 2008 roku Fed obniżył stopę do zera?
+          pt-br: Por que o Fed cortou sua taxa para zero depois de 2008?
+          pt-pt: Porque é que a Fed cortou a taxa para zero depois de 2008?
         answer:
           en: >
             Because the financial crisis had wrecked demand, and with inflation low the Fed pushed its rate down to pull the economy back up. The chart shows the other side of that story: the Fed then walked it back up slowly, from 0.38% in 2015 to 2.38% by 2018, before the crisis of 2020 pushed it back down to 0.12%.
@@ -72,6 +104,14 @@ data:
             金融危機で需要が壊れ、インフレも低かったため、Fed は景気を引き戻すために利下げした。図は その物語の反対側を示している。その後はゆっくり引き上げて、2015 年の 0.38% から 2018 年には 2.38% まで上がり、2020 年の危機で再び 0.12% へ引き下げられた。
           de: >
             Weil die Finanzkrise die Nachfrage zerstört hatte und die Inflation niedrig war, drückte die Fed ihren Zins, um die Wirtschaft wieder anzuziehen. Das Diagramm zeigt die andere Seite: Danach erhöhte die Fed den Zins langsam wieder — von 0,38% im Jahr 2015 auf 2,38% bis 2018 —, bevor die Krise 2020 ihn auf 0,12% zurückdrückte.
+          ko: >
+            금융위기로 수요가 무너진 데다 물가도 낮아, Fed는 경제를 다시 끌어올리려고 금리를 낮췄습니다. 차트는 그 뒷이야기를 보여줍니다. Fed는 금리를 2015년 0.38%에서 2018년 2.38%까지 천천히 되돌려 놓았지만, 2020년 위기가 다시 0.12%로 끌어내렸습니다.
+          pl: >
+            Bo kryzys finansowy zdruzgotał popyt, a przy niskiej inflacji Fed ściął stopę, by wyciągnąć gospodarkę z dołka. Wykres pokazuje drugą stronę tej historii: potem Fed powoli podnosił ją z powrotem, z 0,38% w 2015 do 2,38% w 2018 roku, aż kryzys z 2020 roku znów zepchnął ją do 0,12%.
+          pt-br: >
+            Porque a crise financeira tinha arrasado a demanda e, com a inflação baixa, o Fed derrubou sua taxa para reerguer a economia. O gráfico mostra o outro lado dessa história: depois, o Fed a trouxe lentamente de volta para cima, de 0,38% em 2015 para 2,38% em 2018, antes que a crise de 2020 a empurrasse de novo para 0,12%.
+          pt-pt: >
+            Porque a crise financeira tinha arrasado a procura e, com a inflação baixa, a Fed empurrou a taxa para baixo para voltar a puxar pela economia. O gráfico mostra o outro lado dessa história: a Fed voltou depois a subi-la lentamente, de 0,38% em 2015 para 2,38% em 2018, antes de a crise de 2020 a empurrar de novo para 0,12%.
         confidence: 9
         reference:
           - docs/2-indicators/07-policy-rates/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Por qué el Banco de Japón salió el último?
           ja: 日本銀行が最後に見送ったのはなぜ？
           de: Warum zog sich die Bank von Japan zuletzt zurück?
+          ko: 일본은행은 왜 가장 늦게 빠져나왔습니까?
+          pl: Dlaczego Bank Japonii wyszedł jako ostatni?
+          pt-br: Por que o Bank of Japan foi o último a sair?
+          pt-pt: Porque é que o Banco do Japão foi o último a sair?
         answer:
           en: >
             Because Japan had been fighting deflation, not inflation, so it had no reason to raise rates while prices were flat or falling. It held its rate at ‑0.1% from 2016 all the way to 2023, then moved to 0.25% in 2024 and 0.5% in 2025 — ending a 30-year experiment in ultra-easy money.
@@ -95,6 +139,14 @@ data:
             日本が戦っていたのはインフレではなくデフレーションで、物価が横ばいか下落している間は引き上げる理由がなかったから。2016 年から 2023 年まで ‑0.1% に据え置き、2024 年に 0.25%、2025 年に 0.5% として、30 年の超宽松の実験に幕を下ろした。
           de: >
             Weil Japan gegen Deflation kämpfte, nicht gegen Inflation — bei flachen oder fallenden Preisen gab es keinen Grund für höhere Zinsen. Von 2016 bis 2023 hielt sie ihren Zins bei ‑0,1%, ging 2024 auf 0,25% und 2025 auf 0,5% und beendete damit ein 30-jähriges Experiment mit ultra-lockerer Geldpolitik.
+          ko: >
+            일본은 인플레이션이 아니라 디플레이션과 싸우고 있었기에, 물가가 제자리이거나 내려가는 동안에는 금리를 올릴 이유가 없었습니다. 일본은행은 2016년부터 2023년까지 금리를 ‑0.1%로 유지하다가 2024년 0.25%, 2025년 0.5%로 올리며 30년에 걸친 초저금리 실험을 마감했습니다.
+          pl: >
+            Bo Japonia walczyła z deflacją, a nie z inflacją, więc nie miała powodu podnosić stóp, gdy ceny stały w miejscu lub spadały. Od 2016 aż do 2023 roku utrzymywała stopę na poziomie ‑0,1%, potem przeszła do 0,25% w 2024 i 0,5% w 2025 roku – kończąc 30-letni eksperyment z ultraluźnym pieniądzem.
+          pt-br: >
+            Porque o Japão vinha combatendo a deflação, não a inflação, então não tinha motivo para subir os juros com os preços estáveis ou em queda. Manteve sua taxa em ‑0,1% de 2016 até 2023, depois passou para 0,25% em 2024 e 0,5% em 2025, encerrando um experimento de 30 anos com dinheiro ultrabarato.
+          pt-pt: >
+            Porque o Japão andava a combater a deflação, e não a inflação, pelo que não tinha motivos para subir os juros enquanto os preços estavam estagnados ou a cair. Manteve a taxa em ‑0,1% desde 2016 até 2023 e depois passou para 0,25% em 2024 e 0,5% em 2025, pondo fim a uma experiência de 30 anos de dinheiro ultrabarato.
         confidence: 9
         reference:
           - docs/2-indicators/07-policy-rates/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Por qué el gráfico muestra los tipos a fin de año?
           ja: なぜ図は年末の金利を示しているのか？
           de: Warum zeigt das Diagramm Jahresendstände?
+          ko: 차트는 왜 연말 금리를 보여줍니까?
+          pl: Dlaczego wykres pokazuje stopy z końca roku?
+          pt-br: Por que o gráfico mostra as taxas de fim de ano?
+          pt-pt: Porque é que o gráfico mostra as taxas de final de ano?
         answer:
           en: >
             To keep one point per year and avoid a tangle of lines. The data are monthly BIS policy-rate series, and the chart takes the December value of each year. That is why the Fed line shows 5.38% for 2023 and 4.38% for both 2024 and 2025.
@@ -118,6 +174,14 @@ data:
             1 年に 1 点だけ残し、線が絡まないようにするため。元のデータは BIS の月次政策金利で、図は各年の 12 月の値を採用している。だから Fed の線は 2023 年が 5.38%、2024 年と 2025 年はともに 4.38% となる。
           de: >
             Um einen Punkt pro Jahr zu behalten und ein Gewirr von Linien zu vermeiden. Die Daten sind monatliche Leitzinsserien des BIS; das Diagramm nimmt den Dezemberwert jedes Jahres. Deshalb zeigt die Fed-Linie für 2023 5,38% und für 2024 wie 2025 je 4,38%.
+          ko: >
+            연간 점을 하나씩만 찍어 선이 어지럽게 엉키지 않게 하기 위해서입니다. 원자료는 BIS의 월간 정책금리 시계열이며, 차트는 매년 12월 값을 가져옵니다. 그래서 Fed의 선이 2023년에는 5.38%, 2024년과 2025년에는 모두 4.38%로 나타납니다.
+          pl: >
+            Żeby mieć jeden punkt na rok i uniknąć plątaniny linii. Dane to miesięczne szeregi stóp referencyjnych BIS, a wykres bierze z każdego roku wartość grudniową. Dlatego linia Fed pokazuje 5,38% dla 2023 roku oraz 4,38% zarówno dla 2024, jak i 2025.
+          pt-br: >
+            Para manter um ponto por ano e evitar um emaranhado de linhas. Os dados são séries mensais de taxas básicas de juros do BIS, e o gráfico pega o valor de dezembro de cada ano. É por isso que a linha do Fed mostra 5,38% em 2023 e 4,38% tanto em 2024 quanto em 2025.
+          pt-pt: >
+            Para ter um ponto por ano e evitar um emaranhado de linhas. Os dados são séries mensais de taxas diretoras do BIS, e o gráfico usa o valor de dezembro de cada ano. É por isso que a linha da Fed mostra 5,38% em 2023 e 4,38% tanto em 2024 como em 2025.
         confidence: 9
         reference:
           - docs/2-indicators/07-policy-rates/en.md

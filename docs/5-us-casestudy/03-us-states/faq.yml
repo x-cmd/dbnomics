@@ -7,6 +7,10 @@ data:
       es: los estados de EE. UU.
       ja: アメリカの州
       de: die US-Bundesstaaten
+      ko: 미국 주
+      pl: Stany USA
+      pt-br: Estados dos EUA
+      pt-pt: estados dos EUA
     qa:
       - id: is-gdp-per-capita-a-good-proxy-for-living-standards
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿El PIB per cápita mide bien cómo viven las personas?
           ja: 一人当たり GDP は生活水準を正しく示すか？
           de: Ist das BIP pro Kopf ein gutes Maß dafür, wie gut die Menschen leben?
+          ko: 1인당 GDP는 사람들이 얼마나 잘사는지 재는 공정한 척도인가요?
+          pl: Czy PKB per capita to uczciwa miara tego, jak dobrze żyją ludzie?
+          pt-br: O PIB per capita é uma medida justa de quão bem as pessoas vivem?
+          pt-pt: O PIB per capita é uma medida justa do nível de vida das pessoas?
         answer:
           en: >
             It is a proxy, not a verdict, and it has a well-known flaw: it measures output, not what reaches people. New York at $116.9k and Mississippi at $53.8k is a factor of 2.2 — but the gap in what a worker actually earns is much wider, because GDP counts what companies produce, not what households keep. Delaware at $105.5k is fourth in the chart largely because of corporate registrations and pharmaceutical shells rather than local output. Treat the ranking as "how much happens to be produced here per head", not "how rich the residents are".
@@ -26,6 +34,14 @@ data:
             代理指標であって判決ではなく、よく知られた穴がある——測るのは産出ではなく人々に届く分だ。ニューヨーク 11.69 万ドルとミシシッピ 5.38 万ドルで 2.2 倍だが、勤め手の実際の収入差はもっと広い。GDP は企業が何を作ったかを数えるのであって、家計がいくら取り残したかではない。デラウェアが 4 位の 10.55 万ドルなのは、主に会社の登録と製薬の外殻会社によるもので、地元の産出ではない。順位は「ここ 1 人あたりの産出」と読むべきで、「住民の豊かさ」と読むべきではない。
           de: >
             Es ein Näherungswert, kein Urteil, und er hat einen bekannten Schönheitsfehler: Er misst die Produktion, nicht das, was bei den Menschen ankommt. New York mit 116,9 Tsd. USD und Mississippi mit 53,8 Tsd. USD ist Faktor 2,2 — die Lücke beim tatsächlich verdienten Lohn ist aber weit größer, weil das BIP zählt, was Unternehmen produzieren, nicht was Haushalte behalten. Delaware mit 105,5 Tsd. USD auf Rang vier verdankt das vor allem Unternehmensregister und Pharma-Hüllgesellschaften, nicht lokaler Produktion. Lesen Sie die Rangliste als „wie viel pro Kopf hier produziert wird", nicht als „wie reich sind die Einwohner".
+          ko: >
+            대용 지표일 뿐 판결문은 아니며, 잘 알려진 결함이 있습니다. 사람들에게 돌아가는 몫이 아니라 생산량을 잰다는 점입니다. 뉴욕 $116.9k와 미시시피 $53.8k는 2.2배 차이지만, 노동자가 실제로 버는 돈의 격차는 훨씬 더 큽니다. GDP는 가계가 손에 쥐는 것이 아니라 기업이 생산한 것을 세기 때문입니다. 델라웨어가 $105.5k로 차트 4위인 것도 지역 생산보다는 법인 등록과 제약회사의 페이퍼컴퍼니 덕이 큽니다. 이 순위는 "주민이 얼마나 부유한가"가 아니라 "이곳에서 1인당 얼마나 생산된 것으로 잡히는가"로 받아들여야 합니다.
+          pl: >
+            To przybliżenie, nie wyrok, i ma dobrze znaną wadę: mierzy produkcję, a nie to, co trafia do ludzi. Nowy Jork ze 116,9 tys. dolarów i Missisipi z 53,8 tys. dolarów dzieli mnożnik 2,2 – ale przepaść w tym, ile faktycznie zarabia pracownik, jest znacznie większa, bo PKB liczy to, co produkują firmy, a nie to, co zostaje gospodarstwom domowym. Delaware ze 105,5 tys. dolarów zajmuje czwarte miejsce na wykresie w dużej mierze dzięki rejestracjom spółek i farmaceutycznym spółkom wydmuszkom, a nie lokalnej produkcji. Traktuj ten ranking jako „ile akurat produkuje się tu na głowę”, a nie „jak bogaci są mieszkańcy”.
+          pt-br: >
+            É uma aproximação, não um veredito, e tem uma falha bem conhecida: mede a produção, não o que chega às pessoas. Nova York, com US$ 116,9 mil, e Mississippi, com US$ 53,8 mil, têm uma diferença de 2,2 vezes, mas a distância no que um trabalhador de fato ganha é muito maior, porque o PIB conta o que as empresas produzem, não o que fica com as famílias. Delaware, com US$ 105,5 mil, é o quarto no gráfico em grande parte por causa de registros de empresas e de fachadas farmacêuticas, mais do que pela produção local. Leia o ranking como "quanto calha de ser produzido aqui por cabeça", e não como "quão ricos são os moradores".
+          pt-pt: >
+            É uma aproximação, não um veredito, e tem um defeito bem conhecido: mede a produção, não o que chega às pessoas. Entre os 116,9 mil dólares de Nova Iorque e os 53,8 mil do Mississípi há um fator de 2,2 — mas o fosso naquilo que um trabalhador efetivamente ganha é muito maior, porque o PIB conta o que as empresas produzem, não aquilo com que as famílias ficam. O Delaware, com 105,5 mil dólares, é quarto no gráfico em grande parte por causa do registo de sociedades e de empresas de fachada farmacêuticas, e não da produção local. Encara a classificação como “quanto acontece ser produzido aqui por habitante”, e não “quão ricos são os residentes”.
         confidence: 9
         reference:
           - docs/5-us-casestudy/03-us-states/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Por qué falta Washington DC?
           ja: ワシントン DC がないのはなぜ？
           de: Warum fehlt Washington DC?
+          ko: 워싱턴 DC는 왜 빠졌나요?
+          pl: Dlaczego brakuje Waszyngtonu (DC)?
+          pt-br: Por que Washington DC não aparece?
+          pt-pt: Porque é que falta Washington DC?
         answer:
           en: >
             Because its per-capita GDP would not mean what it means for a state. DC's number is federal payroll landing in a tiny territory — the paychecks of people who work for the US government and live in a very small area. That would push it to the top of the chart for a reason that says nothing about local production. Washington DC is left out of every chart on this page for the same reason: its GDP is federal payroll landing in a tiny territory, so it would distort both the per-capita ranking and the treemap of state economies.
@@ -49,6 +69,14 @@ data:
             一人当たり GDP の意味が州の場合と違うからである。DC の数字は、連邦の給与がごく小さな領土に落ちたもの——米国政府に働き、小さな地域に住む人たちの給料だ。そのためDCは地元の産出とは無関係な理由でグラフの頂点飞来する。ワシントン DC がこのページのすべてのグラフから除外されているのも同じ理由だ。その GDP は連邦の給与がごく小さな領土に落ちたもので、人当たりランキングと州経済のツリーマップの双方を歪めてしまうからである。
           de: >
             Weil sein BIP pro Kopf nicht dasselbe bedeuten würde wie bei einem Staat. Washingtons Zahl ist Bundesgehalt, der auf einem winzigen Gebiet landet — die Gehälter derer, die für die US-Regierung arbeiten und in einem sehr kleinen Gebiet wohnen. Das würde DC aus einem Grund ganz nach oben auf die Grafik setzen, der über die lokale Produktion nichts sagt. Washington DC fehlt auf dieser Seite in jedem Diagramm aus demselben Grund: Sein BIP ist Bundesgehalt, der auf einem winzigen Gebiet landet, und würde damit sowohl die Pro-Kopf-Rangliste als auch die Baumkarte der Staatswirtschaften verzerren.
+          ko: >
+            DC의 1인당 GDP는 주의 1인당 GDP와 같은 의미가 아니기 때문입니다. DC의 수치는 아주 좁은 지역에 떨어지는 연방정부 급여, 즉 미국 정부를 위해 일하며 매우 작은 구역에 사는 사람들의 월급입니다. 그대로 넣으면 지역 생산과는 아무 상관 없는 이유로 차트 맨 위에 오르게 됩니다. 이 페이지의 모든 차트에서 워싱턴 DC를 뺀 것도 같은 이유입니다. DC의 GDP는 좁은 지역에 떨어지는 연방정부 급여여서, 1인당 순위와 주 경제 트리맵을 모두 왜곡하게 됩니다.
+          pl: >
+            Bo jego PKB per capita nie znaczyłby tego, co znaczy w przypadku stanu. Liczba dla DC to federalne płace lądujące na maleńkim terytorium – pensje ludzi, którzy pracują dla rządu USA i mieszkają na bardzo małym obszarze. Wypchnęłoby go to na szczyt wykresu z powodu, który nic nie mówi o lokalnej produkcji. Waszyngton (DC) pominięto na wszystkich wykresach tej strony z tego samego powodu: jego PKB to federalne płace lądujące na maleńkim terytorium, więc zniekształciłby zarówno ranking per capita, jak i mapę drzewa (treemap) gospodarek stanowych.
+          pt-br: >
+            Porque o PIB per capita de lá não significaria o que significa para um estado. O número de DC é a folha de pagamento federal caindo em um território minúsculo: os salários de quem trabalha para o governo dos EUA e vive em uma área muito pequena. Isso o jogaria para o topo do gráfico por um motivo que não diz nada sobre a produção local. Washington DC fica fora de todos os gráficos desta página pela mesma razão: seu PIB é a folha de pagamento federal caindo em um território minúsculo, o que distorceria tanto o ranking per capita quanto o treemap das economias estaduais.
+          pt-pt: >
+            Porque o seu PIB per capita não significaria o mesmo que significa para um estado. O número de DC corresponde à massa salarial federal concentrada num território minúsculo — os ordenados de pessoas que trabalham para o governo dos EUA e vivem numa área muito pequena. Isso atirá-la-ia para o topo do gráfico por um motivo que nada diz sobre a produção local. Washington DC fica de fora de todos os gráficos desta página pela mesma razão: o seu PIB é massa salarial federal concentrada num território minúsculo, pelo que distorceria tanto a classificação per capita como o treemap das economias estaduais.
         confidence: 9
         reference:
           - docs/5-us-casestudy/03-us-states/en.md
@@ -61,6 +89,10 @@ data:
           es: 'Los estados que parten de más abajo deberían alcanzar a los ricos: ¿por qué no cambió nada en 24 años?'
           ja: 出発点の低い州は追いつくはずなのに、24 年間何も変わらなかったのはなぜ？
           de: Staaten mit niedrigerem Ausgangsniveau sollten aufholen — warum hat sich in 24 Jahren nichts geändert?
+          ko: 부유한 주는 더 느리게 성장하고 다른 주가 따라잡아야 하는데, 왜 24년 동안 아무것도 달라지지 않았나요?
+          pl: Bogatsze stany powinny rosnąć wolniej, a reszta je doganiać – dlaczego przez 24 lata nic się nie zmieniło?
+          pt-br: Os estados mais ricos deveriam crescer mais devagar e os demais alcançá-los. Por que nada mudou em 24 anos?
+          pt-pt: Os estados mais ricos deviam crescer mais devagar e os outros aproximar-se — porque é que nada mudou em 24 anos?
         answer:
           en: >
             Because in the US the fast growers were not the poor ones. In real terms Mississippi grew 1.2% a year over 2000–24 against New York's 1.8%, so the gap widened rather than narrowed. The leaders were North Dakota (3.1% a year, shale oil), Nebraska, Montana and Utah; the losers were Michigan (0.5%, cars), Delaware (0.4%, pharma) and Connecticut and New Jersey — mid-rich states that lost their industry. So the gap is not a floor effect that fades with time; it is a race that keeps being re-run, with the leaders changing.
@@ -72,6 +104,14 @@ data:
             米国では成長が速かったのが、出発点の最も低かった州ではなかったからである。実質で 2000–24 年、ミシシッピは年 1.2%、ニューヨークは年 1.8% で、差は狭まらず広がった。先行したのは北ダコタ（実質年 3.1%、シェール原油）、ネブラスカ、モントナ、ユタで、負け組はミシガン（0.5%、自動車）、デラウェア（0.4%、製薬）、コネティカットとニュージャージー——産業を失った中堅の州である。つまりこの格差は時間とともに薄まる「下限効果」ではなく、勝ち手が入れ替わりながら毎回やり直されるレースである。
           de: >
             Weil in den USA die schnellen Wachsler nicht die Armen waren. Real wuchs Mississippi zwischen 2000 und 2024 um 1,2% pro Jahr gegenüber 1,8% für New York — die Lücke hat sich also verbreitert statt zu schrumpfen. Vorn lagen North Dakota (3,1% pro Jahr, Schieferöl), Nebraska, Montana und Utah; die Verlierer waren Michigan (0,5%, Autos), Delaware (0,4%, Pharma) sowie Connecticut und New Jersey — mittelreiche Staaten, die ihre Industrie verloren haben. Die Lücke ist also kein Bodeneffekt, der mit der Zeit verschwindet, sondern ein Rennen, das immer wieder neu ausgetragen wird und dessen Führende wechseln.
+          ko: >
+            미국에서는 빠르게 성장한 주가 가난한 주가 아니었기 때문입니다. 2000~24년 실질 기준으로 미시시피는 연 1.2%, 뉴욕은 1.8% 성장해 격차는 좁혀지기는커녕 벌어졌습니다. 선두는 노스다코타(연 3.1%, 셰일오일), 네브래스카, 몬태나, 유타였습니다. 뒤처진 곳은 미시간(0.5%, 자동차), 델라웨어(0.4%, 제약), 그리고 산업을 잃은 중상위 부유층 주인 코네티컷과 뉴저지였습니다. 따라서 이 격차는 시간이 지나면 사라지는 바닥 효과가 아닙니다. 선두가 바뀌어 가며 계속 다시 치러지는 경주입니다.
+          pl: >
+            Bo w USA szybko rosły wcale nie te biedne. W ujęciu realnym Missisipi rosło w latach 2000–24 o 1,2% rocznie wobec 1,8% w Nowym Jorku, więc przepaść się poszerzyła, zamiast zmaleć. Liderami były Dakota Północna (3,1% rocznie, ropa z łupków), Nebraska, Montana i Utah; przegranymi – Michigan (0,5%, samochody), Delaware (0,4%, farmacja) oraz Connecticut i New Jersey, średnio bogate stany, które straciły swój przemysł. Przepaść nie jest więc efektem niskiej bazy, który z czasem zanika; to wyścig rozgrywany wciąż od nowa, w którym zmieniają się liderzy.
+          pt-br: >
+            Porque, nos EUA, quem cresceu rápido não foram os pobres. Em termos reais, o Mississippi cresceu 1,2% ao ano entre 2000 e 2024, contra 1,8% de Nova York, e a distância aumentou em vez de diminuir. Os líderes foram Dakota do Norte (3,1% ao ano, petróleo de xisto), Nebraska, Montana e Utah; os perdedores foram Michigan (0,5%, automóveis), Delaware (0,4%, farmacêuticas) e Connecticut e Nova Jersey, estados de riqueza média-alta que perderam sua indústria. Ou seja, a distância não é um efeito de piso que se apaga com o tempo; é uma corrida que é disputada de novo a toda hora, com líderes que mudam.
+          pt-pt: >
+            Porque, nos EUA, os que cresceram depressa não foram os pobres. Em termos reais, o Mississípi cresceu 1,2% ao ano entre 2000 e 2024, contra 1,8% de Nova Iorque, pelo que o fosso aumentou em vez de diminuir. Os líderes foram o Dakota do Norte (3,1% ao ano, petróleo de xisto), o Nebraska, o Montana e o Utah; os perdedores foram o Michigan (0,5%, automóveis), o Delaware (0,4%, farmacêuticas) e o Connecticut e Nova Jérsia — estados medianamente ricos que perderam a sua indústria. Portanto, o fosso não é um efeito de ponto de partida que se esbate com o tempo; é uma corrida que está sempre a ser disputada de novo, com os líderes a mudar.
         confidence: 9
         reference:
           - docs/5-us-casestudy/03-us-states/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Qué estados están ganando y adónde fue la gente?
           ja: 勝っている州はどれか、人はどこへ移ったか？
           de: Welche Staaten gewinnen, und wohin sind die Menschen gegangen?
+          ko: 어느 주가 앞서가고 있으며, 사람들은 어디로 갔을까요?
+          pl: Które stany wygrywają i dokąd wyprowadzili się ludzie?
+          pt-br: Quais estados estão vencendo, e para onde foi a população?
+          pt-pt: Que estados estão a ganhar e para onde foram as pessoas?
         answer:
           en: >
             The last chart is the migration ledger, and it points at the same states. Since 2000 Nevada gained 63% of its 2000 population, Utah 58%, Idaho 56%, Texas 51% (+10.8m people) and Florida 46% (+7.4m). Only West Virginia actually shrank, by 2%. Note the mismatch worth knowing about: the population winners and the growth winners overlap only partly — Nevada gained people fast (63%) but its real GDP per capita grew only 0.93% a year, while Texas grew 1.56% and Utah 1.95%. Fast population growth is not the same thing as fast prosperity.
@@ -95,6 +139,14 @@ data:
             最後のグラフは人口移動の帳簿であり、同じ州を指している。2000 年以来、ネバダは 2000 年人口の 63% 増、ユタ 58%、アイダホ 56%、テキサス 51%（+1,080 万人）、フロリダ 46%（+740 万人）。実際に減ったのはウェストヴァージニアだけで、−2% だった。留意すべきズレがある——人口の勝者と成長の勝者は一部しか重ならない。ネバダは人口が 63% と速やかに増えたが、実質一人当たり GDP の成長は年 0.93% にすぎず、テキサス 1.56%、ユタ 1.95% だった。人口が速く増えることと、豊かさが速く増えることは同じではない。
           de: >
             Die letzte Grafik ist das Wanderungsbilanz, und sie zeigt auf dieselben Staaten. Seit 2000 gewann Nevada 63% seiner Bevölkerung von 2000, Utah 58%, Idaho 56%, Texas 51% (+10,8 Mio. Menschen) und Florida 46% (+7,4 Mio.). Nur West Virginia schrumpfte tatsächlich, um 2%. Beachten Sie eine Fehlanpassung: Die Gewinner bei der Bevölkerung und die Gewinner beim Wachstum überschneiden sich nur teilweise — Nevada gewann sehr schnell Leute (63%), sein reales BIP pro Kopf wuchs aber nur um 0,93% pro Jahr, während Texas 1,56% und Utah 1,95% erreichten. Schnelles Bevölkerungswachstum ist nicht dasselbe wie schnell wachsender Wohlstand.
+          ko: >
+            마지막 차트는 인구 이동의 장부인데, 가리키는 주들은 같습니다. 2000년 이후 네바다는 2000년 인구 대비 63%, 유타는 58%, 아이다호는 56%, 텍사스는 51%(+1,080만 명), 플로리다는 46%(+740만 명) 늘었습니다. 실제로 인구가 줄어든 곳은 웨스트버지니아뿐으로, 감소 폭은 2%입니다. 알아둘 만한 엇박자도 있습니다. 인구의 승자와 성장의 승자는 일부만 겹칩니다. 네바다는 인구가 빠르게 늘었지만(63%) 1인당 실질 GDP는 연 0.93% 성장에 그쳤고, 텍사스는 1.56%, 유타는 1.95% 성장했습니다. 인구가 빨리 는다고 살림살이도 빨리 느는 것은 아닙니다.
+          pl: >
+            Ostatni wykres to bilans migracyjny, który wskazuje te same stany. Od 2000 roku Nevada zyskała 63% liczby ludności z 2000 roku, Utah 58%, Idaho 56%, Teksas 51% (+10,8 mln osób), a Floryda 46% (+7,4 mln). Skurczyła się tylko Wirginia Zachodnia, o 2%. Warto zwrócić uwagę na pewien rozdźwięk: zwycięzcy w wyścigu o ludność i w wyścigu o wzrost pokrywają się tylko częściowo – Nevada szybko przyciągała ludzi (63%), ale jej realny PKB na mieszkańca rósł zaledwie o 0,93% rocznie, podczas gdy w Teksasie o 1,56%, a w Utah o 1,95%. Szybki przyrost ludności to nie to samo co szybki przyrost zamożności.
+          pt-br: >
+            O último gráfico é o livro-caixa das migrações, e ele aponta para os mesmos estados. Desde 2000, Nevada ganhou o equivalente a 63% da sua população de 2000, Utah 58%, Idaho 56%, o Texas 51% (+10,8 milhões de pessoas) e a Flórida 46% (+7,4 milhões). Só a Virgínia Ocidental de fato encolheu, em 2%. Repare num descompasso que vale a pena conhecer: os campeões de população e os campeões de crescimento só coincidem em parte — Nevada ganhou gente depressa (63%), mas seu PIB real per capita cresceu apenas 0,93% ao ano, enquanto o do Texas cresceu 1,56% e o de Utah, 1,95%. Ganhar população rápido não é o mesmo que enriquecer rápido.
+          pt-pt: >
+            O último gráfico é o balanço das migrações e aponta para os mesmos estados. Desde 2000, o Nevada ganhou o equivalente a 63% da população que tinha em 2000, o Utah 58%, o Idaho 56%, o Texas 51% (+10,8 milhões de pessoas) e a Florida 46% (+7,4 milhões). Só a Virgínia Ocidental encolheu de facto, em 2%. Há um desfasamento que vale a pena ter presente: os vencedores em população e os vencedores em crescimento só coincidem em parte. O Nevada ganhou gente depressa (63%), mas o seu PIB real per capita cresceu apenas 0,93% ao ano, enquanto o do Texas cresceu 1,56% e o do Utah 1,95%. Ganhar população depressa não é o mesmo que enriquecer depressa.
         confidence: 9
         reference:
           - docs/5-us-casestudy/03-us-states/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Por qué un estado con una economía débil nunca sufre una crisis de deuda como Grecia?
           ja: 経済が弱い州がギリシャのような債務危機を起こさないのはなぜか？
           de: Warum erlebt ein Bundesstaat mit schwacher Wirtschaft nie eine Schuldenkrise wie Griechenland?
+          ko: 경제가 약한 주는 왜 그리스 같은 부채위기를 겪지 않을까요?
+          pl: Dlaczego stan ze słabą gospodarką nigdy nie wpada w kryzys zadłużeniowy jak Grecja?
+          pt-br: Por que um estado com economia fraca nunca sofre uma crise de dívida como a da Grécia?
+          pt-pt: Porque é que um estado com uma economia fraca nunca sofre uma crise de dívida como a da Grécia?
         answer:
           en: >
             Three things tie the fifty state economies into one risk pool. Federal transfers: Washington funds the states and buffers a bad year. The Fed: one monetary policy and one currency for the whole country, so a state cannot outrun the cycle on its own. And Chapter 11: bankruptcy law applies inside the US, so a failing state or its companies restructure in court instead of defaulting on foreign debt. The level gaps stay — Mississippi is still last — but they never turn into the sovereign crises Europe gets.
@@ -118,6 +174,14 @@ data:
             50 州の経済をひとつのリスクプールに縛りつけるものが 3 つある。連邦の歳出——ワシントンが州に資金を配分し、悪い年を吸収する。Fed——全米共通の金融政策と共通の通貨なので、州が独自でサイクルから抜け出すことはできない。そして第 11 章——破産法は米国内で機能するから、破綻しそうな州やその中の企業は、対外債務の不払いではなく法廷で再編する。水準の格差は残る（ミシシッピはまだ最下位）が、ヨーロッパのような主権危機に化けることはない。
           de: >
             Drei Dinge binden die fünfzig Staatswirtschaften in einen gemeinsamen Risikopool. Bundestransfers: Washington finanziert die Staaten und fängt ein schlechtes Jahr ab. Die Fed: eine Geldpolitik und eine Währung für das ganze Land, sodass ein Staat dem Zyklus nicht eigenmächtig entkommen kann. Und Chapter 11: Das Insolvenzrecht gilt innerhalb der USA, sodass ein notleidender Staat oder seine Unternehmen sich vor Gericht neu aufstellen, statt an Auslandsschulden zu defaulten. Die Niveauunterschiede bleiben — Mississippi steht weiterhin hinten — aber sie werden nie zu den Staatskrisen, die Europa erlebt.
+          ko: >
+            50개 주 경제를 하나의 위험 분담 공동체로 묶는 장치는 세 가지입니다. 첫째, 연방 이전지출입니다. 워싱턴이 주에 자금을 지원해 어려운 해의 충격을 덜어 줍니다. 둘째, 연준입니다. 나라 전체가 하나의 통화정책과 하나의 통화를 쓰기 때문에 어느 주도 혼자서 경기 순환을 앞질러 갈 수 없습니다. 셋째, 챕터 11입니다. 미국 안에서는 파산법이 적용되므로, 무너지는 주나 그 지역 기업은 대외채무를 디폴트하는 대신 법원에서 구조조정을 합니다. 소득 수준의 격차는 남아 미시시피는 여전히 꼴찌지만, 그 격차가 유럽식 국가채무 위기로 번지지는 않습니다.
+          pl: >
+            Trzy rzeczy wiążą gospodarki pięćdziesięciu stanów we wspólną pulę ryzyka. Transfery federalne: Waszyngton finansuje stany i amortyzuje słabszy rok. Fed: jedna polityka pieniężna i jedna waluta dla całego kraju, więc żaden stan nie może w pojedynkę uciec przed cyklem koniunkturalnym. I Chapter 11: prawo upadłościowe działa wewnątrz USA, więc upadający stan czy jego firmy restrukturyzują się przed sądem, zamiast przestać spłacać dług zagraniczny. Różnice w poziomie zamożności zostają – Missisipi wciąż jest ostatnie – ale nigdy nie przeradzają się w kryzysy zadłużenia państw, jakie zdarzają się w Europie.
+          pt-br: >
+            Três coisas juntam as cinquenta economias estaduais num mesmo fundo comum de riscos. As transferências federais: Washington financia os estados e amortece um ano ruim. O Fed: uma única política monetária e uma única moeda para o país inteiro, de modo que um estado não consegue escapar do ciclo por conta própria. E o Chapter 11: a lei de falências vale dentro dos EUA, então um estado em apuros ou suas empresas se reestruturam na Justiça em vez de dar calote em dívida externa. As diferenças de nível continuam — o Mississippi segue em último —, mas nunca viram as crises soberanas que a Europa enfrenta.
+          pt-pt: >
+            Há três coisas que juntam as cinquenta economias estaduais num mesmo fundo de partilha de risco. As transferências federais: Washington financia os estados e amortece um ano mau. A Fed: uma única política monetária e uma única moeda para todo o país, pelo que nenhum estado pode fugir sozinho ao ciclo. E o Chapter 11: a lei das falências aplica-se dentro dos EUA, pelo que um estado em apuros ou as suas empresas se reestruturam em tribunal, em vez de entrarem em incumprimento sobre dívida externa. As diferenças de nível mantêm-se (o Mississípi continua em último), mas nunca se transformam nas crises soberanas que a Europa conhece.
         confidence: 9
         reference:
           - docs/5-us-casestudy/03-us-states/en.md
@@ -130,6 +194,10 @@ data:
           es: ¿Qué muestra el gráfico de área que el gráfico de barras no puede mostrar?
           ja: 面積の図は棒のグラフではわからない何を教えてくれるのか？
           de: Was zeigt die Flächengrafik, das das Balkendiagramm nicht zeigen kann?
+          ko: 면적 차트는 막대 차트가 보여주지 못하는 무엇을 보여줄까요?
+          pl: Co pokazuje wykres powierzchniowy, czego nie pokaże słupkowy?
+          pt-br: O que o gráfico de áreas mostra que o gráfico de barras não consegue mostrar?
+          pt-pt: O que mostra o gráfico de áreas que o gráfico de barras não consegue mostrar?
         answer:
           en: >
             The tile's area, not its height: every state gets a box whose size is proportional to its total GDP in 2024, not to GDP per person. So the treemap answers "how big is this economy", where the bar chart answers "how rich is it per head". California alone produces $4.05 trillion, 14% of everything the fifty states produce; add Texas ($2.77tn) and New York ($2.32tn) and three states are a third of the country. At the other end Vermont is $46bn and Wyoming $51bn, so California is eighty-eight times Vermont. And the two rankings do not line up: Texas is second by size but only thirteenth by income per head, while Mississippi is last by income per head but thirty-sixth by size. Size and prosperity are different axes. You need both pictures, and only one of them is a bar chart.
@@ -141,6 +209,14 @@ data:
             見ているのは高さではなく面積である。各州に配られる四角形の面積は、2024 年の総額 GDP に比例していて、人当たりではない。つまりツリーマップが答えるのは「この経済はどれだけ大きいのか」で、棒グラフが答えるのは「一人当たりどれだけ裕福か」だ。カリフォルニアだけで$4.05 trillion、50 州全体の産出の 14%。テキサス（$2.77tn）とニューヨーク（$2.32tn）を足せば、3 州で国の 3 分の 1 になる。反対の端では、バーモントが$46bn、ワイオミングが$51bn。カリフォルニアはバーモントの 88 倍である。そして、この 2 つのランキングは一致しません。テキサスは大きさでは 2 番目ですが、1 人当たり収入では 13 番目にすぎません。ミシシッピは 1 人当たり収入では最下位ですが、大きさでは 36 位。大きさと豊かさは別の軸です。両方の図が必要ですが、そのうち棒グラフは 1 つしかありません。
           de: >
             Um die Fläche des Kachels, nicht um seine Höhe: Jeder Bundesstaat bekommt eine Kachel, deren Größe proportional zu seiner gesamten Wirtschaftsleistung von 2024 ist, nicht zum BIP pro Kopf. Die Baumkarte beantwortet also die Frage „wie groß ist diese Wirtschaft?", während das Balkendiagramm die Frage „wie reich ist sie pro Kopf?" beantwortet. Kalifornien allein produziert 4,05 Billionen $, 14 % von allem, was die fünfzig Staaten produzieren; Texas (2,77 Bio. $) und New York (2,32 Bio. $) kommen hinzu, und drei Staaten sind ein Drittel des Landes. Am anderen Ende stehen Vermont mit 46 Mrd. $ und Wyoming mit 51 Mrd. $ — Kalifornien ist achtundachtzigmal so groß wie Vermont. Und die beiden Ranglisten decken sich nicht: Texas ist nach Größe zweitgrößer und nach Pro-Kopf-Einkommen nur dreizehnter, während Mississippi beim Einkommen letzter, nach Größe aber sechsunddreißigste ist. Größe und Wohlstand sind verschiedene Achsen. Man braucht beide Bilder, und nur eines davon ist ein Balkendiagramm.
+          ko: >
+            핵심은 타일의 높이가 아니라 면적입니다. 각 주의 상자 크기는 1인당 GDP가 아니라 2024년 GDP 총액에 비례합니다. 그래서 트리맵은 "이 경제가 얼마나 큰가"에 답하고, 막대 차트는 "1인당으로 따지면 얼마나 부유한가"에 답합니다. 캘리포니아 한 곳의 생산액이 4.05조 달러로, 50개 주 전체 생산의 14%입니다. 여기에 텍사스(2.77조 달러)와 뉴욕(2.32조 달러)을 더하면 세 개 주가 나라의 3분의 1을 차지합니다. 반대편 끝의 버몬트는 460억 달러, 와이오밍은 510억 달러이니, 캘리포니아는 버몬트의 88배입니다. 두 순위는 나란히 가지도 않습니다. 텍사스는 규모로는 2위지만 1인당 소득은 13위에 그치고, 미시시피는 1인당 소득은 꼴찌지만 규모로는 36위입니다. 크기와 풍요는 서로 다른 축입니다. 두 그림이 모두 필요하며, 그중 막대 차트는 하나뿐입니다.
+          pl: >
+            Liczy się powierzchnia kafelka, nie jego wysokość: każdy stan dostaje prostokąt o wielkości proporcjonalnej do całkowitego PKB w 2024 roku, a nie do PKB na osobę. Mapa drzewa odpowiada więc na pytanie „jak duża jest ta gospodarka”, a wykres słupkowy na pytanie „jak bogata jest w przeliczeniu na głowę”. Sama Kalifornia wytwarza 4,05 biliona dolarów, czyli 14% wszystkiego, co produkuje pięćdziesiąt stanów; dodajmy Teksas (2,77 bln USD) i Nowy Jork (2,32 bln USD), a trzy stany dają już jedną trzecią kraju. Na drugim końcu Vermont ma 46 mld USD, a Wyoming 51 mld USD, więc Kalifornia to osiemdziesiąt osiem Vermontów. Oba rankingi się też nie pokrywają: Teksas jest drugi pod względem wielkości, ale dopiero trzynasty pod względem dochodu na głowę, a Missisipi jest ostatnie pod względem dochodu na głowę, lecz trzydzieste szóste pod względem wielkości. Wielkość i zamożność to dwie różne osie. Potrzebne są oba obrazki, a tylko jeden z nich to wykres słupkowy.
+          pt-br: >
+            A área do bloco, não a altura: cada estado ganha um retângulo cujo tamanho é proporcional ao seu PIB total em 2024, não ao PIB por pessoa. Assim, o treemap responde "qual é o tamanho desta economia", enquanto o gráfico de barras responde "quão rica ela é por habitante". Só a Califórnia produz US$ 4,05 trilhões, 14% de tudo o que os cinquenta estados produzem; some o Texas (US$ 2,77 trilhões) e Nova York (US$ 2,32 trilhões) e três estados já são um terço do país. Na outra ponta, Vermont tem US$ 46 bilhões e Wyoming US$ 51 bilhões, ou seja, a Califórnia é oitenta e oito vezes Vermont. E os dois rankings não batem: o Texas é o segundo em tamanho, mas apenas o décimo terceiro em renda por habitante, enquanto o Mississippi é o último em renda por habitante, mas o trigésimo sexto em tamanho. Tamanho e prosperidade são eixos diferentes. Você precisa das duas imagens, e só uma delas é um gráfico de barras.
+          pt-pt: >
+            A área de cada retângulo, e não a altura: cada estado tem uma caixa de tamanho proporcional ao seu PIB total em 2024, e não ao PIB por pessoa. Assim, o treemap responde a “que dimensão tem esta economia”, enquanto o gráfico de barras responde a “quão rica é por habitante”. Só a Califórnia produz 4,05 biliões de dólares, 14% de tudo o que os cinquenta estados produzem; juntando o Texas (2,77 biliões) e Nova Iorque (2,32 biliões), três estados valem um terço do país. No outro extremo, o Vermont fica-se pelos 46 mil milhões de dólares e o Wyoming pelos 51 mil milhões, ou seja, a Califórnia é oitenta e oito vezes o Vermont. E as duas classificações não coincidem: o Texas é segundo em dimensão, mas apenas décimo terceiro em rendimento por habitante, ao passo que o Mississípi é último em rendimento por habitante, mas trigésimo sexto em dimensão. Dimensão e prosperidade são eixos diferentes. São precisas as duas imagens, e só uma delas é um gráfico de barras.
         confidence: 9
         reference:
           - docs/5-us-casestudy/03-us-states/en.md
@@ -153,6 +229,10 @@ data:
           es: ¿Cómo se lee el mapa de calor?
           ja: ヒートマップはどう読むのか？
           de: Wie liest man die Heatmap?
+          ko: 히트맵은 어떻게 읽나요?
+          pl: Jak czytać mapę cieplną?
+          pt-br: Como leio o mapa de calor?
+          pt-pt: Como se lê o mapa de calor?
         answer:
           en: >
             Rows are the fifty states, columns are five periods — 2000-05, 2005-10, 2010-15, 2015-20 and 2020-24 — and the colour is how fast real GDP per head grew in that period: red where it shrank, blue where it compounded. The red band in 2005-10 is the financial crisis, and it bites Nevada hardest at −2.6% a year, then Georgia at −2.1% and Michigan at −2.0%. The oil states have a different story: North Dakota ran at +3.8%, +4.8% and +5.7% a year up to 2015 and then went backwards, −2.5% a year in 2015-20, when the shale price collapsed and the drill crews left. The last column is the strongest where the jobs were: Texas +4.7% a year, Nevada +5.2%, New Mexico +5.0%. And at the bottom of the table Delaware managed −0.2%, −0.9%, +1.8%, −1.2% and +3.1% — three bad periods out of five.
@@ -164,6 +244,14 @@ data:
             行が 50 州、列が 5 つの時期——2000-05、2005-10、2010-15、2015-20、2020-24——で、色は各時期の実質一人当たり GDP がどれだけ成長したかを示す。縮小したところは赤、複利で積み上がったところは青だ。2005-10 年の赤い帯は金融危機で、ネバダ州が最も打撃を受け年率 −2.6%、続いてジョージア州 −2.1%、ミシガン州 −2.0%。石油州には別の物語がある。ノースダコタ州は 2015 年まで年率 +3.8%、+4.8%、+5.7% で走ったが、その後逆行し、シェール油気の価格が崩れて掘削チームが去った 2015-20 年には年率 −2.5% となった。最終列は雇用のあった場所で最も強い。テキサス州年率 +4.7%、ネバダ州 +5.2%、ニューメキシコ州 +5.0%。そして表の下端、デラウェア州は −0.2%、−0.9%、+1.8%、−1.2%、+3.1% と並ぶ。5 つの時期のうち 3 つは悪い年月だ。
           de: >
             Die Zeilen sind die fünfzig Staaten, die Spalten fünf Perioden —2000-05, 2005-10, 2010-15, 2015-20 und 2020-24—, und die Farbe zeigt, wie schnell das reale BIP pro Kopf in der jeweiligen Periode wuchs: rot, wo es schrumpfte, blau, wo es sich aufsummierte. Der rote Streifen von 2005-10 ist die Finanzkrisis, und sie beißt Nevada am härtesten mit −2,6 % pro Jahr, dann Georgia mit −2,1 % und Michigan mit −2,0 %. Die Ölstaaten haben eine andere Geschichte: North Dakota lief bis 2015 mit +3,8 %, +4,8 % und +5,7 % pro Jahr und ging dann rückwärts, −2,5 % pro Jahr in 2015-20, als der Schieferölpreis einbrach und die Bohrcrews abrückten. Die letzte Spalte ist dort am stärksten, wo die Arbeitsplätze waren: Texas +4,7 % pro Jahr, Nevada +5,2 %, New Mexico +5,0 %. Unten in der Tabelle kam Delaware auf −0,2 %, −0,9 %, +1,8 %, −1,2 % und +3,1 %: drei schlechte Perioden von fünf.
+          ko: >
+            행은 50개 주, 열은 2000-05, 2005-10, 2010-15, 2015-20, 2020-24의 다섯 기간이며, 색은 해당 기간에 1인당 실질 GDP가 얼마나 빠르게 성장했는지를 나타냅니다. 빨간색은 뒷걸음질, 파란색은 차곡차곡 불어난 성장입니다. 2005-10의 빨간 띠는 금융위기인데, 네바다가 연 −2.6%로 가장 크게 물렸고 조지아가 −2.1%, 미시간이 −2.0%로 뒤를 이었습니다. 산유 주의 사정은 또 다릅니다. 노스다코타는 2015년까지 연 +3.8%, +4.8%, +5.7%로 달리다가, 셰일 가격이 무너지고 시추 인력이 떠난 2015-20에는 연 −2.5%로 후진했습니다. 마지막 열은 일자리가 있던 곳이 가장 강했습니다. 텍사스가 연 +4.7%, 네바다가 +5.2%, 뉴멕시코가 +5.0%입니다. 그리고 표 맨 아래의 델라웨어는 −0.2%, −0.9%, +1.8%, −1.2%, +3.1%로, 다섯 기간 중 세 번이 부진했습니다.
+          pl: >
+            Wiersze to pięćdziesiąt stanów, kolumny to pięć okresów – 2000-05, 2005-10, 2010-15, 2015-20 i 2020-24 – a kolor pokazuje, jak szybko w danym okresie rósł realny PKB na głowę: czerwony tam, gdzie się kurczył, niebieski tam, gdzie przyrastał. Czerwony pas w latach 2005-10 to kryzys finansowy, który najmocniej uderza w Nevadę (−2,6% rocznie), a potem w Georgię (−2,1%) i Michigan (−2,0%). Stany naftowe mają własną historię: Dakota Północna do 2015 roku pędziła w tempie +3,8%, +4,8% i +5,7% rocznie, a potem wrzuciła wsteczny, −2,5% rocznie w latach 2015-20, gdy załamały się ceny ropy z łupków i ekipy wiertnicze wyjechały. Ostatnia kolumna wypada najmocniej tam, gdzie była praca: Teksas +4,7% rocznie, Nevada +5,2%, Nowy Meksyk +5,0%. A na dole tabeli Delaware zanotowało −0,2%, −0,9%, +1,8%, −1,2% i +3,1% – trzy słabe okresy na pięć.
+          pt-br: >
+            As linhas são os cinquenta estados, as colunas são cinco períodos — 2000-05, 2005-10, 2010-15, 2015-20 e 2020-24 — e a cor mostra a velocidade com que o PIB real por habitante cresceu em cada período: vermelho onde encolheu, azul onde acumulou ganhos. A faixa vermelha em 2005-10 é a crise financeira, e ela morde mais forte em Nevada, com −2,6% ao ano, seguida da Geórgia, com −2,1%, e de Michigan, com −2,0%. Os estados do petróleo contam outra história: a Dakota do Norte avançou a +3,8%, +4,8% e +5,7% ao ano até 2015 e depois andou para trás, −2,5% ao ano em 2015-20, quando o preço do petróleo de xisto desabou e as equipes de perfuração foram embora. A última coluna é mais forte onde estavam os empregos: Texas +4,7% ao ano, Nevada +5,2%, Novo México +5,0%. E no pé da tabela Delaware registrou −0,2%, −0,9%, +1,8%, −1,2% e +3,1% — três períodos ruins em cinco.
+          pt-pt: >
+            As linhas são os cinquenta estados, as colunas são cinco períodos (2000-05, 2005-10, 2010-15, 2015-20 e 2020-24) e a cor indica a velocidade a que o PIB real por habitante cresceu em cada período: vermelho onde encolheu, azul onde foi acumulando ganhos. A faixa vermelha em 2005-10 é a crise financeira, que castiga sobretudo o Nevada, com −2,6% ao ano, seguido da Geórgia, com −2,1%, e do Michigan, com −2,0%. Os estados petrolíferos contam outra história: o Dacota do Norte avançou a +3,8%, +4,8% e +5,7% ao ano até 2015 e depois andou para trás, −2,5% ao ano em 2015-20, quando o preço do petróleo de xisto se afundou e as equipas de perfuração se foram embora. A última coluna é mais forte onde houve emprego: Texas +4,7% ao ano, Nevada +5,2%, Novo México +5,0%. E, no fundo da tabela, o Delaware registou −0,2%, −0,9%, +1,8%, −1,2% e +3,1%: três períodos maus em cinco.
         confidence: 9
         reference:
           - docs/5-us-casestudy/03-us-states/en.md

@@ -7,6 +7,10 @@ data:
       es: curva de Phillips
       ja: フィlipps 曲線
       de: Phillips-Kurve
+      ko: Phillips curve(필립스 곡선)
+      pl: krzywa Phillipsa
+      pt-br: curva de Phillips
+      pt-pt: curva de Phillips
     qa:
       - id: does-the-phillips-curve-still-work
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿La curva de Phillips sigue funcionando?
           ja: フィlipps 曲線は今も成り立つのか？
           de: Funktioniert die Phillips-Kurve noch?
+          ko: Phillips curve(필립스 곡선)는 아직도 통합니까?
+          pl: Czy krzywa Phillipsa nadal działa?
+          pt-br: A curva de Phillips ainda funciona?
+          pt-pt: A curva de Phillips ainda funciona?
         answer:
           en: >
             It still shows up, but it moves. Each line on this chart is one country's actual path from 2000 to 2025, not a fixed curve: the US swings through the pandemic pit, out to 8% inflation with unemployment still under 4%, then back to 3.0% inflation and 4.1% unemployment in 2024. So read it as a range that shifts, not as one straight line you slide along.
@@ -26,6 +34,14 @@ data:
             見方は残しているが、線は動く。この図の各ラインは 2000～2025 年の実際の経路であって、固定された曲線ではない。米国はパンデミックの底から、失業率がなお 4% を切っていたのにインフレ 8% の地点まで進み、2024 年にはインフレ 3.0%、失業率 4.1% に戻る。したがってラインに沿って滑る 1 本の直線より、位置が動く幅として読むべきものだ。
           de: >
             Sie taucht noch auf, verschiebt sich aber. Jede Linie ist der tatsächliche Pfad eines Landes von 2000 bis 2025, keine fest angepasste Kurve: Die USA durchlaufen das Pandemie-Loch, ziehen auf 8% Inflation bei einer Arbeitslosigkeit von noch unter 4% und landen 2024 wieder bei 3,0% Inflation und 4,1% Arbeitslosigkeit. Man liest sie also als einen Bereich, der sich verschiebt, nicht als eine Gerade, auf der man entlanggleitet.
+          ko: >
+            여전히 모습을 드러내지만, 자리를 옮겨 다닙니다. 이 차트의 각 선은 고정된 곡선이 아니라 한 나라가 2000년부터 2025년까지 실제로 걸어온 궤적입니다. 미국은 팬데믹의 수렁을 거쳐, 실업률이 4%를 밑도는 채로 물가상승률 8%까지 튀어 나갔다가, 2024년에는 물가상승률 3.0%, 실업률 4.1%로 돌아옵니다. 그러니 미끄러지듯 오르내리는 하나의 선이 아니라, 위치가 바뀌는 범위로 읽으십시오.
+          pl: >
+            Wciąż ją widać, tyle że się przesuwa. Każda linia na tym wykresie to rzeczywista droga jednego kraju od 2000 do 2025 roku, a nie sztywna krzywa: USA przechodzą przez pandemiczny dołek, wypadają aż do 8% inflacji przy bezrobociu wciąż poniżej 4%, po czym w 2024 roku wracają do 3,0% inflacji i 4,1% bezrobocia. Czytaj ją więc jako przedział, który się przesuwa, a nie jedną prostą, po której się zjeżdża.
+          pt-br: >
+            Ela ainda aparece, mas muda de lugar. Cada linha deste gráfico é a trajetória real de um país de 2000 a 2025, não uma curva fixa: os EUA passam pelo fundo do poço da pandemia, disparam até 8% de inflação com o desemprego ainda abaixo de 4% e depois voltam a 3,0% de inflação e 4,1% de desemprego em 2024. Portanto, leia-a como uma faixa que se desloca, não como uma única linha reta pela qual se desliza.
+          pt-pt: >
+            Ainda aparece, mas desloca-se. Cada linha deste gráfico é o percurso real de um país entre 2000 e 2025, e não uma curva fixa: os EUA passam pelo abismo da pandemia, saltam para 8% de inflação com o desemprego ainda abaixo de 4% e depois regressam a 3,0% de inflação e 4,1% de desemprego em 2024. Por isso, lê-a como um intervalo que se move, e não como uma única linha reta ao longo da qual se desliza.
         confidence: 9
         reference:
           - docs/3-macro-economics/01-phillips-curve/en.md
@@ -37,6 +53,10 @@ data:
           es: ¿Las subidas de tipos acabaron con la inflación sin provocar una recessión?
           ja: 利上げは不況を起こすことなくインフレを抑えきったのか？
           de: Haben die Zinserhöhungen die Inflation ohne Rezession besiegt?
+          ko: 금리 인상은 정말 경기침체 없이 인플레이션을 잡았습니까?
+          pl: Czy podwyżki stóp naprawdę zdusiły inflację bez wywołania recesji?
+          pt-br: A alta dos juros realmente matou a inflação sem provocar uma recessão?
+          pt-pt: As subidas das taxas de juro acabaram mesmo com a inflação sem provocar uma recessão?
         answer:
           en: >
             On this chart, yes for the US: inflation came down from 8% in 2022 to 3.0% in 2024 while unemployment only rose from 3.6% to 4.1%, a very small cost in jobs. Other countries paid more: in the euro area unemployment was still falling as inflation hit 8.4%, and it had the harder problem because its inflation came from an energy supply shock rather than from too much demand.
@@ -48,6 +68,14 @@ data:
             この図を見る限り、米国ではそう。インフレは 2022 年の 8% から 2024 年の 3.0% へ落ち、失業率は 3.6% から 4.1% への上昇にとどまった。雇用への負荷は小さい。他国では負担が大きかった——ユーロ圏はインフレが 8.4% に達したうえ失業率はなお低下しており、しかも伸びの主因は需要過熱ではなくエネルギー供給のショックだった。
           de: >
             Laut diesem Diagramm ja für die USA: Die Inflation fiel von 8% (2022) auf 3,0% (2024), während die Arbeitslosigkeit nur von 3,6% auf 4,1% stieg — ein sehr kleiner Preis in Beschäftigung. Andere Länder zahlten mehr: In der Eurozone sank die Arbeitslosigkeit weiter, während die Inflation 8,4% erreichte; dort kam die Inflation aus einem Energieschock, nicht aus zu heißer Nachfrage.
+          ko: >
+            이 차트로 보면 미국은 그렇습니다. 물가상승률이 2022년 8%에서 2024년 3.0%로 내려오는 동안 실업률은 3.6%에서 4.1%로 오르는 데 그쳤으니, 일자리 대가는 아주 작았습니다. 다른 곳은 더 비싼 값을 치렀습니다. 유로존은 물가상승률이 8.4%에 이를 때도 실업률이 여전히 내려가고 있었고, 인플레이션의 원인이 과도한 수요가 아니라 에너지 공급 충격이었기에 더 풀기 어려운 문제를 안고 있었습니다.
+          pl: >
+            Na tym wykresie w przypadku USA – tak: inflacja spadła z 8% w 2022 do 3,0% w 2024 roku, a bezrobocie wzrosło tylko z 3,6% do 4,1%, co oznacza bardzo mały koszt w miejscach pracy. Inni zapłacili więcej: w strefie euro bezrobocie wciąż spadało, gdy inflacja sięgnęła 8,4%, a jej problem był trudniejszy, bo inflacja wzięła się z szoku podażowego na rynku energii, a nie z nadmiernego popytu.
+          pt-br: >
+            Neste gráfico, sim, no caso dos EUA: a inflação caiu de 8% em 2022 para 3,0% em 2024, enquanto o desemprego só subiu de 3,6% para 4,1%, um custo muito pequeno em empregos. Outros países pagaram mais caro: na zona do euro, o desemprego ainda estava caindo quando a inflação bateu 8,4%, e o problema ali era mais difícil, porque a inflação vinha de um choque de oferta de energia, e não de excesso de demanda.
+          pt-pt: >
+            Neste gráfico, sim no caso dos EUA: a inflação desceu de 8% em 2022 para 3,0% em 2024, enquanto o desemprego só subiu de 3,6% para 4,1%, um custo muito pequeno em postos de trabalho. Outros países pagaram mais: na área do euro, o desemprego ainda estava a descer quando a inflação atingiu 8,4%, e o problema era mais bicudo, porque a sua inflação vinha de um choque na oferta de energia e não de excesso de procura.
         confidence: 8
         reference:
           - docs/3-macro-economics/01-phillips-curve/en.md
@@ -59,6 +87,10 @@ data:
           es: ¿Por qué China se queda en la esquina de baja inflación?
           ja: 中国はなぜ低インフレの隅にいるのか？
           de: Warum sitzt China in der niedrigen Inflationsecke?
+          ko: 중국은 왜 저물가 구석에 갇혀 있습니까?
+          pl: Dlaczego Chiny utknęły w kącie niskiej inflacji?
+          pt-br: Por que a China está presa no canto da inflação baixa?
+          pt-pt: Porque é que a China está presa no canto da inflação baixa?
         answer:
           en: >
             Because demand is weak, not because the curve works better there. China's line sits near 0.4% inflation with unemployment close to 5%, a combination that means prices are barely rising while plenty of workers are still idle. That is a demand story, not a triumph of the trade-off.
@@ -70,6 +102,14 @@ data:
             弱い需要のためであり、曲線がそこでうまくいっているからではない。中国のラインはインフレ約 0.4%、失業率 5% 前後にあり、物価はほぼ上がらず余剰労働は残る、という組合せ。曲線が勝ったのではなく、需要の問題である。
           de: >
             Weil die Nachfrage schwach ist, nicht weil die Kurve dort besser funktionierte. Chinas Linie liegt bei rund 0,4% Inflation bei einer Arbeitslosigkeit nahe 5%: Die Preise steigen kaum, während viele Arbeitskräfte weiter ungenutzt bleiben. Eine Geschichte der Nachfrage, kein Triumph der Abwägung.
+          ko: >
+            중국에서 곡선이 더 잘 작동해서가 아니라 수요가 약하기 때문입니다. 중국의 선은 물가상승률 0.4% 안팎, 실업률 5% 가까이에 머물러 있는데, 이는 물가는 거의 오르지 않으면서 많은 노동자가 여전히 놀고 있다는 뜻입니다. 상충관계를 이겨낸 쾌거가 아니라 수요의 문제입니다.
+          pl: >
+            Bo popyt jest słaby, a nie dlatego, że krzywa działa tam lepiej. Chińska linia trzyma się w pobliżu 0,4% inflacji przy bezrobociu bliskim 5%, a to połączenie oznacza, że ceny ledwo rosną, podczas gdy wielu pracowników wciąż nie ma zajęcia. To opowieść o popycie, a nie triumf nad wymiennością między inflacją a bezrobociem.
+          pt-br: >
+            Porque a demanda é fraca, não porque a curva funcione melhor lá. A linha da China fica perto de 0,4% de inflação com desemprego próximo de 5%, uma combinação que significa que os preços mal sobem enquanto muitos trabalhadores continuam parados. É uma história de demanda, não um triunfo sobre o dilema entre inflação e desemprego.
+          pt-pt: >
+            Porque a procura é fraca, e não porque a curva funcione melhor por lá. A linha da China situa-se perto de 0,4% de inflação com o desemprego próximo de 5%, uma combinação que significa que os preços mal sobem enquanto muitos trabalhadores continuam parados. É uma história de procura, não um triunfo sobre o dilema entre inflação e desemprego.
         confidence: 9
         reference:
           - docs/3-macro-economics/01-phillips-curve/en.md
@@ -81,6 +121,10 @@ data:
           es: ¿Cómo se lee este gráfico?
           ja: この図は要怎么読む？
           de: Wie liest man dieses Diagramm?
+          ko: 이 차트는 어떻게 읽습니까?
+          pl: Jak czytać ten wykres?
+          pt-br: Como leio este gráfico?
+          pt-pt: Como leio este gráfico?
         answer:
           en: >
             Every year becomes one point: x is that year's inflation rate, y is that year's unemployment rate, and the line joins the points in time order. So a line moving right and down means inflation rising while unemployment falls. There is no fitted curve here — the shape you see is what each country actually lived through.
@@ -92,6 +136,14 @@ data:
             1 年が 1 点になる。x はその年のインフレ率、y はその年の失業率で、点は時系列順に線で結ばれている。右下に動くラインは、インフレは上がり失業率は下がったことを意味する。ここに当てはめた曲線はない。見える形は各国が実際に歩んだ経路そのものだ。
           de: >
             Jedes Jahr wird ein Punkt: x ist die Inflation dieses Jahres, y die Arbeitslosigkeit; die Linie verbindet die Punkte in zeitlicher Reihenfolge. Eine Linie nach rechts unten bedeutet steigende Inflation bei fallender Arbeitslosigkeit. Hier ist keine Kurve angepasst — die Form zeigt, was jedes Land tatsächlich durchlaufen hat.
+          ko: >
+            매년이 점 하나가 됩니다. x는 그해의 물가상승률, y는 그해의 실업률이며, 선은 점들을 시간 순서대로 잇습니다. 따라서 선이 오른쪽 아래로 움직이면 물가상승률은 오르고 실업률은 내려간다는 뜻입니다. 여기에는 추세를 맞춘 곡선이 없습니다. 눈에 보이는 모양은 각 나라가 실제로 겪은 발자취입니다.
+          pl: >
+            Każdy rok to jeden punkt: x to stopa inflacji w danym roku, y to stopa bezrobocia w tym samym roku, a linia łączy punkty w kolejności chronologicznej. Linia biegnąca w prawo i w dół oznacza więc, że inflacja rośnie, a bezrobocie spada. Nie ma tu dopasowanej krzywej – kształt, który widzisz, to to, co każdy kraj naprawdę przeżył.
+          pt-br: >
+            Cada ano vira um ponto: x é a taxa de inflação daquele ano, y é a taxa de desemprego daquele ano, e a linha une os pontos em ordem cronológica. Assim, uma linha que vai para a direita e para baixo significa inflação subindo enquanto o desemprego cai. Não há curva ajustada aqui: o formato que você vê é o que cada país de fato viveu.
+          pt-pt: >
+            Cada ano transforma-se num ponto: x é a taxa de inflação desse ano, y é a taxa de desemprego desse ano, e a linha une os pontos por ordem cronológica. Assim, uma linha que avança para a direita e para baixo significa que a inflação sobe enquanto o desemprego desce. Aqui não há nenhuma curva ajustada: a forma que vês é o que cada país realmente viveu.
         confidence: 9
         reference:
           - docs/3-macro-economics/01-phillips-curve/en.md
@@ -103,6 +155,10 @@ data:
           es: ¿Quién elige el punto de la curva, el gobierno o el banco central?
           ja: 曲線上の点を選ぶのは政府か中央銀行か？
           de: Wer wählt den Punkt auf der Kurve, die Regierung oder die Notenbank?
+          ko: 곡선 위의 어느 점을 고를지는 누가 정합니까? 정부입니까, 중앙은행입니까?
+          pl: "Kto wybiera punkt na krzywej: rząd czy bank centralny?"
+          pt-br: "Quem escolhe o ponto na curva: o governo ou o banco central?"
+          pt-pt: "Quem escolhe o ponto da curva: o governo ou o banco central?"
         answer:
           en: >
             In practice the central bank, because it controls interest rates, and the US line shows why: the Fed raised rates from 0 to 5.5% and the economy moved along the curve to lower inflation and only slightly higher unemployment. But a central bank can only steer demand — it cannot fix an energy supply shock, which is why the euro area's path looked different.
@@ -114,6 +170,14 @@ data:
             実質的に中央銀行。金利を操作できるのは中央銀行だけだからで、米国のラインが証明している。FRB が 0% から 5.5% へ引き上げ、経済は曲線に沿ってインフレは低く失業率はわずかに高い地点へ移った。ただし中央銀行が動かせるのは需要だけで、エネルギー供給ショックには対処できない。ユーロ圏の経路が違ったのはそのせい。
           de: >
             In der Praxis die Notenbank, denn sie bestimmt die Zinsen, und die US-Linie zeigt es: Die Fed hob von 0 auf 5,5% an, und die Wirtschaft wanderte auf der Kurve zu weniger Inflation und nur etwas mehr Arbeitslosigkeit. Eine Notenbank kann aber nur die Nachfrage steuern — einen Energieschock kann sie nicht reparieren, weshalb der Weg der Eurozone anders aussah.
+          ko: >
+            실제로는 중앙은행입니다. 금리를 쥐고 있기 때문인데, 미국의 선이 그 이유를 잘 보여 줍니다. Fed가 금리를 0%에서 5.5%로 올리자 경제는 곡선을 따라 움직여 인플레이션은 낮아지고 실업률은 소폭 오르는 데 그쳤습니다. 다만 중앙은행이 조종할 수 있는 것은 수요뿐입니다. 에너지 공급 충격까지 고칠 수는 없으며, 유로존의 경로가 다르게 보였던 것도 그 때문입니다.
+          pl: >
+            W praktyce bank centralny, bo to on steruje stopami procentowymi, a linia dla USA pokazuje dlaczego: Fed podniósł stopy z 0 do 5,5% i gospodarka przesunęła się po krzywej ku niższej inflacji przy tylko nieznacznie wyższym bezrobociu. Bank centralny może jednak sterować jedynie popytem, a szoku podażowego na rynku energii nie naprawi, dlatego strefa euro poszła inną drogą.
+          pt-br: >
+            Na prática, o banco central, porque é ele que controla os juros, e a linha dos EUA mostra por quê: o Fed elevou os juros de 0 para 5,5% e a economia se deslocou ao longo da curva rumo a uma inflação menor e um desemprego apenas um pouco maior. Mas um banco central só consegue guiar a demanda: não há como consertar um choque de oferta de energia, e é por isso que a trajetória da zona do euro foi diferente.
+          pt-pt: >
+            Na prática, o banco central, porque controla as taxas de juro, e a linha dos EUA mostra porquê: a Fed subiu as taxas de 0 para 5,5% e a economia deslocou-se ao longo da curva para uma inflação mais baixa e um desemprego apenas ligeiramente mais alto. Mas um banco central só consegue orientar a procura; não pode resolver um choque na oferta de energia, e é por isso que o percurso da área do euro foi diferente.
         confidence: 8
         reference:
           - docs/3-macro-economics/01-phillips-curve/en.md

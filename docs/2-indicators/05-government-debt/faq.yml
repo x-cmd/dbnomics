@@ -7,6 +7,10 @@ data:
       es: deuda pública
       ja: 政府債務
       de: Staatsschulden
+      ko: 정부부채
+      pl: dług publiczny
+      pt-br: dívida pública
+      pt-pt: dívida pública
     qa:
       - id: what-is-government-debt
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es la deuda pública?
           ja: 政府債務とは？
           de: Was ist Staatsschuld?
+          ko: 정부부채란 무엇입니까?
+          pl: Czym jest dług publiczny?
+          pt-br: O que é a dívida pública?
+          pt-pt: O que é a dívida pública?
         answer:
           en: >
             The money a government has borrowed and not yet repaid, counted as a share of the country's yearly output (GDP). In 2025 Japan is highest at nearly 250% of GDP, followed by Greece at 153% and Italy at 139%; the US is at 124% and still climbing.
@@ -26,6 +34,14 @@ data:
             政府が借り、まだ返していない金のこと。国の年間産出（GDP）に対する比率で測る。2025 年では日本が GDP のほぼ 250% で突出し、ギリシャ 153%、イタリア 139% が続く。アメリカは 124% で、まだ上昇中。
           de: >
             Das Geld, das ein Staat aufgenommen und noch nicht zurückgezahlt hat, gemessen als Anteil der jährlichen Produktion (BIP). 2025 liegt Japan mit fast 250% des BIP vorn, gefolgt von Griechenland mit 153% und Italien mit 139%; die USA stehen bei 124% und steigen weiter.
+          ko: >
+            정부가 빌려서 아직 갚지 않은 돈을 그 나라의 연간 생산액(GDP) 대비 비율로 나타낸 것입니다. 2025년에는 일본이 GDP의 250%에 육박해 가장 높고, 그리스 153%, 이탈리아 139%가 뒤를 잇습니다. 미국은 124%이며 여전히 오르는 중입니다.
+          pl: >
+            To pieniądze, które państwo pożyczyło i jeszcze nie oddało, liczone jako odsetek rocznej produkcji kraju (PKB). W 2025 roku najwyższy dług ma Japonia – prawie 250% PKB, za nią są Grecja ze 153% i Włochy ze 139%; w USA to 124% i wciąż rośnie.
+          pt-br: >
+            É o dinheiro que um governo pegou emprestado e ainda não pagou, contado como proporção de tudo o que o país produz em um ano (PIB). Em 2025, o Japão é o mais endividado, com quase 250% do PIB, seguido pela Grécia, com 153%, e pela Itália, com 139%; os EUA estão em 124% e continuam subindo.
+          pt-pt: >
+            É o dinheiro que um governo pediu emprestado e ainda não pagou, medido em percentagem da produção anual do país (PIB). Em 2025, o Japão lidera com quase 250% do PIB, seguido da Grécia com 153% e da Itália com 139%; os EUA estão nos 124% e continuam a subir.
         confidence: 10
         reference:
           - docs/2-indicators/05-government-debt/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Qué es la regla del 60% de Maastricht?
           ja: マastricht 60% ルールとは？
           de: Was ist die Maastricht-60%-Regel?
+          ko: 마스트리흐트 60% 규칙이란 무엇입니까?
+          pl: Czym jest reguła 60% z Maastricht?
+          pt-br: O que é a regra dos 60% de Maastricht?
+          pt-pt: O que é a regra dos 60% de Maastricht?
         answer:
           en: >
             A guideline the EU set for euro-area members: keep government debt under 60% of GDP. It is a warning light, not a hard wall — the red dashed line on the chart. On the chart only Germany, Korea, India and Saudi Arabia sit below it.
@@ -49,6 +69,14 @@ data:
             EU がユーロ圏諸国に設定したガイドライン——政府債務を GDP の 60% 未満に抑えること。硬い壁ではなく警告灯で、図の赤い破線がこれ。図ではドイツ・韓国・インド・サウジアラビアだけが下にある。
           de: >
             Eine Richtlinie der EU für die Euro-Länder: die Staatsverschuldung unter 60% des BIP zu halten. Eine Warnleuchte, keine harte Wand — die rote gestrichelte Linie im Diagramm. Im Diagramm liegen nur Deutschland, Korea, Indien und Saudi-Arabien darunter.
+          ko: >
+            EU가 유로존 회원국에 제시한 기준으로, 정부부채를 GDP의 60% 아래로 유지하라는 것입니다. 넘을 수 없는 벽이 아니라 경고등으로, 차트의 빨간 점선이 그것입니다. 차트에서는 독일, 한국, 인도, 사우디아라비아만 이 선 아래에 있습니다.
+          pl: >
+            To wytyczna UE dla państw strefy euro: dług publiczny ma nie przekraczać 60% PKB. To raczej lampka ostrzegawcza niż twardy mur – na wykresie oznacza ją czerwona przerywana linia. Poniżej niej znajdują się tam tylko Niemcy, Korea, Indie i Arabia Saudyjska.
+          pt-br: >
+            É uma diretriz que a UE fixou para os membros da zona do euro: manter a dívida pública abaixo de 60% do PIB. É uma luz de alerta, não um muro intransponível: a linha vermelha tracejada no gráfico. Nele, só Alemanha, Coreia, Índia e Arábia Saudita ficam abaixo dela.
+          pt-pt: >
+            É uma orientação que a UE fixou para os membros da área do euro: manter a dívida pública abaixo de 60% do PIB. É um sinal de alerta, não um muro intransponível: a linha vermelha tracejada no gráfico. No gráfico, só a Alemanha, a Coreia, a Índia e a Arábia Saudita estão abaixo dela.
         confidence: 10
         reference:
           - docs/2-indicators/05-government-debt/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué significa 'r menos g' y por qué lo decide todo?
           ja: 「r − g」とは何か、なぜそれが全てを決めるのか？
           de: Was bedeutet 'r minus g' — und warum entscheidet es alles?
+          ko: "'r − g'는 무슨 뜻이며, 왜 모든 것을 좌우합니까?"
+          pl: Co oznacza „r minus g” i dlaczego to ono o wszystkim decyduje?
+          pt-br: O que significa "r menos g", e por que isso decide tudo?
+          pt-pt: O que significa “r menos g”, e porque é que decide tudo?
         answer:
           en: >
             r is the interest rate you pay on the debt, g is the growth rate of the economy. If r is below g, the economy outgrows its debt and the ratio drifts down even while you keep spending. If r is above g, the interest compounds faster than the economy grows and the debt rolls uphill.
@@ -72,6 +104,14 @@ data:
             r は債務の支払金利、g は経済の成長率。r が g を下回っていれば、経済が債務より速く成長するので、支出を続けても比率はじりじり下がる。r が g を上回ると、利払いが経済成長より速く複利で膨らみ、債務は登り続ける。
           de: >
             r ist der Zins, den man auf die Schuld zahlt, g ist die Wachstumsrate der Wirtschaft. Liegt r unter g, wächst die Wirtschaft schneller als ihre Schuld und die Quote driftet nach unten, auch wenn man weiter ausgibt. Liegt r über g, wächst die Zinslast schneller als die Wirtschaft, und die Schuld rollt bergauf.
+          ko: >
+            r은 부채에 대해 내는 이자율, g는 경제성장률입니다. r이 g보다 낮으면 경제가 부채보다 빨리 커지기 때문에, 지출을 계속해도 부채비율은 서서히 내려갑니다. r이 g보다 높으면 이자가 경제 성장보다 빠르게 불어나 부채는 눈덩이처럼 커집니다.
+          pl: >
+            r to stopa procentowa płacona od długu, a g to tempo wzrostu gospodarki. Jeśli r jest niższe od g, gospodarka wyrasta z długu i jego relacja do PKB powoli spada, nawet gdy państwo nadal wydaje. Jeśli r jest wyższe od g, odsetki narastają szybciej, niż rośnie gospodarka, i dług toczy się pod górę.
+          pt-br: >
+            r é a taxa de juros que se paga sobre a dívida; g é a taxa de crescimento da economia. Se r está abaixo de g, a economia cresce mais depressa que a dívida e a relação dívida/PIB vai caindo, mesmo que você continue gastando. Se r está acima de g, os juros se acumulam mais rápido do que a economia cresce, e a dívida vira uma bola de neve morro acima.
+          pt-pt: >
+            r é a taxa de juro que se paga sobre a dívida, g é a taxa de crescimento da economia. Se r for inferior a g, a economia cresce mais depressa do que a dívida e o rácio vai descendo, mesmo que se continue a gastar. Se r for superior a g, os juros acumulam-se mais depressa do que a economia cresce e a dívida torna-se uma bola de neve.
         confidence: 10
         reference:
           - docs/2-indicators/05-government-debt/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Por qué Japón, con el 250% del PIB, no está en crisis?
           ja: 250% の日本が危機になっていないのはなぜ？
           de: Warum ist Japan mit 250% des BIP nicht in einer Krise?
+          ko: 일본은 부채가 GDP의 250%인데 왜 위기를 겪지 않습니까?
+          pl: Dlaczego Japonia z długiem na poziomie 250% PKB nie jest w kryzysie?
+          pt-br: Por que o Japão, com 250% do PIB, não está em crise?
+          pt-pt: Porque é que o Japão, com 250% do PIB, não está em crise?
         answer:
           en: >
             Because who holds the debt matters. Japan's debt is held by domestic savers — households, banks, pensions — at low interest rates, so the r − g arithmetic works for the government rather than against it. A country that must roll its debt with foreign investors at market rates is in a very different position.
@@ -95,6 +139,14 @@ data:
             債務を誰が持っているかが重要だから。日本の債務は国内の貯蓄者——世帯、銀行、年金—— が低金利で保有しており、r − g の計算は政府に有利に働く。市場金利で外国の投資家に借り換えを迫られる国はまったく違う立場にいる。
           de: >
             Entscheidend ist, wer die Schulden hält. Japans Schulden liegen bei inländischen Sparern — Haushalten, Banken, Rentenversicherungen — zu niedrigen Zinsen, so dass die r−g-Rechnung für die Regierung spricht. Ein Land, das seine Schulden zu Marktzinsen bei ausländischen Investoren rollieren muss, ist in einer ganz anderen Lage.
+          ko: >
+            누가 그 부채를 들고 있느냐가 중요하기 때문입니다. 일본의 부채는 가계, 은행, 연기금 같은 국내 저축 주체가 낮은 금리로 보유하고 있어, r − g 셈법이 정부에 불리하지 않고 유리하게 작동합니다. 외국인 투자자를 상대로 시장금리에 빚을 차환해야 하는 나라는 처지가 전혀 다릅니다.
+          pl: >
+            Bo liczy się to, kto ten dług trzyma. Japoński dług jest w rękach krajowych oszczędzających – gospodarstw domowych, banków, funduszy emerytalnych – i jest nisko oprocentowany, więc rachunek r − g działa na korzyść rządu, a nie przeciwko niemu. Kraj, który musi rolować dług u zagranicznych inwestorów po stawkach rynkowych, jest w zupełnie innym położeniu.
+          pt-br: >
+            Porque faz diferença quem detém a dívida. A dívida do Japão está nas mãos de poupadores domésticos (famílias, bancos, fundos de pensão) a juros baixos, então a aritmética de r − g joga a favor do governo, e não contra. Um país que precisa rolar sua dívida com investidores estrangeiros a taxas de mercado está numa posição muito diferente.
+          pt-pt: >
+            Porque importa quem detém a dívida. A dívida do Japão está nas mãos de aforradores nacionais (famílias, bancos, fundos de pensões) a juros baixos, pelo que a aritmética do r − g joga a favor do governo, e não contra ele. Um país que tem de refinanciar a dívida junto de investidores estrangeiros a taxas de mercado está numa posição muito diferente.
         confidence: 9
         reference:
           - docs/2-indicators/05-government-debt/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Por qué sigue creciendo la deuda de EE. UU. incluso en tiempos de paz?
           ja: なぜアメリカの債務は平時でも増え続けるのか？
           de: Warum steigt die US-Schuldenlast selbst in Friedenszeiten weiter?
+          ko: 미국의 부채는 왜 평시에도 계속 늘어납니까?
+          pl: Dlaczego dług USA rośnie nawet w czasie pokoju?
+          pt-br: Por que a dívida dos EUA continua subindo mesmo em tempos de paz?
+          pt-pt: Porque é que a dívida dos EUA continua a subir mesmo em tempo de paz?
         answer:
           en: >
             Because peacetime deficits keep adding debt faster than the economy grows. The US sits above 120% of GDP and still climbing, with revenue staying flat around 17–19% of GDP while spending trends up — a structural deficit, not an emergency one.
@@ -118,6 +174,14 @@ data:
             平時の赤字が、経済成長より速く債務を積み上げているから。アメリカは GDP の 120% を超えて上昇中だが、歳入は 17–19% で横ばい、歳出は上へ —— 姿勢的な赤字であって、危機時の赤字ではない。
           de: >
             Weil Defizite in Friedenszeiten die Schulden schneller vermehren als die Wirtschaft wächst. Die USA liegen über 120% des BIP und steigen weiter: Die Einnahmen bleiben bei etwa 17–19% des BIP flach, während die Ausgaben tendenziell zunehmen — ein strukturelles, kein akutes Defizit.
+          ko: >
+            평시의 재정적자가 경제 성장보다 빠르게 부채를 쌓고 있기 때문입니다. 미국의 부채는 GDP의 120%를 넘어 계속 오르고 있습니다. 세입은 GDP의 17~19% 안팎에 머무는데 지출은 늘어나는 추세이니, 비상 상황 때문이 아니라 구조적인 적자입니다.
+          pl: >
+            Bo deficyty z czasów pokoju wciąż powiększają dług szybciej, niż rośnie gospodarka. Dług USA przekracza 120% PKB i nadal idzie w górę, dochody stoją w miejscu na poziomie około 17–19% PKB, a wydatki mają tendencję rosnącą – to deficyt strukturalny, a nie nadzwyczajny.
+          pt-br: >
+            Porque os déficits em tempos de paz continuam aumentando a dívida mais depressa do que a economia cresce. Os EUA estão acima de 120% do PIB e ainda subindo, com a arrecadação estagnada em torno de 17–19% do PIB enquanto os gastos tendem a aumentar: um déficit estrutural, não de emergência.
+          pt-pt: >
+            Porque os défices em tempo de paz continuam a acrescentar dívida mais depressa do que a economia cresce. Os EUA estão acima dos 120% do PIB e continuam a subir, com a receita estagnada em torno de 17–19% do PIB enquanto a despesa tende a aumentar: um défice estrutural, não de emergência.
         confidence: 8
         reference:
           - docs/2-indicators/05-government-debt/en.md

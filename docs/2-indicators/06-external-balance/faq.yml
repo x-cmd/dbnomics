@@ -7,6 +7,10 @@ data:
       es: la cuenta corriente
       ja: 経常収支
       de: die Leistungsbilanz
+      ko: 경상수지(current account)
+      pl: rachunek obrotów bieżących
+      pt-br: a conta corrente
+      pt-pt: a balança corrente
     qa:
       - id: what-is-current-account
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es la cuenta corriente?
           ja: 経常収支とは？
           de: Was ist die Leistungsbilanz?
+          ko: 경상수지(current account)란 무엇입니까?
+          pl: Czym jest rachunek obrotów bieżących?
+          pt-br: O que é a conta corrente?
+          pt-pt: O que é a balança corrente?
         answer:
           en: >
             What a country sells to the rest of the world minus what it buys from it, plus the income and transfers it earns abroad, as a share of GDP. A surplus means the country is a net lender to the world; a deficit means it is a net borrower.
@@ -26,6 +34,14 @@ data:
             その国が世界に対して売るものから買うものを差し引き、さらに海外で得た所得と转移支払いを足し、GDP 比で表したもの。黒字なら世界への純貸し出し者、赤字なら純借り入れ側。
           de: >
             Was ein Land an den Rest der Welt verkauft minus dem, was es von dort kauft, plus die im Ausland erzielten Einkommen und Transfers — als Anteil am BIP. Ein Überschuss heißt: das Land leiht der Welt netto Geld; ein Defizit: es nimmt netto Geld auf.
+          ko: >
+            한 나라가 해외에 판 것에서 해외로부터 산 것을 빼고, 여기에 해외에서 벌어들인 소득과 이전소득을 더한 값을 GDP 대비 비율로 나타낸 것입니다. 흑자면 그 나라는 세계에 돈을 빌려주는 순대여국이고, 적자면 돈을 빌려 쓰는 순차입국입니다.
+          pl: >
+            To, co kraj sprzedaje reszcie świata, minus to, co od niej kupuje, plus dochody i transfery uzyskiwane z zagranicy – wszystko jako odsetek PKB. Nadwyżka oznacza, że kraj jest wobec świata pożyczkodawcą netto, a deficyt – że jest pożyczkobiorcą netto.
+          pt-br: >
+            É o que um país vende ao resto do mundo menos o que compra dele, mais a renda e as transferências que recebe do exterior, como proporção do PIB. Um superávit significa que o país é um credor líquido do mundo; um déficit, que é um devedor líquido.
+          pt-pt: >
+            É o que um país vende ao resto do mundo menos o que lhe compra, somado aos rendimentos e transferências que obtém no estrangeiro, em percentagem do PIB. Um excedente significa que o país é um credor líquido do mundo; um défice significa que é um devedor líquido.
         confidence: 10
         reference:
           - docs/2-indicators/06-external-balance/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Es el superávit bueno y el déficit malo?
           ja: 黒字はよく、赤字は悪いのか？
           de: Ist ein Überschuss gut und ein Defizit schlecht?
+          ko: 흑자는 좋고 적자는 나쁜 것입니까?
+          pl: Czy nadwyżka jest dobra, a deficyt zły?
+          pt-br: Superávit é bom e déficit é ruim?
+          pt-pt: Um excedente é bom e um défice é mau?
         answer:
           en: >
             Neither, on its own. Both are just the mirror of the gap between what a country saves and what it invests. A surplus says a country lends more than it borrows; a deficit says it borrows more than it lends. Neither one is a scorecard of competitiveness.
@@ -49,6 +69,14 @@ data:
             それ自体ではどちらも谈不上。どちらも「その国の貯蓄と投資の差」の鏡像にすぎない。黒字は借りより貸すほうが多いこと、赤字はその逆 뜻する。どちらも競争力のスコアボードではない。
           de: >
             Weder das eine noch das andere, für sich genommen. Beides ist nur das Spiegelbild der Lücke zwischen dem, was ein Land spart, und dem, was es investiert. Ein Überschuss heißt: es leiht mehr aus, als es aufnimmt; ein Defizit umgekehrt. Keines von beidem ist eine Rangliste der Wettbewerbsfähigkeit.
+          ko: >
+            그 자체로는 어느 쪽도 아닙니다. 둘 다 한 나라의 저축과 투자 사이의 격차를 거울처럼 비출 뿐입니다. 흑자는 빌리는 것보다 빌려주는 것이 많다는 뜻이고, 적자는 빌려주는 것보다 빌리는 것이 많다는 뜻입니다. 어느 쪽도 경쟁력 성적표는 아닙니다.
+          pl: >
+            Samo w sobie ani jedno, ani drugie. Oba są tylko odbiciem różnicy między tym, ile kraj oszczędza, a ile inwestuje. Nadwyżka mówi, że kraj więcej pożycza innym, niż sam się zapożycza; deficyt – że więcej się zapożycza, niż pożycza innym. Żadne z nich nie jest tabelą wyników w konkurencyjności.
+          pt-br: >
+            Nem uma coisa nem outra, por si só. Os dois são apenas o espelho da diferença entre o que um país poupa e o que investe. Um superávit diz que o país empresta mais do que toma emprestado; um déficit diz que toma mais emprestado do que empresta. Nenhum dos dois é um placar de competitividade.
+          pt-pt: >
+            Nem uma coisa nem outra, por si só. Ambos são apenas o reflexo da diferença entre o que um país poupa e o que investe. Um excedente diz que um país empresta mais do que pede emprestado; um défice diz que pede emprestado mais do que empresta. Nenhum deles é uma tabela classificativa da competitividade.
         confidence: 10
         reference:
           - docs/2-indicators/06-external-balance/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Cómo puede EE. UU. mantener un déficit y financiarlo indefinidamente?
           ja: アメリカはなぜ赤字を抱え続け면서融資できるのか？
           de: Wie kann die USA dauerhaft ein Defizit finanzieren?
+          ko: 미국은 어떻게 적자를 내면서도 끝없이 자금을 조달할 수 있습니까?
+          pl: Jak USA mogą mieć deficyt i finansować go bez końca?
+          pt-br: Como os EUA conseguem ter déficit e financiá-lo indefinidamente?
+          pt-pt: Como é que os EUA conseguem ter um défice e financiá-lo indefinidamente?
         answer:
           en: >
             Because it borrows in its own currency. The US runs a deficit of about 3% of GDP (‑3.1% in 2025 on the chart) and the world is willing to hold dollar-denominated debt, so it never runs out of room. Other countries need foreign currency to do the same, and that is what runs out.
@@ -72,6 +104,14 @@ data:
             自国通貨で借りられるから。アメリカの赤字は GDP の約 3%（図の 2025 年は ‑3.1%）で、世界はドル建ての債務を持ってくれるので、余地が尽きない。他国には外貨が要り、枯れるのはそちら。
           de: >
             Weil sie in der eigenen Währung aufnimmt. Die USA fahren ein Defizit von rund 3% des BIP (‑3,1% im Diagramm für 2025), und die Welt ist bereit, auf Dollar lautende Schulden zu halten — so geht ihnen nie der Spielraum aus. Andere Länder bräuchten dafür Devisen, und genau die gehen aus.
+          ko: >
+            자국 통화로 빌리기 때문입니다. 미국은 GDP의 약 3%에 이르는 적자(차트상 2025년 ‑3.1%)를 내지만, 세계가 달러 표시 부채를 기꺼이 보유하므로 돈줄이 마르지 않습니다. 다른 나라가 똑같이 하려면 외화가 필요한데, 바닥나는 것은 바로 그 외화입니다.
+          pl: >
+            Bo pożyczają we własnej walucie. USA mają deficyt rzędu 3% PKB (‑3,1% w 2025 roku na wykresie), a świat chętnie trzyma dług w dolarach, więc miejsce na kolejne pożyczki się nie kończy. Inne kraje potrzebują do tego walut obcych, a te potrafią się skończyć.
+          pt-br: >
+            Porque se endividam na própria moeda. Os EUA têm um déficit de cerca de 3% do PIB (‑3,1% em 2025 no gráfico), e o mundo está disposto a carregar dívida em dólar, então o espaço nunca acaba. Outros países precisam de moeda estrangeira para fazer o mesmo, e é ela que acaba.
+          pt-pt: >
+            Porque se endividam na sua própria moeda. Os EUA têm um défice de cerca de 3% do PIB (‑3,1% em 2025 no gráfico) e o mundo está disposto a deter dívida denominada em dólares, pelo que a margem nunca se esgota. Os outros países precisam de moeda estrangeira para fazer o mesmo, e é essa que se esgota.
         confidence: 9
         reference:
           - docs/2-indicators/06-external-balance/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Por qué el gran superávit de Alemania es un problema para la zona euro?
           ja: ドイツの黒字はなぜユーロ圏の問題なのか？
           de: Warum ist Deutschlands großer Überschuss ein Problem für die Eurozone?
+          ko: 독일의 대규모 흑자는 왜 유로존에 문제가 됩니까?
+          pl: Dlaczego duża nadwyżka Niemiec jest problemem dla strefy euro?
+          pt-br: Por que o grande superávit da Alemanha é um problema para a zona do euro?
+          pt-pt: Porque é que o grande excedente da Alemanha é um problema para a área do euro?
         answer:
           en: >
             Because a surplus is money leaving one corner of the euro area and pooling in another. Germany's 6.4% surplus in 2025 means the money keeps concentrating there instead of spreading around the bloc, which is a friction point for the single currency.
@@ -95,6 +139,14 @@ data:
             黒字とは、ユーロ圏の一隅から出て他の一隅に溜まる金のことだから。ドイツの 2025 年 6.4% の黒字は、金が圏内で回るのではなく一か所に集まり続けることを意味し、単一通貨にとって摩擦点になる。
           de: >
             Weil ein Überschuss Geld aus einer Ecke der Eurozone in eine andere bedeutet. Deutschlands Überschuss von 6,4% im Jahr 2025 heißt: Das Geld sammelt sich weiter dort an, statt im Block zu zirkulieren — für die Einheitswährung ein Reibungspunkt.
+          ko: >
+            흑자란 결국 유로존의 한쪽에서 돈이 빠져나가 다른 쪽에 고인다는 뜻이기 때문입니다. 2025년 독일의 6.4% 흑자는 돈이 역내에 고루 퍼지지 않고 독일에 계속 몰린다는 의미이며, 단일통화에는 마찰 요인입니다.
+          pl: >
+            Bo nadwyżka to pieniądze, które odpływają z jednego zakątka strefy euro i gromadzą się w innym. Niemiecka nadwyżka w wysokości 6,4% w 2025 roku oznacza, że pieniądze nadal skupiają się w Niemczech, zamiast rozchodzić się po całym bloku, a to źródło tarć dla wspólnej waluty.
+          pt-br: >
+            Porque um superávit é dinheiro que sai de um canto da zona do euro e se acumula em outro. O superávit de 6,4% da Alemanha em 2025 significa que o dinheiro continua se concentrando ali em vez de circular pelo bloco, o que é um ponto de atrito para a moeda única.
+          pt-pt: >
+            Porque um excedente é dinheiro que sai de um canto da área do euro e se acumula noutro. O excedente de 6,4% da Alemanha em 2025 significa que o dinheiro continua a concentrar-se ali em vez de se distribuir pelo bloco, o que é um ponto de atrito para a moeda única.
         confidence: 9
         reference:
           - docs/2-indicators/06-external-balance/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Qué significan las barras rojas del gráfico?
           ja: 図の赤い棒は何を表すのか？
           de: Was bedeuten die roten Balken im Diagramm?
+          ko: 차트의 빨간 막대는 무엇을 뜻합니까?
+          pl: Co oznaczają czerwone słupki na wykresie?
+          pt-br: O que significam as barras vermelhas no gráfico?
+          pt-pt: O que significam as barras vermelhas no gráfico?
         answer:
           en: >
             Red marks the deficit side. On the 2025 chart two economies are in deficit: the US at ‑3.1% of GDP and Saudi Arabia at ‑1.8%. All the others are in surplus, from China at 1.6% up to Switzerland at 7.6%.
@@ -118,6 +174,14 @@ data:
             赤い棒が赤字側を示す。2025 年の図で赤字なのは 2 つ——アメリカ（GDP 比 ‑3.1%）とサウジアラビア（‑1.8%）。ほかはすべて黒字で、中国の 1.6% からスイスの 7.6% まで。
           de: >
             Rot markiert die Defizitseite. Im Diagramm für 2025 sind zwei Volkswirtschaften im Defizit: die USA mit ‑3,1% des BIP und Saudi-Arabien mit ‑1,8%. Alle übrigen haben einen Überschuss, von China mit 1,6% bis zur Schweiz mit 7,6%.
+          ko: >
+            빨간색은 적자를 나타냅니다. 2025년 차트에서 적자인 경제는 두 곳으로, 미국이 GDP의 ‑3.1%, 사우디아라비아가 ‑1.8%입니다. 나머지는 모두 흑자이며, 중국의 1.6%부터 스위스의 7.6%까지 걸쳐 있습니다.
+          pl: >
+            Czerwony oznacza stronę deficytową. Na wykresie za 2025 rok deficyt mają dwie gospodarki: USA na poziomie ‑3,1% PKB i Arabia Saudyjska na poziomie ‑1,8%. Wszystkie pozostałe mają nadwyżkę, od Chin z 1,6% po Szwajcarię z 7,6%.
+          pt-br: >
+            O vermelho marca o lado do déficit. No gráfico de 2025, duas economias estão em déficit: os EUA, com ‑3,1% do PIB, e a Arábia Saudita, com ‑1,8%. Todas as outras estão em superávit, da China, com 1,6%, até a Suíça, com 7,6%.
+          pt-pt: >
+            O vermelho assinala o lado do défice. No gráfico de 2025, há duas economias em défice: os EUA, com ‑3,1% do PIB, e a Arábia Saudita, com ‑1,8%. Todas as outras têm excedente, desde a China, com 1,6%, até à Suíça, com 7,6%.
         confidence: 10
         reference:
           - docs/2-indicators/06-external-balance/en.md

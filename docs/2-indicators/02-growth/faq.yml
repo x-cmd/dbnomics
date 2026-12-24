@@ -7,6 +7,10 @@ data:
       es: crecimiento económico
       ja: 経済成長
       de: Wirtschaftswachstum
+      ko: 경제성장
+      pl: wzrost gospodarczy
+      pt-br: crescimento econômico
+      pt-pt: crescimento económico
     qa:
       - id: what-is-real-growth
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué significa crecimiento "real" y por qué importa?
           ja: 「実質」成長とはなぜ重要なのか？
           de: Was bedeutet "reales" Wachstum und warum ist es wichtig?
+          ko: "'실질' 성장이란 무슨 뜻이며, 왜 중요합니까?"
+          pl: Co oznacza „realny” wzrost i dlaczego to ważne?
+          pt-br: O que significa crescimento "real", e por que isso importa?
+          pt-pt: O que significa crescimento “real” e porque é importante?
         answer:
           en: >
             Real growth is growth with inflation stripped out — it compares how much stuff got made, not how expensive it got. A country can show a fat nominal number simply because prices rose: 5% nominal growth with 4% inflation is only about 1% more output. Real growth is the part that pays for more jobs and higher wages.
@@ -26,6 +34,14 @@ data:
             実質成長は物価上昇を差し引いた成長——「有多少产出增加」と比較し、「有多少涨价」ではない。国が好看な名目数字を示しても、涨价だけで説明できることがある。名目 5%・通胀 4% なら、実際の産出増加は 1% 程度に限られる。雇用と賃金を支えるのは実質成長のほう。
           de: >
             Reales Wachstum ist Wachstum ohne Inflation — es vergleicht, wie viel mehr hergestellt wurde, nicht, wie viel teurer es wurde. Ein Land kann eine stattliche nominale Zahl zeigen, weil die Preise stiegen: 5% nominal bei 4% Inflation sind nur rund 1% mehr Output. Das reale Wachstum ist der Teil, der mehr Jobs und höhere Löhne bezahlt.
+          ko: >
+            실질 성장은 인플레이션을 걷어낸 성장입니다. 물건이 얼마나 비싸졌는지가 아니라 얼마나 많이 만들어졌는지를 비교합니다. 물가가 오른 것만으로도 명목 수치는 두둑해 보일 수 있습니다. 명목 성장률이 5%라도 인플레이션이 4%라면 생산은 약 1% 늘어난 데 그칩니다. 더 많은 일자리와 더 높은 임금의 재원이 되는 것은 실질 성장분입니다.
+          pl: >
+            Realny wzrost to wzrost oczyszczony z inflacji – porównuje, o ile więcej rzeczy wyprodukowano, a nie o ile zdrożały. Kraj może się pochwalić okazałą liczbą nominalną tylko dlatego, że wzrosły ceny: 5% wzrostu nominalnego przy 4% inflacji to zaledwie około 1% więcej produkcji. To z realnej części wzrostu finansuje się nowe miejsca pracy i wyższe płace.
+          pt-br: >
+            Crescimento real é o crescimento descontada a inflação: compara quanta coisa foi produzida, não quanto ela ficou mais cara. Um país pode exibir um número nominal vistoso simplesmente porque os preços subiram: 5% de crescimento nominal com 4% de inflação é só cerca de 1% a mais de produção. É o crescimento real que paga mais empregos e salários maiores.
+          pt-pt: >
+            O crescimento real é o crescimento depois de descontada a inflação: compara a quantidade de coisas produzidas, não o quanto ficaram mais caras. Um país pode exibir um número nominal gordo só porque os preços subiram: 5% de crescimento nominal com 4% de inflação significa apenas cerca de 1% mais de produção. É o crescimento real que paga mais empregos e salários mais altos.
         confidence: 10
         reference:
           - docs/2-indicators/02-growth/en.md
@@ -37,6 +53,10 @@ data:
           es: ¿Por qué los países pobres tienden a crecer más rápido?
           ja: なぜ貧しい国ほど成長が速いのか？
           de: Warum wachsen ärmere Länder tendenziell schneller?
+          ko: 가난한 나라는 왜 더 빨리 성장하는 경향이 있습니까?
+          pl: Dlaczego biedniejsze kraje zwykle rosną szybciej?
+          pt-br: Por que países mais pobres tendem a crescer mais rápido?
+          pt-pt: Porque é que os países mais pobres tendem a crescer mais depressa?
         answer:
           en: >
             Because they have more catching up to do. A country with low productivity can copy techniques that already exist elsewhere and close the gap without inventing anything new. That is why India runs near 6.5% while the G7 sits on a 1–2% plateau — the rich economies are not failing, they are already near the frontier that technology allows.
@@ -48,6 +68,14 @@ data:
             追いつくべき余地が大きいから。生産性の低い国は、他所にすでにある技術をそのまま使えば、新しい技術を発明しなくても差距を縮められる。だからインドは 6.5% 前後で走れる一方、G7 は 1–2% の台地に留まる。
           de: >
             Weil sie mehr aufzuholen haben. Ein Land mit niedriger Produktivität kann Techniken übernehmen, die es anderswo schon gibt, und die Lücke schließen, ohne etwas Neues zu erfinden. Deshalb läuft Indien mit rund 6,5%, während die G7 auf dem 1–2%-Plateau stehen: Die reichen Volkswirtschaften scheitern nicht, sie liegen bereits nahe an der technisch möglichen Grenze.
+          ko: >
+            따라잡을 여지가 더 많기 때문입니다. 생산성이 낮은 나라는 다른 곳에 이미 있는 기술을 가져다 쓰면서, 새로 발명하지 않고도 격차를 좁힐 수 있습니다. 그래서 인도는 6.5% 안팎으로 달리는데 G7은 1–2%대 고원에 머뭅니다. 부유한 나라들이 실패하고 있는 것이 아니라, 기술이 허용하는 한계선 가까이에 이미 와 있는 것입니다.
+          pl: >
+            Bo mają więcej do nadrobienia. Kraj o niskiej produktywności może kopiować techniki, które już gdzieś istnieją, i zmniejszać dystans bez wymyślania czegokolwiek nowego. Dlatego Indie rosną w tempie około 6,5%, a G7 tkwi na płaskowyżu 1–2% – bogate gospodarki wcale nie zawodzą, po prostu są już blisko granicy, na jaką pozwala technologia.
+          pt-br: >
+            Porque têm mais terreno para recuperar. Um país com baixa produtividade pode copiar técnicas que já existem em outros lugares e diminuir a distância sem inventar nada. É por isso que a Índia roda perto de 6,5% enquanto o G7 fica em um platô de 1–2%: as economias ricas não estão fracassando, elas já estão perto da fronteira que a tecnologia permite.
+          pt-pt: >
+            Porque têm mais atraso para recuperar. Um país com baixa produtividade pode copiar técnicas que já existem noutros lados e encurtar a distância sem inventar nada de novo. É por isso que a Índia avança a cerca de 6,5%, enquanto o G7 estagna num patamar de 1–2%: as economias ricas não estão a falhar, já estão perto da fronteira que a tecnologia permite.
         confidence: 9
         reference:
           - docs/2-indicators/02-growth/en.md
@@ -59,6 +87,10 @@ data:
           es: ¿Por qué el rebote posterior a 2009 y 2020 parece tan fuerte?
           ja: 2009 年と 2020 年の後の反発がなぜ強く見えるのか？
           de: Warum sieht der Rebound nach 2009 und 2020 so groß aus?
+          ko: 2009년과 2020년 이후의 반등은 왜 그렇게 커 보입니까?
+          pl: Dlaczego odbicie po 2009 i 2020 r. wygląda na tak duże?
+          pt-br: Por que a recuperação depois de 2009 e de 2020 parece tão grande?
+          pt-pt: Porque é que a recuperação depois de 2009 e de 2020 parece tão grande?
         answer:
           en: >
             Partly a base effect: the year before the bounce was a collapsed one, so a decent year looks spectacular next to it. The euro area grew 6.21% in 2021 after −6.09% in 2020, and the world economy 6.57% after −2.69% — a lot of that is arithmetic, not a permanent acceleration. The 2009 dip was the financial crisis, the 2020 dip the lockdowns; both are shocks rather than slowdowns.
@@ -70,6 +102,14 @@ data:
             一部は基数効果。反発の前の年彻底に落ち込んでいたため、その次の年は際立つ。ユーロ圏は 2020 年に −6.09%、2021 年に +6.21%、世界は −2.69% から +6.57% へ——その多くは算術であって、本格的な加速ではない。2009 年の底は金融危機、2020 年の底はロックダウン、いずれもショックであり減速ではない。
           de: >
             Teilweise ein Basiseffekt: Das Jahr vor dem Rebound war ein eingebrochenes, ein ordentliches Jahr sieht daneben spektakulär aus. Die Eurozone wuchs 2021 um 6,21% nach −6,09% im Jahr 2020, die Welt um 6,57% nach −2,69% — viel davon ist Arithmetik, keine dauerhafte Beschleunigung. Der Einbruch 2009 war die Finanzkrise, der 2020 die Lockdowns; beides sind Schocks, keine Verlangsamung.
+          ko: >
+            부분적으로는 기저효과입니다. 반등 직전 해가 무너진 해였기 때문에, 그럭저럭 괜찮은 해도 옆에 놓으면 눈부셔 보입니다. 유로존은 2020년 −6.09% 이후 2021년에 6.21% 성장했고, 세계 경제는 −2.69% 이후 6.57% 성장했습니다. 상당 부분은 산술의 결과이지 영구적인 가속이 아닙니다. 2009년의 급락은 금융위기, 2020년의 급락은 봉쇄 조치 때문이었고, 둘 다 경기 둔화라기보다 충격이었습니다.
+          pl: >
+            Częściowo to efekt bazy: rok przed odbiciem był rokiem załamania, więc przyzwoity wynik wygląda przy nim spektakularnie. Strefa euro urosła w 2021 r. o 6,21% po −6,09% w 2020 r., a gospodarka światowa o 6,57% po −2,69% – w dużej mierze to arytmetyka, a nie trwałe przyspieszenie. Dołek z 2009 r. to kryzys finansowy, ten z 2020 r. to lockdowny; w obu przypadkach to szoki, a nie spowolnienia.
+          pt-br: >
+            Em parte, é efeito da base de comparação: o ano anterior ao salto foi de colapso, então um ano apenas razoável parece espetacular ao lado dele. A zona do euro cresceu 6,21% em 2021, depois de −6,09% em 2020, e a economia mundial, 6,57%, depois de −2,69%. Boa parte disso é aritmética, não uma aceleração permanente. O mergulho de 2009 foi a crise financeira, o de 2020, os lockdowns; os dois são choques, não desacelerações.
+          pt-pt: >
+            Em parte, por um efeito de base: o ano anterior ao salto foi de colapso, pelo que um ano razoável parece espetacular ao lado dele. A área do euro cresceu 6,21% em 2021, depois de −6,09% em 2020, e a economia mundial 6,57%, depois de −2,69%: muito disto é aritmética, não uma aceleração permanente. A queda de 2009 foi a crise financeira e a de 2020 os confinamentos; ambas são choques e não abrandamentos.
         confidence: 9
         reference:
           - docs/2-indicators/02-growth/en.md
@@ -81,6 +121,10 @@ data:
           es: "China ha pasado de dos dígitos a alrededor del 5%: ¿es una crisis?"
           ja: 中国は 2 桁成長から 5% 前後へ——危機なのか？
           de: China ist von zweistelligen Raten auf rund 5% gefallen — ist das eine Krise?
+          ko: 중국이 두 자릿수에서 약 5%로 둔화했는데, 위기입니까?
+          pl: Chiny zwolniły z dwucyfrowego tempa do około 5% – czy to kryzys?
+          pt-br: "A China desacelerou de dois dígitos para cerca de 5%: isso é uma crise?"
+          pt-pt: "A China abrandou de dois dígitos para cerca de 5%: é uma crise?"
         answer:
           en: >
             No, it is a normal stage change. China's growth ran above 10% for much of 2003–2010 and has stepped down roughly 0.3 points a year since, landing at 4.48% in 2025. When a country is already a third of the world economy, the same absolute amount of new output is a much smaller percentage. Rich countries growing 1–2% are not doing better — they are simply further along.
@@ -92,6 +136,14 @@ data:
             いや、正常な段階的変化である。中国の成長率は 2003–2010 年の大部分で 10% を超え、その後は年 0.3 ポイント前後ずつ落ち、2025 年には 4.48% となった。国がすでに世界経済の 3 分の 1 になると、同じ絶対量の産出増加でも割合ははるかに小さくなる。1–2% 成長の先進国が做得更好 ではなく，只是先に進んでいるだけ。
           de: >
             Nein, das ist ein normaler Stufenwechsel. Chinas Wachstum lag 2003–2010 überwiegend über 10% und ist seither um etwa 0,3 Punkte pro Jahr gesunken, auf 4,48% im Jahr 2025. Wenn ein Land bereits ein Drittel der Weltwirtschaft ist, ist dieselbe absolute Menge neuer Produktion ein viel kleinerer Prozentsatz. Dass reiche Länder mit 1–2% wachsen, ist nicht besser — sie sind einfach weiter gekommen.
+          ko: >
+            아닙니다. 정상적인 단계 전환입니다. 중국의 성장률은 2003–2010년의 상당 기간 10%를 웃돌았고, 이후 해마다 대략 0.3%포인트씩 내려와 2025년 4.48%에 이르렀습니다. 한 나라가 이미 세계 경제의 3분의 1을 차지하면, 새로 늘어난 생산의 절대량이 같아도 비율로는 훨씬 작아집니다. 1–2% 성장하는 부유한 나라가 더 잘하는 것이 아닙니다. 그저 더 멀리 와 있을 뿐입니다.
+          pl: >
+            Nie, to normalna zmiana etapu. Przez większą część lat 2003–2010 chiński wzrost przekraczał 10%, a od tamtej pory obniżał się mniej więcej o 0,3 pkt proc. rocznie, by w 2025 r. wylądować na poziomie 4,48%. Gdy kraj stanowi już jedną trzecią gospodarki światowej, ten sam bezwzględny przyrost produkcji to znacznie mniejszy procent. Bogate kraje rosnące o 1–2% nie radzą sobie lepiej – po prostu są dalej na tej drodze.
+          pt-br: >
+            Não, é uma mudança de fase normal. O crescimento da China passou de 10% em boa parte do período 2003–2010 e desde então vem descendo cerca de 0,3 ponto por ano, até chegar a 4,48% em 2025. Quando um país já representa um terço da economia mundial, o mesmo volume absoluto de produção nova vira um percentual muito menor. Países ricos que crescem 1–2% não estão se saindo melhor: só estão mais adiantados no caminho.
+          pt-pt: >
+            Não, é uma mudança de fase normal. O crescimento da China esteve acima dos 10% em boa parte do período 2003–2010 e desde então tem descido cerca de 0,3 pontos por ano, ficando em 4,48% em 2025. Quando um país já representa um terço da economia mundial, a mesma quantidade absoluta de produção nova é uma percentagem muito menor. Os países ricos que crescem 1–2% não estão a sair-se melhor: simplesmente vão mais adiantados.
         confidence: 9
         reference:
           - docs/2-indicators/02-growth/en.md
@@ -103,6 +155,10 @@ data:
           es: ¿Por qué el mundo crece más rápido que el G7 o la UE?
           ja: なぜ世界平均は G7 や EU より速く成長するのか？
           de: Warum wächst die Welt schneller als die G7 oder die EU?
+          ko: 세계 평균은 왜 G7이나 EU보다 빠르게 성장합니까?
+          pl: Dlaczego średnia światowa rośnie szybciej niż G7 czy UE?
+          pt-br: Por que a média mundial cresce mais rápido que o G7 ou a UE?
+          pt-pt: Porque é que a média mundial cresce mais depressa do que o G7 ou a UE?
         answer:
           en: >
             Because the world average is pulled up by the emerging economies growing at 5–8%, while the rich countries are stuck on a 1–2% plateau. In 2025 the world grew 3.25% against 1.68% for the G7 and 1.59% for the EU. The rich-country lines are not falling apart — they are already big, and the same percentage growth on a large base adds fewer workers than it used to.
@@ -114,6 +170,14 @@ data:
             世界平均は新興国に引き上げられているため。新興国は 5–8% で成長する一方、先進国は 1–2% の台地に留まる。2025 年は世界が 3.25%、G7 が 1.68%、EU が 1.59%。先進国の線が崩れているのではなく、規模が大きくなり、同じ成長率でも増える雇用が減る。
           de: >
             Weil der weltweite Durchschnitt von den Schwellenländern nach oben gezogen wird: Sie wachsen mit 5–8%, während die reichen Länder auf dem 1–2%-Plateau stehen. 2025 wuchs die Welt um 3,25%, die G7 um 1,68%, die EU um 1,59%. Die Linien der reichen Länder zerfallen nicht — sie sind bereits groß, und derselbe Prozentsatz auf großer Basis bringt weniger Arbeitsplätze als früher.
+          ko: >
+            5–8%로 성장하는 신흥국들이 세계 평균을 끌어올리는 반면, 부유한 나라들은 1–2%대 고원에 묶여 있기 때문입니다. 2025년 세계 성장률은 3.25%였고, G7은 1.68%, EU는 1.59%였습니다. 부유한 나라의 선이 무너지고 있는 것은 아닙니다. 이미 덩치가 크기 때문에, 큰 기반 위에서는 같은 성장률이라도 예전보다 일자리를 덜 늘립니다.
+          pl: >
+            Bo średnią światową ciągną w górę gospodarki wschodzące, rosnące w tempie 5–8%, podczas gdy bogate kraje utknęły na płaskowyżu 1–2%. W 2025 r. świat urósł o 3,25% wobec 1,68% w G7 i 1,59% w UE. Linie bogatych krajów wcale się nie sypią – te gospodarki są już duże, a taki sam procentowy wzrost od dużej bazy przekłada się na mniej nowych pracowników niż dawniej.
+          pt-br: >
+            Porque a média mundial é puxada para cima pelas economias emergentes, que crescem de 5 a 8%, enquanto os países ricos estão presos em um platô de 1–2%. Em 2025, o mundo cresceu 3,25%, contra 1,68% do G7 e 1,59% da UE. As linhas dos países ricos não estão desmoronando: essas economias já são grandes, e o mesmo crescimento percentual sobre uma base grande agrega menos trabalhadores do que antes.
+          pt-pt: >
+            Porque a média mundial é puxada para cima pelas economias emergentes, que crescem 5–8%, enquanto os países ricos estão presos num patamar de 1–2%. Em 2025, o mundo cresceu 3,25%, contra 1,68% do G7 e 1,59% da UE. As linhas dos países ricos não estão a desmoronar-se: estas economias já são grandes, e a mesma percentagem de crescimento sobre uma base grande acrescenta menos trabalhadores do que antigamente.
         confidence: 9
         reference:
           - docs/2-indicators/02-growth/en.md

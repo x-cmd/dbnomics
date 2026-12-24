@@ -7,6 +7,10 @@ data:
       es: convergencia europea
       ja: 欧州の収束
       de: europäische Konvergenz
+      ko: 유럽의 수렴
+      pl: Konwergencja w Europie
+      pt-br: Convergência europeia
+      pt-pt: Convergência europeia
     qa:
       - id: what-is-convergence
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué significa convergencia aquí?
           ja: ここでの「収束」とは？
           de: Was bedeutet hier Konvergenz?
+          ko: 여기서 수렴은 무슨 뜻입니까?
+          pl: Co tutaj oznacza konwergencja?
+          pt-br: O que significa convergência aqui?
+          pt-pt: O que significa aqui convergência?
         answer:
           en: >
             It means catch-up: the poorer a country starts, the faster it grows, so it slowly closes the income gap with the rich ones. On this chart that shows up as a downward slope — countries low on the left (starting point) sit high on the right (average growth). Convergence is about the pace of growth, not about the level of income today.
@@ -26,6 +34,14 @@ data:
             追い越しのことである。出発点が貧しい国ほど成長が速く、富裕国との所得格差を少しずつ詰める。この図では右下がりの傾きとして現れる——左側（出発点が低い国）は右側（平均成長率）が高い位置にある。収束が語るのは成長速度の速さで、現在の所得水準の高低ではない。
           de: >
             Es meint Aufholen: Je ärmer ein Land startet, desto schneller wächst es und holt bei den Einkommen gegenüber den reichen Ländern auf. Im Diagramm zeigt sich das als fallende Linie: Länder links unten (niedriger Startpunkt) stehen rechts oben (höheres Durchschnittswachstum). Konvergenz betrifft das Tempo des Wachstums, nicht das heutige Einkommensniveau.
+          ko: >
+            따라잡기를 뜻합니다. 가난하게 출발한 나라일수록 더 빨리 성장해 부유한 나라와의 소득 격차를 서서히 좁힌다는 것입니다. 이 차트에서는 우하향 기울기로 나타납니다. 왼쪽에 낮게 있는(출발점) 나라가 오른쪽에서는 높이(평균 성장률) 있습니다. 수렴은 오늘의 소득 수준이 아니라 성장 속도에 관한 이야기입니다.
+          pl: >
+            Oznacza nadganianie: im biedniejszy kraj na starcie, tym szybciej rośnie, więc powoli zmniejsza lukę dochodową wobec bogatych. Na tym wykresie widać to jako linię opadającą: kraje, które na osi poziomej leżą po lewej (punkt startu), na osi pionowej są wysoko (średni wzrost). Konwergencja dotyczy tempa wzrostu, a nie dzisiejszego poziomu dochodów.
+          pt-br: >
+            Significa correr atrás: quanto mais pobre um país começa, mais rápido cresce, e assim vai fechando aos poucos a distância de renda em relação aos ricos. Neste gráfico, isso aparece como uma inclinação descendente: países que estão embaixo à esquerda (ponto de partida) ficam no alto à direita (crescimento médio). Convergência diz respeito ao ritmo do crescimento, não ao nível de renda de hoje.
+          pt-pt: >
+            Significa recuperação do atraso: quanto mais pobre um país é à partida, mais depressa cresce, e assim vai fechando lentamente a diferença de rendimento face aos ricos. Neste gráfico, isso aparece como uma inclinação descendente: os países mais à esquerda (ponto de partida baixo) ficam mais acima (crescimento médio). A convergência tem a ver com o ritmo de crescimento, não com o nível de rendimento atual.
         confidence: 10
         reference:
           - docs/4-europe-casestudy/01-europe-convergence/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Qué países convergieron de verdad?
           ja: 実際に追いついたのはどの国？
           de: Welche Länder haben tatsächlich aufgeholt?
+          ko: 실제로 따라잡은 나라는 어디입니까?
+          pl: Które kraje rzeczywiście nadgoniły?
+          pt-br: Quais países de fato tiraram o atraso?
+          pt-pt: Que países recuperaram realmente o atraso?
         answer:
           en: >
             The eastern bloc. Romania started at $1,668 per person in 2000 and grew 10.9% a year; Slovakia grew 8.4%, Czechia 7.1%, Poland 7.2% and Hungary 7.1%. All of them started in the bottom-left corner and climbed steadily toward the middle of the chart. The gap to the rich north has narrowed, but it has not closed — the poor countries are still growing, they are just no longer growing off such a low base.
@@ -49,6 +69,14 @@ data:
             東欧のグループである。ルーマニアは 2000 年に一人あたり 1,668 ドルから始まり、毎年 10.9% 成長した。スロバキア 8.4%、チェコ 7.1%、ポーランド 7.2%、ハンガリー 7.1%。いずれも図の左下から出発し、図の中央へ這い上がっている。富裕な北との差は縮んだが埋まってはいない——貧しい国は今も伸びている。ただし低基数による高成長ではなくなった。
           de: >
             Der Osten. Rumänien startete 2000 mit 1.668 Dollar pro Kopf und wuchs mit 10,9% pro Jahr; die Slowakei mit 8,4%, Tschechien mit 7,1%, Polen mit 7,2% und Ungarn mit 7,1%. Alle begannen unten links und stiegen stetig zur Mitte des Diagramms. Die Lücke zum reichen Norden ist kleiner geworden, aber nicht geschlossen: Die armen Länder wachsen weiterhin, nur nicht mehr von einem so niedrigen Startpunkt aus.
+          ko: >
+            동구권입니다. 루마니아는 2000년 1인당 1,668달러에서 출발해 연 10.9% 성장했고, 슬로바키아는 8.4%, 체코는 7.1%, 폴란드는 7.2%, 헝가리는 7.1% 성장했습니다. 모두 왼쪽 아래 구석에서 출발해 차트 가운데를 향해 꾸준히 올라갔습니다. 부유한 북부와의 격차는 좁혀졌지만 다 메워지지는 않았습니다. 가난했던 나라들은 여전히 성장하고 있고, 다만 더는 그렇게 낮은 바닥에서 출발하는 성장이 아닐 뿐입니다.
+          pl: >
+            Blok wschodni. Rumunia zaczynała w 2000 roku od 1668 USD na osobę i rosła o 10,9% rocznie; Słowacja o 8,4%, Czechy o 7,1%, Polska o 7,2%, a Węgry o 7,1%. Wszystkie startowały z lewego dolnego rogu i systematycznie pięły się ku środkowi wykresu. Dystans do bogatej Północy się zmniejszył, ale nie zniknął: biedniejsze kraje wciąż rosną, tyle że nie startują już z tak niskiej bazy.
+          pt-br: >
+            O bloco do Leste. A Romênia partiu de US$ 1.668 por pessoa em 2000 e cresceu 10,9% ao ano; a Eslováquia cresceu 8,4%, a Tchéquia 7,1%, a Polônia 7,2% e a Hungria 7,1%. Todos começaram no canto inferior esquerdo e subiram de forma constante rumo ao meio do gráfico. A distância para o norte rico diminuiu, mas não acabou: os países pobres continuam crescendo, só não partem mais de uma base tão baixa.
+          pt-pt: >
+            O bloco de Leste. A Roménia partiu de 1668 dólares por pessoa em 2000 e cresceu 10,9% ao ano; a Eslováquia cresceu 8,4%, a Chéquia 7,1%, a Polónia 7,2% e a Hungria 7,1%. Todos começaram no canto inferior esquerdo e foram subindo de forma constante em direção ao centro do gráfico. A distância face ao norte rico encurtou, mas não desapareceu: os países pobres continuam a crescer, só que já não partem de uma base tão baixa.
         confidence: 9
         reference:
           - docs/4-europe-casestudy/01-europe-convergence/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Por qué Chipre e Italia parecen estancados si ya eran ricos?
           ja: ギリシャとイタリアはもともと豊かだったのに、なぜ止まったように見える？
           de: Warum scheinen Griechenland und Italien festzustecken, obwohl sie reich waren?
+          ko: 이미 부유했던 그리스와 이탈리아는 왜 정체된 것처럼 보일까요?
+          pl: Dlaczego Grecja i Włochy wyglądają, jakby utknęły, skoro były już bogate?
+          pt-br: Por que a Grécia e a Itália parecem travadas se já eram ricas?
+          pt-pt: Porque é que a Grécia e a Itália parecem paradas, se já eram ricas?
         answer:
           en: >
             Because the convergence hypothesis only predicts catch-up from a low start — it says nothing about rich countries. Greece ($12,268 per person in 2000) and Italy ($20,206) were both rich, and they landed on the same low-growth band as the other rich countries: 2.9% and 2.9%. Their stagnation is a story about economic structure and debt, not about falling behind, which is why this page sends you to the French debt page rather than fitting them into the catch-up story.
@@ -72,6 +104,14 @@ data:
             収束仮説が予測できるのは「低い出発点からの追い越し」だけで、もともと豊かな国については何も語っていない。ギリシャ（2000 年の一人あたり 12,268 ドル）とイタリア（20,206 ドル）はどちらも高い出発点を持ち、他の先進国と同じ低成長の帯に落ちた——両方とも年 2.9% である。彼らの停滞は経済構造と債務の話であって、落ち遅れの話ではない。だからこのページはそれを追い越し物語に押し込まず、フランス債務のページに送っている。
           de: >
             Weil die Konvergenzthese nur das Aufholen von einem niedrigen Startpunkt vorhersagt — über reiche Länder sagt sie nichts. Griechenland (12.268 Dollar pro Kopf in 2000) und Italien (20.206) waren beide reich und landeten auf derselben Bandbreite geringen Wachstums wie die übrigen Reichen: je 2,9%. Ihre Stagnation ist eine Geschichte über Wirtschaftsstruktur und Schulden, nicht über Zurückfallen — deshalb verweist diese Seite auf die französische Schulden-Seite, statt sie in die Aufhol-Erzählung zu pressen.
+          ko: >
+            수렴 가설은 낮은 출발점에서의 추격만 예측할 뿐, 부유한 나라에 대해서는 아무 말도 하지 않기 때문입니다. 그리스(2000년 1인당 $12,268)와 이탈리아($20,206)는 둘 다 부유한 나라였고, 다른 부국들과 같은 저성장 구간에 안착했습니다. 각각 2.9%, 2.9%입니다. 이들의 정체는 뒤처짐의 문제가 아니라 경제 구조와 부채의 문제입니다. 그래서 이 페이지는 두 나라를 추격 성장 이야기에 억지로 끼워 넣지 않고 프랑스 부채 페이지로 안내합니다.
+          pl: >
+            Bo hipoteza konwergencji przewiduje jedynie nadrabianie zaległości z niskiego poziomu startowego – o krajach bogatych nie mówi nic. Grecja (12 268 dolarów na osobę w 2000 roku) i Włochy (20 206 dolarów) były bogate i wylądowały w tym samym paśmie niskiego wzrostu co inne bogate kraje: 2,9% i 2,9%. Ich stagnacja to opowieść o strukturze gospodarki i długu, a nie o zostawaniu w tyle, dlatego ta strona odsyła do strony o francuskim długu, zamiast na siłę wciskać je w historię o doganianiu.
+          pt-br: >
+            Porque a hipótese da convergência só prevê que quem parte de baixo vai correr atrás; ela não diz nada sobre países ricos. A Grécia (US$ 12.268 por pessoa em 2000) e a Itália (US$ 20.206) já eram ricas e foram parar na mesma faixa de baixo crescimento dos demais países ricos: 2,9% e 2,9%. A estagnação delas é uma história de estrutura econômica e dívida, não de ter ficado para trás, e é por isso que esta página manda você para a página da dívida francesa em vez de encaixá-las na história da convergência.
+          pt-pt: >
+            Porque a hipótese da convergência só prevê uma recuperação do atraso para quem parte de baixo — não diz nada sobre os países ricos. A Grécia (12 268 dólares por pessoa em 2000) e a Itália (20 206 dólares) já eram ambas ricas e foram parar à mesma faixa de baixo crescimento dos outros países ricos: 2,9% e 2,9%. A sua estagnação é uma história de estrutura económica e de dívida, não de ficar para trás, e é por isso que esta página te remete para a da dívida francesa, em vez de as encaixar à força na história da convergência.
         confidence: 9
         reference:
           - docs/4-europe-casestudy/01-europe-convergence/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Por qué solo aparecen 18 de los 27 países de la UE?
           ja: EU 27 か国のうち、なぜ 18 か国しかないのか？
           de: Warum sind nur 18 der 27 EU-Länder im Diagramm?
+          ko: EU 27개국 가운데 왜 18개국만 차트에 있나요?
+          pl: Dlaczego na wykresie jest tylko 18 z 27 krajów UE?
+          pt-br: Por que só 18 dos 27 países da UE aparecem no gráfico?
+          pt-pt: Porque é que só aparecem no gráfico 18 dos 27 países da UE?
         answer:
           en: >
             The chart simply shows the EU countries the IMF World Economic Outlook publishes a GDP per capita series for, and that is 18 of the 27. The missing ones — mostly smaller newer members such as the Baltic states, Croatia and Cyprus — are omitted for data availability, not because they are uninteresting. The judgement in the text rests on the countries that are shown, so read it as "among the countries we can measure, convergence holds" rather than a census of all 27.
@@ -95,6 +139,14 @@ data:
             図に載っているのは、IMF『世界経済見通し』が一人あたり GDP の系列を公開している EU 諸国だけで、27 か国のうち 18 か国である。抜けているのはバルト三国やクロアチア、キプロスなど比較的小さく新しい加盟国が中心で、データが入手できないためであって、面白くないからではない。本文の判断は図に載っている国々に基づくものだから、「測れる範囲では収束が成り立つ」と読むべきで、27 か国すべての普查ではない。
           de: >
             Das Diagramm zeigt schlicht die EU-Länder, für die das World Economic Outlook des IWF eine Reihe zum BIP pro Kopf veröffentlicht — 18 der 27. Die fehlenden (meist kleinere, neuere Mitglieder wie die baltischen Staaten, Kroatien und Zypern) fehlen aus Gründen der Datenverfügbarkeit, nicht mangels Interesse. Das Urteil im Text stützt sich auf die gezeigten Länder; man sollte es also als „unter den messbaren Ländern gilt die Konvergenz" lesen, nicht als eine Vollerhebung aller 27.
+          ko: >
+            차트는 IMF 세계경제전망(World Economic Outlook)이 1인당 GDP 시계열을 공표하는 EU 국가만 보여주는데, 그 수가 27개국 중 18개국입니다. 빠진 나라들은 대부분 발트 3국, 크로아티아, 키프로스처럼 규모가 작은 신규 회원국입니다. 흥미롭지 않아서가 아니라 데이터가 없어서 제외한 것입니다. 본문의 판단은 차트에 나온 나라들에 근거하므로, 27개국 전수조사가 아니라 "측정할 수 있는 나라들 사이에서는 수렴이 성립한다"는 뜻으로 읽어야 합니다.
+          pl: >
+            Wykres pokazuje po prostu te kraje UE, dla których World Economic Outlook MFW publikuje szereg PKB per capita, a takich jest 18 z 27. Brakujące – głównie mniejsze, nowsze państwa członkowskie, takie jak kraje bałtyckie, Chorwacja i Cypr – pominięto z powodu dostępności danych, a nie dlatego, że są nieciekawe. Ocena w tekście opiera się na krajach, które widać, więc należy ją czytać jako „wśród krajów, które możemy zmierzyć, konwergencja działa”, a nie jako spis całej dwudziestki siódemki.
+          pt-br: >
+            O gráfico mostra simplesmente os países da UE para os quais o World Economic Outlook do FMI publica uma série de PIB per capita, e são 18 dos 27. Os ausentes, em sua maioria membros menores e mais recentes, como os países bálticos, a Croácia e Chipre, ficaram de fora por falta de dados, não por serem desinteressantes. A conclusão do texto se apoia nos países que aparecem, portanto leia como "entre os países que conseguimos medir, a convergência se confirma", e não como um censo dos 27.
+          pt-pt: >
+            O gráfico mostra simplesmente os países da UE para os quais o World Economic Outlook do FMI publica uma série do PIB per capita, e são 18 dos 27. Os que faltam — sobretudo membros mais recentes e pequenos, como os países bálticos, a Croácia e Chipre — ficam de fora por falta de dados, não por serem desinteressantes. A conclusão do texto assenta nos países representados, por isso lê-a como “entre os países que conseguimos medir, a convergência verifica-se”, e não como um recenseamento dos 27.
         confidence: 7
         reference:
           - docs/4-europe-casestudy/01-europe-convergence/en.md
@@ -107,6 +159,10 @@ data:
           es: Si los países pobres crecen más rápido, ¿terminará la UE siendo un bloque rico?
           ja: 貧しい国ほど成長が早いなら、EU はいつか一つの豊かなブロックになるのか？
           de: Wenn arme Länder schneller wachsen, wird die EU am Ende ein reicher Block?
+          ko: 가난한 나라가 더 빨리 성장한다면, EU는 결국 하나의 부유한 블록이 될까요?
+          pl: Skoro biedniejsze kraje rosną szybciej, to czy UE stanie się w końcu jednym bogatym blokiem?
+          pt-br: Se os países mais pobres crescem mais rápido, a UE vai acabar virando um único bloco rico?
+          pt-pt: Se os países mais pobres crescem mais depressa, será que a UE vai acabar por se tornar um único bloco rico?
         answer:
           en: >
             Not on this evidence. Look at the rich end of the chart: Germany grew 3.5% a year, France 3.1%, the Netherlands 4.0%, Austria 3.7% — nobody in the rich club is running away from anybody. Convergence here means the gap between the poor and the rich stopped widening, not that it disappeared. And it is a statistical pattern in one historical window, not a law: it depends on the rich countries staying rich, which is exactly what the debt story on the next page is about.
@@ -118,6 +174,14 @@ data:
             この証拠からはいえない。図の豊かな側を見れば——ドイツ年均 3.5%、フランス 3.1%、オランダ 4.0%、オーストリア 3.7%——富裕クラブの中に誰かが他の誰かを追い越すような動きはない。ここでいう収束とは、貧しい国と豊かな国の差が「広がらなくなった」ことであり、「消えた」ことではない。これはある一時期の統計的なパターンであって法則ではなく、豊かな国が富し続けることに依存する——そしてそれはまさに次のページの債務の話である。
           de: >
             Nach dieser Evidenz nicht. Sehen Sie auf das reiche Ende des Diagramms: Deutschland wuchs 3,5% pro Jahr, Frankreich 3,1%, die Niederlande 4,0%, Österreich 3,7% — im reichen Club holt niemand einen anderen ab. Konvergenz heißt hier, dass sich die Lücke zwischen arm und reich nicht mehr vergrößert, nicht dass sie verschwindet. Und sie ist ein statistisches Muster in einem historischen Zeitfenster, kein Gesetz: Sie setzt voraus, dass die reichen Länder reich bleiben — und genau darum geht es in der Schulden-Erzählung der nächsten Seite.
+          ko: >
+            이 증거만으로는 그렇게 말할 수 없습니다. 차트의 부유한 쪽을 보십시오. 독일은 연 3.5%, 프랑스는 3.1%, 네덜란드는 4.0%, 오스트리아는 3.7% 성장했습니다. 부자 클럽에서 누구 하나 멀찌감치 달아나는 나라는 없습니다. 여기서 말하는 수렴은 빈국과 부국의 격차가 더는 벌어지지 않았다는 뜻이지, 격차가 사라졌다는 뜻이 아닙니다. 게다가 이는 특정 역사 구간에서 나타난 통계적 패턴일 뿐 법칙이 아닙니다. 부유한 나라가 계속 부유해야 성립하는데, 다음 페이지의 부채 이야기가 바로 그 문제를 다룹니다.
+          pl: >
+            Na podstawie tych danych – nie. Wystarczy spojrzeć na bogaty koniec wykresu: Niemcy rosły o 3,5% rocznie, Francja o 3,1%, Holandia o 4,0%, Austria o 3,7% – nikt w klubie bogatych nikomu nie ucieka. Konwergencja oznacza tu, że przepaść między biednymi a bogatymi przestała się powiększać, a nie że zniknęła. Poza tym to statystyczna prawidłowość z jednego okna historycznego, a nie prawo: zależy od tego, czy bogate kraje pozostaną bogate, a właśnie o tym jest opowieść o długu na następnej stronie.
+          pt-br: >
+            Não com base nestas evidências. Olhe para a ponta rica do gráfico: a Alemanha cresceu 3,5% ao ano, a França 3,1%, os Países Baixos 4,0%, a Áustria 3,7%; ninguém no clube dos ricos está disparando na frente de ninguém. Convergência, aqui, significa que a distância entre pobres e ricos parou de aumentar, não que desapareceu. E trata-se de um padrão estatístico em uma janela histórica, não de uma lei: ele depende de os países ricos continuarem ricos, e é exatamente disso que trata a história da dívida na próxima página.
+          pt-pt: >
+            Não é o que estes dados indicam. Olha para a ponta rica do gráfico: a Alemanha cresceu 3,5% ao ano, a França 3,1%, os Países Baixos 4,0%, a Áustria 3,7% — no clube dos ricos, ninguém está a fugir do pelotão. Aqui, convergência significa que o fosso entre pobres e ricos deixou de aumentar, não que desapareceu. E trata-se de um padrão estatístico num determinado período histórico, não de uma lei: depende de os países ricos continuarem ricos, que é precisamente o que está em causa na história da dívida, na página seguinte.
         confidence: 8
         reference:
           - docs/4-europe-casestudy/01-europe-convergence/en.md

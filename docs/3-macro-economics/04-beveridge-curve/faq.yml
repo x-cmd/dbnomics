@@ -7,6 +7,10 @@ data:
       es: curva de Beveridge
       ja: ベバリッジ曲線
       de: Beveridge-Kurve
+      ko: Beveridge curve
+      pl: Krzywa Beveridge'a
+      pt-br: Curva de Beveridge
+      pt-pt: Curva de Beveridge
     qa:
       - id: what-is-the-beveridge-curve
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es la curva de Beveridge?
           ja: ベバリッジ曲線とは？
           de: Was ist die Beveridge-Kurve?
+          ko: Beveridge curve란 무엇입니까?
+          pl: Czym jest krzywa Beveridge'a?
+          pt-br: O que é a curva de Beveridge?
+          pt-pt: O que é a curva de Beveridge?
         answer:
           en: >
             It is a picture of two numbers side by side: job vacancies (posts nobody has filled) and the unemployment rate. Because the same pool of workers fills those posts, the two usually move in opposite directions — lots of vacancies with little unemployment is a boom, the reverse is a slump.
@@ -26,6 +34,14 @@ data:
             求人（誰も埋めていない求人）と失業率を並べた図。求人を埋めるのは同じ労働者たちなので、通常は逆向きに動く。求人が多く失業率が低い状態が好況、その逆が不況。
           de: >
             Sie zeigt zwei Zahlen nebeneinander: offene Stellen (Posten, die niemand besetzt hat) und die Arbeitslosenquote. Weil dieselben Arbeitskräfte diese Posten besetzen, laufen beide meist in entgegengesetzte Richtungen: viele offene Stellen bei niedriger Arbeitslosigkeit ist ein Boom, das Gegenteil ein Abschwung.
+          ko: >
+            두 숫자를 나란히 놓은 그림입니다. 하나는 빈 일자리(아직 아무도 채우지 않은 자리)이고 다른 하나는 실업률입니다. 같은 노동력 풀이 그 자리를 채우기 때문에 둘은 보통 반대로 움직입니다. 빈 일자리는 많고 실업이 적으면 호황이고, 그 반대면 불황입니다.
+          pl: >
+            To zestawienie dwóch liczb obok siebie: wolnych miejsc pracy (stanowisk, których nikt nie obsadził) i stopy bezrobocia. Ponieważ te stanowiska zapełnia ta sama pula pracowników, obie wielkości zwykle poruszają się w przeciwnych kierunkach: dużo wakatów i małe bezrobocie to boom, sytuacja odwrotna to zapaść.
+          pt-br: >
+            É o retrato de dois números lado a lado: as vagas em aberto (postos que ninguém preencheu) e a taxa de desemprego. Como é o mesmo contingente de trabalhadores que preenche esses postos, os dois costumam andar em direções opostas: muitas vagas com pouco desemprego é sinal de boom; o contrário, de crise.
+          pt-pt: >
+            É o retrato de dois números lado a lado: as ofertas de emprego por preencher (lugares que ninguém ocupou) e a taxa de desemprego. Como é o mesmo conjunto de trabalhadores que preenche esses lugares, os dois costumam mover-se em sentidos opostos: muitas vagas com pouco desemprego é sinal de expansão, o inverso é sinal de crise.
         confidence: 10
         reference:
           - docs/3-macro-economics/04-beveridge-curve/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Cómo pueden coexistir muchas vacantes y alto desempleo?
           ja: 求人と失業率が同時に高いのはなぜか？
           de: Wie können offene Stellen und Arbeitslosigkeit gleichzeitig hoch sein?
+          ko: 빈 일자리와 실업이 어떻게 동시에 많을 수 있습니까?
+          pl: Jak to możliwe, że wakatów i bezrobotnych jest jednocześnie dużo?
+          pt-br: Como as vagas em aberto e o desemprego podem estar altos ao mesmo tempo?
+          pt-pt: Como é que as vagas e o desemprego podem estar ambos elevados ao mesmo tempo?
         answer:
           en: >
             Because the jobs on offer and the people looking for work are not the same ones. That happens when the skill, location or salary of the open post does not match the jobseeker, or when workers stop searching in the places where the jobs actually are. The pandemic produced both at once: employers posted record vacancies, while many workers had left, moved, or changed what they wanted.
@@ -49,6 +69,14 @@ data:
             募集されている仕事と求職者が同じ人ではないため。募集する職種や条件が求職者と合わないとき、あるいは、求人のある場所に実際に求職しに行く人がいなくなったときに起きる。コロナ禍では両方が同時に拡大した——企業は記録的な求人を出した一方で、多くの人が退職・転居し、求める仕事を変えた。
           de: >
             Weil die angebotenen Stellen und die Arbeitsuchenden nicht dieselben sind. Das passiert, wenn Können, Ort oder Lohn der offenen Stelle nicht zum Bewerber passen — oder wenn Arbeitslose dort nicht mehr suchen, wo die Jobs tatsächlich sind. Die Pandemie produzierte beides zugleich: Arbeitgeber stellten Rekordzahlen an offenen Stellen aus, während viele Beschäftigte gekündigt hatten, umgezogen waren oder ihre Ziele geändert hatten.
+          ko: >
+            나와 있는 일자리와 일자리를 찾는 사람이 서로 맞지 않기 때문입니다. 빈자리가 요구하는 기술이나 위치, 급여가 구직자와 어긋나거나, 구직자가 정작 일자리가 있는 곳에서는 구직을 멈출 때 이런 일이 생깁니다. 팬데믹은 두 가지를 한꺼번에 만들어 냈습니다. 고용주는 사상 최대의 구인 공고를 냈지만, 많은 근로자는 이미 일을 그만두었거나 다른 곳으로 옮겼거나 원하는 것이 달라져 있었습니다.
+          pl: >
+            Bo oferowane posady i ludzie szukający pracy do siebie nie pasują. Dzieje się tak, gdy kwalifikacje, lokalizacja lub płaca na wolnym stanowisku nie odpowiadają kandydatowi albo gdy ludzie przestają szukać tam, gdzie praca faktycznie jest. Pandemia zafundowała jedno i drugie naraz: pracodawcy zgłaszali rekordową liczbę wakatów, a wielu pracowników odeszło, przeprowadziło się lub zmieniło oczekiwania.
+          pt-br: >
+            Porque os empregos oferecidos e as pessoas que procuram trabalho não combinam. Isso acontece quando a qualificação, a localização ou o salário do posto aberto não batem com o perfil de quem procura, ou quando os trabalhadores deixam de procurar nos lugares onde os empregos de fato estão. A pandemia produziu as duas coisas de uma vez: os empregadores anunciaram um número recorde de vagas, enquanto muitos trabalhadores tinham saído do mercado, mudado de lugar ou mudado o que queriam.
+          pt-pt: >
+            Porque os empregos disponíveis e as pessoas à procura de trabalho não encaixam. Isso acontece quando as competências, a localização ou o salário da vaga não correspondem ao candidato, ou quando os trabalhadores deixam de procurar nos sítios onde os empregos realmente estão. A pandemia provocou as duas coisas de uma vez: os empregadores anunciaram um número recorde de vagas, enquanto muitos trabalhadores tinham saído, mudado de sítio ou mudado de ideias quanto ao que queriam.
         confidence: 9
         reference:
           - docs/3-macro-economics/04-beveridge-curve/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué significa que la curva se desplace "hacia fuera"?
           ja: 曲線が「外側へ動く」とはどういうことか？
           de: Was bedeutet es, wenn sich die Kurve "nach außen" verschiebt?
+          ko: 곡선이 "바깥쪽"으로 이동한다는 것은 무슨 뜻입니까?
+          pl: Co to znaczy, że krzywa przesuwa się „na zewnątrz”?
+          pt-br: O que significa dizer que a curva se desloca "para fora"?
+          pt-pt: O que significa a curva deslocar-se “para fora”?
         answer:
           en: >
             It means the two numbers stop fitting the old relationship: more vacancies than before come with more unemployment than before. The economy is doing more hiring but the hiring is less effective — jobs sit empty while people stay unemployed. That is the abnormal state the curve is built to detect.
@@ -72,6 +104,14 @@ data:
             2 つの数字が以前の関係に合わなくなることを意味する。以前より多くの求人に、以前より多くの失業が伴う。採用は増えたが採用の効率が落ちている——仕事は空いたまま、人は失業したまま。それがこの曲線が検出すべき異常な状態。
           de: >
             Es bedeutet, dass die beiden Zahlen nicht mehr zum alten Verhältnis passen: mehr offene Stellen als zuvor, zusammen mit mehr Arbeitslosigkeit als zuvor. Die Wirtschaft stellt mehr ein, stellt aber schlechter ein: Jobs bleiben leer, während Menschen arbeitslos bleiben. Das ist genau der abnormale Zustand, den die Kurve erkennen soll.
+          ko: >
+            두 숫자가 예전의 관계에 더는 들어맞지 않는다는 뜻입니다. 전보다 많은 빈 일자리가 전보다 높은 실업과 함께 나타나는 것입니다. 경제는 사람을 더 많이 뽑으려 하지만 채용의 효율이 떨어져, 일자리는 비어 있는데 사람들은 실업 상태로 남습니다. 이 곡선은 바로 그런 비정상 상태를 잡아내도록 만들어진 것입니다.
+          pl: >
+            To znaczy, że obie liczby przestają pasować do dawnej zależności: większej niż dotąd liczbie wakatów towarzyszy wyższe niż dotąd bezrobocie. Gospodarka rekrutuje więcej, ale mniej skutecznie: stanowiska stoją puste, a ludzie pozostają bez pracy. Właśnie ten nienormalny stan krzywa ma wychwytywać.
+          pt-br: >
+            Significa que os dois números deixam de se encaixar na antiga relação: mais vagas do que antes convivem com mais desemprego do que antes. A economia está contratando mais, mas a contratação é menos eficaz: há postos vazios enquanto há gente desempregada. É esse estado anormal que a curva foi feita para detectar.
+          pt-pt: >
+            Significa que os dois números deixam de respeitar a antiga relação: mais vagas do que antes surgem acompanhadas de mais desemprego do que antes. A economia faz um maior esforço de contratação, mas contratar tornou-se menos eficaz: há lugares vazios enquanto há pessoas que continuam desempregadas. É esse estado anormal que a curva foi feita para detetar.
         confidence: 9
         reference:
           - docs/3-macro-economics/04-beveridge-curve/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Qué pasó en 2021–22, cuando las vacantes superaron el 7% y el desempleo bajaba?
           ja: 2021–22 年、求人が 7% を超えたのに失業率が下がったのはなぜ？
           de: Was geschah 2021–22, als die offenen Stellen über 7% lagen und die Arbeitslosigkeit zugleich sank?
+          ko: 2021~22년에 실업률은 내려가는데 빈 일자리 비율이 7%를 넘었을 때는 무슨 일이 있었습니까?
+          pl: Co się stało w latach 2021–22, gdy wakaty przekroczyły 7%, a bezrobocie spadało?
+          pt-br: O que aconteceu em 2021–22, quando as vagas passaram de 7% enquanto o desemprego caía?
+          pt-pt: O que aconteceu em 2021–22, quando as vagas ultrapassaram os 7% enquanto o desemprego caía?
         answer:
           en: >
             That is the outward shift in its clearest form. Employers were desperate for staff — vacancies above 7% — and workers were leaving or switching jobs faster than new hires could replace them, so unemployment kept falling even with all that hiring. The Great Resignation broke the matching between open posts and jobseekers, pushing the whole relationship onto a new, higher curve.
@@ -95,6 +139,14 @@ data:
             これが外側への移動の最も明確な形。企業の人手不足が深刻で（求人 7% 超）、退職や転職する人のほうが採用で埋まる速さより速く、その結果大量採用でも失業率は下がり続けた。大離職が求人と求職者のマッチングを壊し、関係全体が新しい、より高い曲線へ押された。
           de: >
             Das ist die Verschiebung nach außen in ihrer deutlichsten Form. Die Arbeitgeber brauchten Personal dringend — offene Stellen über 7% — und Beschäftigte kündigten oder wechselten den Job schneller, als Nachbesetzungen auffielen; so sank die Arbeitslosigkeit trotz vieler Einstellungen. Der Great Resignation brach das Zusammenkommen von offenen Stellen und Arbeitssuchenden und schob den ganzen Zusammenhang auf eine neue, höhere Kurve.
+          ko: >
+            바깥쪽 이동이 가장 선명하게 나타난 사례입니다. 고용주는 사람이 절실했고(빈 일자리 비율 7% 초과), 근로자는 신규 채용으로 메우는 속도보다 빠르게 그만두거나 직장을 옮겼습니다. 그래서 그렇게 많이 뽑는데도 실업률은 계속 내려갔습니다. 대퇴사(Great Resignation)가 빈자리와 구직자의 짝짓기를 무너뜨리면서 관계 전체를 더 높은 새 곡선으로 밀어 올렸습니다.
+          pl: >
+            To przesunięcie na zewnątrz w najczystszej postaci. Pracodawcy rozpaczliwie potrzebowali ludzi (wakaty powyżej 7%), a pracownicy odchodzili lub zmieniali posady szybciej, niż nowo zatrudnieni mogli ich zastąpić, więc mimo całej tej rekrutacji bezrobocie wciąż spadało. Wielka Rezygnacja rozregulowała dopasowanie między wolnymi stanowiskami a szukającymi pracy i wypchnęła całą zależność na nową, wyżej położoną krzywą.
+          pt-br: >
+            É o deslocamento para fora em sua forma mais nítida. Os empregadores estavam desesperados por pessoal, com vagas acima de 7%, e os trabalhadores saíam ou trocavam de emprego mais rápido do que as novas contratações conseguiam repor, de modo que o desemprego continuou caindo mesmo com tanta contratação. A Grande Renúncia desarranjou o encaixe entre postos abertos e candidatos, empurrando toda a relação para uma curva nova e mais alta.
+          pt-pt: >
+            Foi a deslocação para fora na sua forma mais clara. Os empregadores estavam desesperados por pessoal (vagas acima de 7%) e os trabalhadores saíam ou mudavam de emprego mais depressa do que as novas contratações os conseguiam substituir, pelo que o desemprego continuou a descer mesmo com tanta contratação. A Grande Demissão desfez o encaixe entre vagas e candidatos, empurrando toda a relação para uma curva nova e mais alta.
         confidence: 9
         reference:
           - docs/3-macro-economics/04-beveridge-curve/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Volverá la curva a donde estaba antes de la pandemia?
           ja: 曲線はパンデミ前の状態に戻るのか？
           de: Kehrt die Kurve zu ihrem Stand vor der Pandemie zurück?
+          ko: 곡선은 팬데믹 이전 자리로 돌아갈까요?
+          pl: Czy krzywa wróci tam, gdzie była przed pandemią?
+          pt-br: A curva vai voltar para onde estava antes da pandemia?
+          pt-pt: A curva vai voltar ao sítio onde estava antes da pandemia?
         answer:
           en: >
             Not to the old one. In 2023–24 vacancies fell without unemployment rising much — the market normalised, but along a new, higher curve rather than the pre-2020 one. That leftover outward shift is the lasting scar of the pandemic on the US labour market: matching is less efficient than it used to be, so more vacancies are needed to reach the same unemployment rate.
@@ -118,6 +174,14 @@ data:
             古い曲線には戻らない。2023–24 年は求人が減っても失業率はほとんど上がらず、市場は正常化した——しかしそれは 2020 年以前の曲線ではなく、新しい、より高い曲線に沿っての正常化だった。この残る外側へのずれがアメリカ労働市場に残した傷跡であり、マッチングの効率が悪くなった分、同じ失業率に到達するにはより多くの求人が必要になる。
           de: >
             Nicht auf die alte. 2023–24 fielen die offenen Stellen, ohne dass die Arbeitslosigkeit deutlich stieg: Der Markt normalisierte sich, aber entlang einer neuen, höheren Kurve statt der vor 2020. Diese verbliebene Verschiebung nach außen ist die bleibende Narbe der Pandemie auf dem US-Arbeitsmarkt: Das Zusammenkommen ist weniger effizient geworden, man braucht also mehr offene Stellen für dieselbe Arbeitslosenquote.
+          ko: >
+            예전 곡선으로는 돌아가지 않습니다. 2023~24년에는 실업률이 크게 오르지 않은 채 빈 일자리가 줄었습니다. 시장은 정상화됐지만, 2020년 이전 곡선이 아니라 더 높은 새 곡선을 따라서였습니다. 그렇게 남은 바깥쪽 이동분은 팬데믹이 미국 노동시장에 남긴 오래가는 흉터입니다. 짝짓기 효율이 예전만 못해, 같은 실업률에 도달하려면 더 많은 빈 일자리가 필요합니다.
+          pl: >
+            Na starą nie. W latach 2023–24 liczba wakatów spadła bez większego wzrostu bezrobocia: rynek się unormował, ale wzdłuż nowej, wyżej położonej krzywej, a nie tej sprzed 2020 roku. To utrzymujące się przesunięcie na zewnątrz jest trwałą blizną po pandemii na amerykańskim rynku pracy: dopasowanie jest mniej sprawne niż kiedyś, więc do osiągnięcia tej samej stopy bezrobocia potrzeba więcej wakatów.
+          pt-br: >
+            Para a antiga, não. Em 2023–24, as vagas caíram sem que o desemprego subisse muito: o mercado se normalizou, mas ao longo de uma curva nova e mais alta, e não da anterior a 2020. Esse deslocamento para fora que sobrou é a cicatriz duradoura da pandemia no mercado de trabalho dos EUA: o encaixe entre vagas e candidatos é menos eficiente do que era, então são necessárias mais vagas para chegar à mesma taxa de desemprego.
+          pt-pt: >
+            Não à antiga. Em 2023–24, as vagas diminuíram sem que o desemprego subisse muito: o mercado normalizou, mas ao longo de uma curva nova e mais alta, não da anterior a 2020. Essa deslocação para fora que ficou é a cicatriz duradoura da pandemia no mercado de trabalho dos EUA: o ajustamento entre oferta e procura é menos eficiente do que era, pelo que são precisas mais vagas para chegar à mesma taxa de desemprego.
         confidence: 8
         reference:
           - docs/3-macro-economics/04-beveridge-curve/en.md

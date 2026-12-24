@@ -7,6 +7,10 @@ data:
       es: PIB
       ja: GDP
       de: BIP
+      ko: GDP
+      pl: PKB
+      pt-br: PIB
+      pt-pt: PIB
     qa:
       - id: what-is-gdp
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es el PIB?
           ja: GDP とは？
           de: Was ist BIP?
+          ko: GDP란 무엇입니까?
+          pl: Czym jest PKB?
+          pt-br: O que é o PIB?
+          pt-pt: O que é o PIB?
         answer:
           en: >
             The value of everything a country makes in a year — cars, software, wheat, haircuts. It measures the size of the economy, not how well the country is doing.
@@ -26,6 +34,14 @@ data:
             その国が一年に作り出すすべてのものの価値——車、ソフト、小麦、理髪など。経済の大きさを測るもので、その国の暮らし向きのよし悪しではない。
           de: >
             Der Wert alles, was ein Land in einem Jahr herstellt — Autos, Software, Weizen, Haarschnitte. Es misst die Größe der Wirtschaft, nicht die Wohlfahrt des Landes.
+          ko: >
+            한 나라가 1년 동안 만들어낸 모든 것의 가치입니다. 자동차, 소프트웨어, 밀, 이발까지 다 들어갑니다. 경제의 크기를 재는 것이지, 그 나라가 얼마나 잘살고 있는지를 재는 것은 아닙니다.
+          pl: >
+            To wartość wszystkiego, co kraj wytwarza w ciągu roku – samochodów, oprogramowania, pszenicy, usług fryzjerskich. Mierzy wielkość gospodarki, a nie to, jak dobrze kraj sobie radzi.
+          pt-br: >
+            É o valor de tudo o que um país produz em um ano: carros, software, trigo, cortes de cabelo. Ele mede o tamanho da economia, não se o país vai bem.
+          pt-pt: >
+            O valor de tudo o que um país produz num ano: carros, software, trigo, cortes de cabelo. Mede o tamanho da economia, não se o país vai bem.
         confidence: 10
         reference:
           - docs/2-indicators/01-gdp/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Cuál es la diferencia entre el PIB nominal y el PIB en PPA?
           ja: 名目 GDP と PPP による GDP の違いは？
           de: Was ist der Unterschied zwischen nominalem BIP und BIP in Kaufkraftparität?
+          ko: 명목 GDP와 PPP 기준 GDP는 어떻게 다릅니까?
+          pl: Czym różni się nominalny PKB od PKB według PPP?
+          pt-br: Qual é a diferença entre PIB nominal e PIB em PPP?
+          pt-pt: Qual é a diferença entre o PIB nominal e o PIB em PPC?
         answer:
           en: >
             Nominal converts every country at the market exchange rate, so a weak currency shrinks the number. PPP (purchasing power parity) asks what the same basket of goods costs in each country instead, and expresses the result in "international dollars". The yardstick changes the conclusion: the US leads on nominal GDP ($30.3tn against China's $19.5tn), but China comes out ahead on PPP ($39.4tn), and India climbs from #5 to #3.
@@ -49,6 +69,14 @@ data:
             名目は市場為替で各国をドル換算するため、通貨が安ければ数字も縮む。PPP（購買力平価）は逆に「同じ財の束が各国でいくらになるか」を問う手法で、結果は「国際ドル」で表す。尺子を変えると結論も変わる——名目では米国（30.3 兆ドル対中国の 19.5 兆）が先行するが、PPP では中国（39.4 兆）が上回り、インドは 5 位から 3 位へ上がる。
           de: >
             Nominal rechnet alle Länder zum Marktwechselkurs um, sodass eine schwache Währung die Zahl schrumpfen lässt. Die Kaufkraftparität fragt stattdessen, was derselbe Warenkorb in jedem Land kostet, und misst in "internationalen Dollar". Der Maßstab ändert das Ergebnis: nominal führt die USA (30,3 Bio. $ gegen Chinas 19,5), bei Kaufkraftparität liegt China vorn (39,4 Bio. $), und Indien steigt vom fünften auf den dritten Platz.
+          ko: >
+            명목 GDP는 모든 나라를 시장환율로 환산하므로 통화가 약하면 숫자가 줄어듭니다. PPP(구매력평가)는 대신 같은 상품 바구니가 나라마다 얼마인지를 따지고, 그 결과를 '국제달러'로 나타냅니다. 잣대를 바꾸면 결론도 달라집니다. 명목 GDP로는 미국이 앞서지만(30.3조 달러 대 중국 19.5조 달러), PPP로는 중국이 앞서고(39.4조 달러), 인도는 5위에서 3위로 올라섭니다.
+          pl: >
+            Nominalny przelicza gospodarkę każdego kraju po rynkowym kursie walutowym, więc słaba waluta kurczy wynik. PPP (parytet siły nabywczej) pyta zamiast tego, ile w każdym kraju kosztuje ten sam koszyk dóbr, i wyraża wynik w „dolarach międzynarodowych”. Zmiana miarki zmienia wnioski: w nominalnym PKB prowadzą USA (30,3 bln dolarów wobec 19,5 bln dolarów Chin), ale według PPP na czele są Chiny (39,4 bln dolarów), a Indie awansują z 5. na 3. miejsce.
+          pt-br: >
+            O nominal converte o PIB de cada país pela taxa de câmbio de mercado, então uma moeda fraca encolhe o número. Já a PPP (paridade do poder de compra) pergunta quanto custa a mesma cesta de bens em cada país e expressa o resultado em "dólares internacionais". A régua muda a conclusão: os EUA lideram no PIB nominal (US$ 30,3 trilhões contra US$ 19,5 trilhões da China), mas a China sai na frente em PPP (US$ 39,4 trilhões), e a Índia salta do 5º para o 3º lugar.
+          pt-pt: >
+            O PIB nominal converte o produto de cada país à taxa de câmbio de mercado, pelo que uma moeda fraca encolhe o número. A PPC (paridade de poder de compra) pergunta antes quanto custa o mesmo cabaz de bens em cada país e exprime o resultado em “dólares internacionais”. A régua muda a conclusão: os EUA lideram no PIB nominal (30,3 biliões de dólares, contra 19,5 biliões da China), mas a China passa à frente em PPC (39,4 biliões de dólares) e a Índia sobe do 5.º para o 3.º lugar.
         confidence: 10
         reference:
           - docs/2-indicators/01-gdp/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué tan grande es la brecha entre las mayores economías y el resto?
           ja: 上位経済とその他の国の間には多大的な差がある？
           de: Wie groß ist der Abstand zwischen den Spitzeneconomien und dem Rest?
+          ko: 최상위 경제와 나머지의 격차는 얼마나 큽니까?
+          pl: Jak duża jest przepaść między największymi gospodarkami a resztą?
+          pt-br: Qual é o tamanho da distância entre as maiores economias e o resto?
+          pt-pt: Qual é a distância entre as maiores economias e as restantes?
         answer:
           en: >
             There is a cliff after the top two. The US ($30,337bn) and China ($19,535bn) together account for 55% of the G20; then comes Germany at $4,922bn, a fifth of China's size. The drop from China to Germany is $14,613bn, while Germany and Japan are only $532bn apart. South Africa sits last among the 19 economies with $418bn.
@@ -72,6 +104,14 @@ data:
             首位 2 か国の後には崖がある。米国（30,337）と中国（19,535）を合わせて G20 の 55%。3 位のドイツは 4,922 で、中国の 5 分の 1 しかない。中国からドイツへ 14,613 の落差があるのに対し、ドイツと日本の差はわずか 532。19 経済体で最下位なのは南アフリカで 418。
           de: >
             Nach den ersten beiden klafft eine Kluft. USA (30.337) und China (19.535) zusammen machen 55% des G20 aus; es folgt Deutschland mit 4.922, ein Fünftel Chinas. Der Sprung von China zu Deutschland beträgt 14.613, Deutschland und Japan trennt nur 532. Südafrika steht mit 418 unter den 19 Volkswirtschaften hinten.
+          ko: >
+            1, 2위 뒤에는 낭떠러지가 있습니다. 미국(30조3370억 달러)과 중국(19조5350억 달러)이 합쳐서 G20의 55%를 차지합니다. 그다음이 4조9220억 달러의 독일인데, 중국의 5분의 1 규모입니다. 중국에서 독일로 내려가면 14조6130억 달러가 뚝 떨어지지만, 독일과 일본의 차이는 5320억 달러에 불과합니다. 남아프리카공화국은 4180억 달러로 19개 경제 가운데 맨 끝입니다.
+          pl: >
+            Za pierwszą dwójką zieje urwisko. USA (30 337 mld dolarów) i Chiny (19 535 mld dolarów) to razem 55% PKB grupy G20; potem są Niemcy z 4922 mld dolarów, czyli jedną czwartą… a ściślej: gospodarka wielkości jednej piątej chińskiej. Od Chin do Niemiec spada się o 14 613 mld dolarów, podczas gdy Niemcy i Japonię dzieli tylko 532 mld dolarów. Na ostatnim miejscu wśród 19 gospodarek jest RPA z 418 mld dolarów.
+          pt-br: >
+            Há um precipício depois das duas primeiras. Os EUA (US$ 30.337 bilhões) e a China (US$ 19.535 bilhões) respondem juntos por 55% do G20; depois vem a Alemanha, com US$ 4.922 bilhões, um quinto do tamanho da China. O tombo da China para a Alemanha é de US$ 14.613 bilhões, enquanto Alemanha e Japão estão separados por apenas US$ 532 bilhões. A África do Sul fica em último entre as 19 economias, com US$ 418 bilhões.
+          pt-pt: >
+            Há um precipício depois das duas primeiras. Os EUA (30 337 mil milhões de dólares) e a China (19 535 mil milhões) representam juntos 55% do G20; depois vem a Alemanha, com 4922 mil milhões, um quinto da dimensão da China. A queda da China para a Alemanha é de 14 613 mil milhões de dólares, enquanto a Alemanha e o Japão estão separados por apenas 532 mil milhões. A África do Sul fecha a lista das 19 economias, com 418 mil milhões de dólares.
         confidence: 9
         reference:
           - docs/2-indicators/01-gdp/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Entonces cuál medida debo usar, nominal o PPA?
           ja: 結局どちらの数字を見るべき？名目と PPP のどちら？
           de: Welche Zahl soll ich also verwenden, nominal oder Kaufkraftparität?
+          ko: 그럼 명목과 PPP 중 어느 지표를 써야 합니까?
+          pl: "Której miary więc używać: nominalnej czy PPP?"
+          pt-br: Então qual medida devo usar, a nominal ou a em PPP?
+          pt-pt: Então que medida devo usar, o PIB nominal ou em PPC?
         answer:
           en: >
             Depends on the question. Nominal GDP tells you how much a country's output is worth in dollars, which is what lenders, importers and global capital flows care about. PPP GDP tells you how much ordinary people can buy with their income at home, which is the better measure of living standards in poorer countries. The page shows both on purpose, because the ranking flips between them.
@@ -95,6 +139,14 @@ data:
             何を問うかによる。名目 GDP はその国の産出がドルでいくらになるかを示すもので、債権者・輸入業者・国際資本フローが気にするのはこちら。PPP GDP は現地の所得で国内で何を買えるかを示すもので、貧しい国の生活水準を測るにはこちらが適している。順位が入れ替わるので、このページは両方を意図的に並べる。
           de: >
             Kommt auf die Frage an. Das nominale BIP sagt, was die Produktion eines Landes in Dollar wert ist — das interessiert Gläubiger, Importeure und globale Kapitalflüsse. Das BIP in Kaufkraftparität sagt, was die Menschen vor Ort mit ihrem Einkommen kaufen können, und misst den Lebensstandard in armen Ländern besser. Die Seite zeigt beides bewusst, weil die Rangfolge dazwischen kippt.
+          ko: >
+            무엇을 묻느냐에 달려 있습니다. 명목 GDP는 한 나라의 생산물이 달러로 얼마짜리인지 알려 주며, 대출자와 수입업자, 글로벌 자본 흐름이 신경 쓰는 것이 바로 이 값입니다. PPP 기준 GDP는 보통 사람들이 자기 소득으로 국내에서 얼마나 살 수 있는지를 알려 주며, 가난한 나라의 생활수준을 재는 데 더 나은 지표입니다. 두 지표 사이에서 순위가 뒤바뀌기 때문에 이 페이지는 일부러 둘 다 보여줍니다.
+          pl: >
+            Zależy od pytania. Nominalny PKB mówi, ile produkcja kraju jest warta w dolarach, a to interesuje kredytodawców, importerów i globalne przepływy kapitału. PKB według PPP mówi, ile zwykli ludzie mogą kupić w swoim kraju za swoje dochody, więc lepiej mierzy poziom życia w biedniejszych państwach. Strona celowo pokazuje obie miary, bo ranking się między nimi odwraca.
+          pt-br: >
+            Depende da pergunta. O PIB nominal diz quanto vale em dólares a produção de um país, que é o que interessa a credores, importadores e fluxos globais de capital. O PIB em PPP diz quanto as pessoas comuns conseguem comprar em casa com a renda que têm, o que é uma medida melhor do padrão de vida em países mais pobres. A página mostra os dois de propósito, porque o ranking se inverte de um para o outro.
+          pt-pt: >
+            Depende da pergunta. O PIB nominal diz-te quanto vale em dólares a produção de um país, que é o que interessa a credores, importadores e aos fluxos globais de capital. O PIB em PPC diz-te quanto as pessoas comuns conseguem comprar no seu país com o que ganham, o que é a melhor medida do nível de vida nos países mais pobres. A página mostra ambos de propósito, porque a classificação inverte-se de um para o outro.
         confidence: 9
         reference:
           - docs/2-indicators/01-gdp/en.md
@@ -107,6 +159,10 @@ data:
           es: 'En PPA los BRICS superan al G7: ¿significa eso que los BRICS han tomado el relevo?'
           ja: PPP では BRICS が G7 を上回る——BRICS が引き継いだということか？
           de: Bei Kaufkraftparität schlagen die BRICS die G7 — haben die BRICS die G7 abgelöst?
+          ko: PPP로는 BRICS가 G7을 앞서는데, BRICS가 주도권을 잡았다는 뜻입니까?
+          pl: Według PPP BRICS biją G7 – czy to znaczy, że BRICS przejęły stery?
+          pt-br: "Em PPP, os BRICS superam o G7: isso quer dizer que os BRICS assumiram o comando?"
+          pt-pt: "Em PPC, os BRICS batem o G7: quer isso dizer que os BRICS tomaram a dianteira?"
         answer:
           en: >
             No — it depends on the measure. On PPP the BRICS (about $70tn) come out ahead of the G7 (about $59tn), but at market exchange rates the G7 still leads ($51.5tn against $28.7tn). The BRICS are a club of five with no common agenda; the G7 is seven countries whose currency and debt markets set the price of everything. The two groups also overlap, and China alone accounts for almost half of the BRICS total.
@@ -118,6 +174,14 @@ data:
             そうではない——尺子による。PPP では BRICS（約 70 兆ドル）が G7（約 59 兆ドル）を上回るが、市場レートでは G7 がまだ主導（51.5 兆対 28.7 兆）。BRICS は共通の課題もない 5 か国の緩い集まりで、G7 は通貨・債券市場が世界の値札を決める 7 か国。両者はメンバーも重複しており、BRICS の総額には中国だけで半分近くを占める。
           de: >
             Nein — es messabhängig. Bei Kaufkraftparität liegen die BRICS (rund 70 Bio. $) vorn, bei Marktwechselkurs führt das G7 weiterhin (51,5 gegenüber 28,7 Bio. $). Die BRICS sind ein Club aus fünf Ländern ohne gemeinsame Agenda; das G7 sind sieben Staaten, deren Währungs- und Anleihemärkte alles bepreisen. Beide Gruppen überschneiden sich zudem, und China allein macht fast die Hälfte der BRICS aus.
+          ko: >
+            아닙니다. 어떤 지표를 쓰느냐에 달려 있습니다. PPP로는 BRICS(약 70조 달러)가 G7(약 59조 달러)을 앞서지만, 시장환율로는 여전히 G7이 앞섭니다(51.5조 달러 대 28.7조 달러). BRICS는 공통 의제가 없는 5개국 모임이고, G7은 자국의 통화시장과 채권시장이 모든 것의 가격을 정하는 7개국입니다. 두 그룹은 겹치는 부분도 있으며, BRICS 합계의 거의 절반은 중국 혼자 차지합니다.
+          pl: >
+            Nie – to zależy od miary. Według PPP BRICS (około 70 bln dolarów) wyprzedzają G7 (około 59 bln dolarów), ale po kursach rynkowych G7 nadal prowadzi (51,5 bln dolarów wobec 28,7 bln dolarów). BRICS to klub pięciu państw bez wspólnej agendy; G7 to siedem krajów, których rynki walutowe i rynki długu wyznaczają cenę wszystkiego. Obie grupy w dodatku się nakładają, a na same Chiny przypada prawie połowa łącznego wyniku BRICS.
+          pt-br: >
+            Não, depende da medida. Em PPP, os BRICS (cerca de US$ 70 trilhões) ficam à frente do G7 (cerca de US$ 59 trilhões), mas, pelas taxas de câmbio de mercado, o G7 ainda lidera (US$ 51,5 trilhões contra US$ 28,7 trilhões). Os BRICS são um clube de cinco sem agenda comum; o G7 são sete países cujos mercados de moeda e de dívida definem o preço de tudo. Os dois grupos também se sobrepõem, e a China sozinha responde por quase metade do total dos BRICS.
+          pt-pt: >
+            Não, depende da medida. Em PPC, os BRICS (cerca de 70 biliões de dólares) ficam à frente do G7 (cerca de 59 biliões), mas às taxas de câmbio de mercado o G7 continua a liderar (51,5 biliões de dólares, contra 28,7 biliões). Os BRICS são um clube de cinco sem agenda comum; o G7 são sete países cujos mercados cambiais e de dívida ditam o preço de tudo. Além disso, os dois grupos sobrepõem-se, e a China, sozinha, representa quase metade do total dos BRICS.
         confidence: 9
         reference:
           - docs/2-indicators/01-gdp/en.md

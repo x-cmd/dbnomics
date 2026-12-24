@@ -7,6 +7,10 @@ data:
       es: inflación
       ja: インフレ
       de: Inflation
+      ko: 인플레이션
+      pl: inflacja
+      pt-br: inflação
+      pt-pt: inflação
     qa:
       - id: what-is-inflation
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Qué es la inflación y cómo se mide?
           ja: インフレとは？如何に測るか？
           de: Was ist Inflation und wie misst man sie?
+          ko: 인플레이션이란 무엇이며, 어떻게 측정합니까?
+          pl: Czym jest inflacja i jak się ją mierzy?
+          pt-br: O que é inflação, e como ela é medida?
+          pt-pt: O que é a inflação e como se mede?
         answer:
           en: >
             Inflation is the yearly percentage change in the consumer price index — the price of a typical basket of goods, measured against the same basket a year earlier. It is not a level but a rate: 2% inflation means prices are about 2% higher than a year ago, not that they are expensive in absolute terms. It decides what a wage buys.
@@ -26,6 +34,14 @@ data:
             インフレとは、消費者物価指数（前年比）の上昇率のこと。一般的な財の束の値段を1年前の同じ束と比べて出す。水準ではなく率である。2% なら「1 年前より 2% 高い」という意味であり、そもそも高いという話ではない。
           de: >
             Inflation ist die jährliche Veränderung des Verbraucherpreisindex — des Preises eines typischen Warenkorbs im Vergleich zum gleichen Warenkorb ein Jahr zuvor. Es ist keine Stufe, sondern eine Rate: 2% Inflation bedeuten, dass die Preise rund 2% höher sind als vor einem Jahr, nicht dass sie absolut teuer sind. Sie entscheidet, was ein Lohn kauft.
+          ko: >
+            인플레이션은 소비자물가지수의 연간 변화율입니다. 대표적인 상품 바구니의 가격을 1년 전 같은 바구니와 비교한 것입니다. 수준이 아니라 속도입니다. 인플레이션 2%는 물가가 1년 전보다 약 2% 높다는 뜻이지, 절대적으로 비싸다는 뜻이 아닙니다. 월급으로 무엇을 살 수 있는지가 여기에 달려 있습니다.
+          pl: >
+            Inflacja to roczna procentowa zmiana wskaźnika cen konsumpcyjnych – ceny typowego koszyka dóbr w porównaniu z tym samym koszykiem rok wcześniej. To nie poziom, lecz tempo: 2% inflacji oznacza, że ceny są o około 2% wyższe niż rok temu, a nie że jest drogo w sensie bezwzględnym. To ona decyduje, ile można kupić za pensję.
+          pt-br: >
+            Inflação é a variação percentual anual do índice de preços ao consumidor, ou seja, o preço de uma cesta típica de bens comparado com o da mesma cesta um ano antes. Não é um nível, mas uma taxa: inflação de 2% significa que os preços estão cerca de 2% mais altos do que há um ano, não que estejam caros em termos absolutos. É ela que decide o que um salário compra.
+          pt-pt: >
+            A inflação é a variação percentual anual do índice de preços no consumidor, ou seja, do preço de um cabaz típico de bens, comparado com o do mesmo cabaz um ano antes. Não é um nível, é uma taxa: uma inflação de 2% significa que os preços estão cerca de 2% acima dos de há um ano, não que sejam caros em termos absolutos. É ela que decide o que um salário consegue comprar.
         confidence: 10
         reference:
           - docs/2-indicators/03-inflation/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Cuál es la diferencia entre desinflación y deflación?
           ja: インフレの減速（disinflation）とデフレーションはどう違う？
           de: Was ist der Unterschied zwischen Disinflation und Deflation?
+          ko: 디스인플레이션과 디플레이션은 어떻게 다릅니까?
+          pl: Czym różni się dezinflacja od deflacji?
+          pt-br: Qual é a diferença entre desinflação e deflação?
+          pt-pt: Qual é a diferença entre desinflação e deflação?
         answer:
           en: >
             Disinflation is prices still rising, but more slowly than before — the inflation rate falls from 8% to 3%. Deflation is prices actually falling, so the rate goes negative. The US in 2024 at 2.99% is disinflation: prices are still higher than a year earlier, just not as fast. Japan in 2020, at −0.23%, was real deflation.
@@ -49,6 +69,14 @@ data:
             ディスインフレーションは「まだ上がるが、上がり方が遅くなった」こと——インフレ率が 8% から 3% へ下がる。デフレーションは価格が実際に下がることで、率がマイナスになる。米国の 2024 年 2.99% は前者の水準で、1 年前より高くても上昇が鈍っただけ。日本 の 2020 年（−0.23%）は本物のデフレーションだった。
           de: >
             Disinflation heißt: Die Preise steigen weiter, nur langsamer — die Inflationsrate fällt von 8% auf 3%. Deflation heißt: Die Preise fallen tatsächlich, die Rate wird negativ. Die USA lagen 2024 bei 2,99% und damit bei Disinflation: teurer als im Vorjahr, nur nicht mehr so schnell. Japan lag 2020 mit −0,23% in echter Deflation.
+          ko: >
+            디스인플레이션은 물가가 여전히 오르되 전보다 천천히 오르는 것입니다. 인플레이션율이 8%에서 3%로 떨어지는 식입니다. 디플레이션은 물가가 실제로 내려가 상승률이 마이너스가 되는 것입니다. 2.99%를 기록한 2024년의 미국은 디스인플레이션입니다. 물가는 여전히 1년 전보다 높고, 오르는 속도만 느려졌습니다. −0.23%였던 2020년의 일본은 진짜 디플레이션이었습니다.
+          pl: >
+            Dezinflacja to sytuacja, w której ceny nadal rosną, tylko wolniej niż wcześniej – stopa inflacji spada z 8% do 3%. Deflacja to faktyczny spadek cen, czyli stopa inflacji poniżej zera. USA w 2024 r. z wynikiem 2,99% to dezinflacja: ceny wciąż są wyższe niż rok wcześniej, tylko nie rosną już tak szybko. Japonia w 2020 r., przy −0,23%, miała prawdziwą deflację.
+          pt-br: >
+            Desinflação é quando os preços continuam subindo, só que mais devagar do que antes: a taxa de inflação cai de 8% para 3%. Deflação é quando os preços caem de fato, e a taxa fica negativa. Os EUA em 2024, com 2,99%, são um caso de desinflação: os preços ainda estão mais altos do que um ano antes, apenas não sobem tão rápido. O Japão em 2020, com −0,23%, teve deflação de verdade.
+          pt-pt: >
+            Na desinflação, os preços continuam a subir, mas mais devagar do que antes: a taxa de inflação desce de 8% para 3%. Na deflação, os preços descem de facto, pelo que a taxa fica negativa. Os EUA em 2024, com 2,99%, são um caso de desinflação: os preços continuam acima dos do ano anterior, só que a subir menos depressa. O Japão em 2020, com −0,23%, viveu uma verdadeira deflação.
         confidence: 9
         reference:
           - docs/2-indicators/03-inflation/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué disparó la ola de inflación de 2021–23?
           ja: 2021–23 年のインフレ急騰は何が原因だった？
           de: Was trieb die Inflationswelle 2021–23 an?
+          ko: 2021–23년 인플레이션 급등의 원인은 무엇입니까?
+          pl: Co wywołało falę inflacji w latach 2021–23?
+          pt-br: O que causou a disparada da inflação em 2021–23?
+          pt-pt: O que causou o surto de inflação de 2021–23?
         answer:
           en: >
             Three things hit at once: broken supply chains (goods could not be shipped or produced), expensive energy, and policy that was too easy during the pandemic. The US peaked at 7.99% in 2022 and the euro area at 8.38%; Türkiye was the extreme case at 72.31%, dragged up by a collapsing currency.
@@ -72,6 +104,14 @@ data:
             三つが同時に重なった——供应網の断裂（商品が届かず、作り方自体にも影響）、エネルギー価格の高騰、そしてパンデミ期的には緩すぎた政策。米国は 2022 年に 7.99%、ユーロ圏は 8.38% でピーク。トルコは通貨の急落に引っ張られて 72.31% という極端な値に。
           de: >
             Drei Dinge trafen zusammen: zerbrochene Lieferketten (Güter kamen nicht an und wurden gar nicht produziert), teure Energie und eine in der Pandemie zu lockere Politik. Die USA erreichten 2022 einen Höchststand von 7,99%, die Eurozone 8,38%; die Türkei war der Extremfall mit 72,31%, nach oben gezogen von einer zusammenbrechenden Währung.
+          ko: >
+            세 가지 충격이 한꺼번에 닥쳤습니다. 망가진 공급망(물건을 실어 나르지도, 만들지도 못했습니다), 비싼 에너지, 그리고 팬데믹 기간의 지나치게 느슨한 정책입니다. 2022년 물가상승률은 미국이 7.99%, 유로존이 8.38%로 정점을 찍었습니다. 극단적인 사례는 튀르키예로, 통화가치 폭락에 끌려 올라가 72.31%까지 치솟았습니다.
+          pl: >
+            Trzy rzeczy uderzyły naraz: zerwane łańcuchy dostaw (towarów nie dało się wysłać ani wyprodukować), droga energia i zbyt luźna polityka w czasie pandemii. W USA szczyt wyniósł 7,99% w 2022 roku, a w strefie euro 8,38%; skrajnym przypadkiem była Turcja z wynikiem 72,31%, wywindowanym przez załamującą się walutę.
+          pt-br: >
+            Três coisas bateram ao mesmo tempo: cadeias de suprimentos quebradas (não se conseguia embarcar nem produzir mercadorias), energia cara e uma política econômica frouxa demais durante a pandemia. Os EUA atingiram o pico de 7,99% em 2022 e a zona do euro, de 8,38%; a Turquia foi o caso extremo, com 72,31%, puxada por uma moeda em colapso.
+          pt-pt: >
+            Três choques chegaram ao mesmo tempo: cadeias de abastecimento partidas (não se conseguia enviar nem produzir bens), energia cara e uma política demasiado expansionista durante a pandemia. Os EUA atingiram um pico de 7,99% em 2022 e a área do euro de 8,38%; a Turquia foi o caso extremo, com 72,31%, arrastada pelo colapso da moeda.
         confidence: 10
         reference:
           - docs/2-indicators/03-inflation/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Qué es la trampa deflacionista y cayó Japón en ella?
           ja: デフレショックとは？日本はその罠にはまったのか？
           de: Was ist die Deflationsfalle, und ist Japan hineingefallen?
+          ko: 디플레이션 함정이란 무엇이며, 일본은 여기에 빠졌습니까?
+          pl: Czym jest pułapka deflacyjna i czy Japonia w nią wpadła?
+          pt-br: O que é a armadilha da deflação, e o Japão caiu nela?
+          pt-pt: O que é a armadilha da deflação, e o Japão caiu nela?
         answer:
           en: >
             The deflation trap is a self-reinforcing loop: everyone expects prices to keep falling, so nobody buys today, so demand stays weak, so prices keep falling. Japan sat below target for years, with inflation of −0.12% in 2016, −0.03% in 2020 and −0.23% in 2021. It broke out of it around 2022, when inflation turned positive at 2.5%.
@@ -95,6 +139,14 @@ data:
             デフレショックは自己強化のループ——みんなこれから安くなる预期的。所以在今日は買わず、需求が弱いまま、価格がさらに下落する。日本は目標を下回る状態が数年続き、2016 年 −0.12%、2020 年 −0.03%、2021 年 −0.23% だった。2022 年ごろ、インフレが 2.5% とプラス転じ、この罠から抜け出した。
           de: >
             Die Deflationsfalle ist eine selbstverstärkende Schleife: Alle erwarten, dass die Preise weiter fallen, also kauft niemand heute, die Nachfrage bleibt schwach, also fallen die Preise weiter. Japan lag jahrelang unter dem Ziel, mit −0,12% im Jahr 2016, −0,03% 2020 und −0,23% 2021. Um 2022 herum kam es heraus: Die Inflation wurde mit 2,5% wieder positiv.
+          ko: >
+            디플레이션 함정은 스스로를 키우는 악순환입니다. 모두가 가격이 계속 내릴 것이라 예상하니 아무도 오늘 사지 않고, 그래서 수요는 계속 부진하고, 그러니 가격은 또 내립니다. 일본은 여러 해 동안 물가가 목표치를 밑돌았습니다. 물가상승률은 2016년 −0.12%, 2020년 −0.03%, 2021년 −0.23%였습니다. 2022년 무렵 물가상승률이 2.5%로 플러스 전환하면서 비로소 함정에서 벗어났습니다.
+          pl: >
+            Pułapka deflacyjna to samonapędzające się błędne koło: wszyscy spodziewają się dalszego spadku cen, więc nikt nie kupuje dziś, popyt pozostaje słaby i ceny dalej spadają. Japonia przez lata tkwiła poniżej celu, z inflacją na poziomie −0,12% w 2016, −0,03% w 2020 i −0,23% w 2021 roku. Wyrwała się z tego około 2022 roku, gdy inflacja wyszła na plus i sięgnęła 2,5%.
+          pt-br: >
+            A armadilha da deflação é um ciclo que se autoalimenta: todo mundo espera que os preços continuem caindo, então ninguém compra hoje, então a demanda segue fraca, então os preços continuam caindo. O Japão ficou abaixo da meta durante anos, com inflação de −0,12% em 2016, −0,03% em 2020 e −0,23% em 2021. Saiu dessa por volta de 2022, quando a inflação ficou positiva, em 2,5%.
+          pt-pt: >
+            A armadilha da deflação é um ciclo que se alimenta a si próprio: todos esperam que os preços continuem a descer, por isso ninguém compra hoje, a procura mantém-se fraca e os preços continuam a cair. O Japão passou anos abaixo da meta, com uma inflação de −0,12% em 2016, −0,03% em 2020 e −0,23% em 2021. Saiu da armadilha por volta de 2022, quando a inflação passou a positiva, nos 2,5%.
         confidence: 9
         reference:
           - docs/2-indicators/03-inflation/en.md
@@ -107,6 +159,10 @@ data:
           es: 'La inflación de China está cerca de cero: ¿son buenas noticias?'
           ja: 中国のインフレはゼロ近辺——それは良い知らせか？
           de: Chinas Inflation liegt nahe null — ist das gute Nachricht?
+          ko: 중국의 물가상승률이 0에 가깝다는데, 좋은 소식입니까?
+          pl: Inflacja w Chinach jest bliska zera – czy to dobra wiadomość?
+          pt-br: A inflação da China está perto de zero. Isso é uma boa notícia?
+          pt-pt: "A inflação da China está perto de zero: é uma boa notícia?"
         answer:
           en: >
             No, it is a symptom of weak demand, not of strength. Chinese inflation ran 0.92% in 2021, 1.98% in 2022, 0.23% in 2023 and 0.42% in 2024, with 1.66% forecast for 2025. Compare with the US at 1.85% in 2025 and Japan at 1.99%. Low inflation gives the central bank room to cut rates, but it also means households and firms are not buying much.
@@ -118,6 +174,14 @@ data:
             いい兆候ではない。弱い需要の症状であって、力強さの証拠ではない。中国のインフレは 2021 年 0.92%、2022 年 1.98%、2023 年 0.23%、2024 年 0.42%、2025 年は 1.66% の予測。2025 年の米国 1.85%、日本 1.99% と比べれば、この低さがどれほど際立つかわかる。インフレ偏低なら中央銀行に利下げの余力があるが、家庭や企業があまり買い物をしないという構図でもある。
           de: >
             Nein, das ist ein Symptom schwacher Nachfrage, kein Zeichen von Stärke. Die chinesische Inflation lag 2021 bei 0,92%, 2022 bei 1,98%, 2023 bei 0,23% und 2024 bei 0,42%, für 2025 sind 1,66% prognostiziert. Zum Vergleich: USA 1,85% und Japan 1,99% im Jahr 2025. Niedrige Inflation gibt der Notenbank Raum für Zinssenkungen, bedeutet aber auch, dass Haushalte und Unternehmen wenig kaufen.
+          ko: >
+            아닙니다. 튼튼하다는 신호가 아니라 수요가 약하다는 증상입니다. 중국의 물가상승률은 2021년 0.92%, 2022년 1.98%, 2023년 0.23%, 2024년 0.42%였고, 2025년 전망치는 1.66%입니다. 2025년 미국의 1.85%, 일본의 1.99%와 비교해 보십시오. 물가가 낮으면 중앙은행이 금리를 내릴 여유가 생기지만, 그만큼 가계와 기업이 지갑을 잘 열지 않는다는 뜻이기도 합니다.
+          pl: >
+            Nie, to objaw słabego popytu, a nie siły. Inflacja w Chinach wyniosła 0,92% w 2021, 1,98% w 2022, 0,23% w 2023 i 0,42% w 2024 roku, a na 2025 prognozuje się 1,66%. Dla porównania: w USA to 1,85% w 2025 roku, a w Japonii 1,99%. Niska inflacja daje bankowi centralnemu przestrzeń do obniżek stóp, ale oznacza też, że gospodarstwa domowe i firmy niewiele kupują.
+          pt-br: >
+            Não, é sintoma de demanda fraca, não de força. A inflação chinesa foi de 0,92% em 2021, 1,98% em 2022, 0,23% em 2023 e 0,42% em 2024, com previsão de 1,66% para 2025. Compare com os EUA, com 1,85% em 2025, e o Japão, com 1,99%. A inflação baixa dá ao banco central espaço para cortar os juros, mas também significa que famílias e empresas não estão comprando muito.
+          pt-pt: >
+            Não, é um sintoma de procura fraca, e não de força. A inflação chinesa foi de 0,92% em 2021, 1,98% em 2022, 0,23% em 2023 e 0,42% em 2024, com uma previsão de 1,66% para 2025. Compara com os EUA, com 1,85% em 2025, e o Japão, com 1,99%. A inflação baixa dá margem ao banco central para cortar os juros, mas também significa que as famílias e as empresas não estão a comprar muito.
         confidence: 9
         reference:
           - docs/2-indicators/03-inflation/en.md

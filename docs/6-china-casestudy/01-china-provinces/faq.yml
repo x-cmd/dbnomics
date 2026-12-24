@@ -7,6 +7,10 @@ data:
       es: provincias chinas
       ja: 中国の省
       de: chinesische Provinzen
+      ko: 중국의 성(省)
+      pl: Prowincje Chin
+      pt-br: Províncias da China
+      pt-pt: Províncias da China
     qa:
       - id: hukou-or-resident
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Es esta la población registrada (hukou) o la que realmente vive allí?
           ja: ここで示す人口は戸籍人口か、実際に住んでいる人口か？
           de: Ist das die registrierte Bevölkerung (Hukou) oder die tatsächlich ansässige?
+          ko: 이 인구는 호적(hukou) 기준인가요, 실제 거주 인구인가요?
+          pl: Czy ta liczba ludności to osoby zameldowane (hukou), czy faktycznie tam mieszkające?
+          pt-br: Essa população é a contagem do registro (hukou) ou a das pessoas que de fato moram lá?
+          pt-pt: Esta população é a registada (hukou) ou a das pessoas que realmente lá vivem?
         answer:
           en: >
             The OECD regional database carries the resident population — the people actually living in the province, counted where they sleep rather than where they hold registration papers. That matters enormously in China: millions of migrant workers live in Guangdong, Shanghai or Beijing while their hukou stays in a rural hometown inland, so a hukou-based count would show almost no net migration at all, while the resident count shows Guangdong gaining 55 million people since 2000 and Heilongjiang losing 7.6 million. Either way the ranking of provinces barely changes; the direction of the flows is what the chart captures.
@@ -26,6 +34,14 @@ data:
             OECD 地域データベースが用的是常住人口——実際にその省に住んでいる人で、戸籍のある場所ではなく寝起きする場所で数えている。中国ではこれが決定的に重要だ。数百万の農民工が広東・上海・北京に住みながら戸籍は内陸の故郷に残っている。戸籍で数えれば人口移動はほぼ見えないが、常住人口で数えれば広東が 2000 年から 5,500 万人増え、黒竜江が 760 万人減る。いずれの口径でも省順位はほぼ変わらず、グラフが捉えているのは移動の方向である。
           de: >
             Die OECD-Regionendatenbank führt die Wohnbevölkerung — die Menschen, die tatsächlich in der Provinz leben, gezählt dort, wo sie schlafen, nicht wo ihr Ausweis liegt. In China ist das entscheidend: Millionen Wanderarbeiter leben in Guangdong, Shanghai oder Peking, während ihr Hukou in einem Heimatdorf im Inland bleibt; nach Melderegister gezählt wäre praktisch keine Netzmigration zu sehen, nach Einwohnern gezählt dagegen Guangdong mit plus 55 Millionen Menschen seit 2000 und Heilongjiang mit minus 7,6 Millionen. Die Reihenfolge der Provinzen ändert sich so oder so kaum; erfasst wird die Richtung der Ströme.
+          ko: >
+            OECD 지역 데이터베이스에 담긴 것은 상주인구, 즉 호적을 둔 곳이 아니라 잠을 자는 곳을 기준으로 센, 그 성에 실제로 사는 사람 수입니다. 중국에서는 이 차이가 대단히 중요합니다. 수많은 농민공이 광둥, 상하이, 베이징에 살면서 호적은 내륙의 고향 농촌에 두고 있습니다. 따라서 호적 기준으로 세면 순이동이 거의 없는 것처럼 보이겠지만, 상주인구 기준으로는 2000년 이후 광둥이 5,500만 명 늘고 헤이룽장이 760만 명 줄었습니다. 어느 쪽이든 성별 순위는 거의 바뀌지 않습니다. 이 차트가 포착하는 것은 인구 흐름의 방향입니다.
+          pl: >
+            Regionalna baza danych OECD podaje ludność rezydującą – osoby faktycznie mieszkające w prowincji, liczone tam, gdzie śpią, a nie tam, gdzie mają meldunek. W Chinach ma to ogromne znaczenie: miliony pracowników migrujących mieszkają w Guangdongu, Szanghaju czy Pekinie, a ich hukou pozostaje w rodzinnej wsi w głębi kraju, więc dane oparte na hukou nie pokazywałyby prawie żadnej migracji netto, podczas gdy dane o rezydentach pokazują, że Guangdong zyskał od 2000 roku 55 milionów ludzi, a Heilongjiang stracił 7,6 miliona. Tak czy inaczej ranking prowincji prawie się nie zmienia; wykres wychwytuje przede wszystkim kierunek przepływów.
+          pt-br: >
+            A base de dados regional da OCDE traz a população residente — as pessoas que de fato vivem na província, contadas onde dormem, e não onde têm os documentos de registro. Isso pesa muito na China: milhões de trabalhadores migrantes moram em Guangdong, Xangai ou Pequim enquanto seu hukou continua numa cidadezinha rural do interior, de modo que uma contagem baseada no hukou quase não mostraria migração líquida, enquanto a contagem de residentes mostra Guangdong ganhando 55 milhões de pessoas desde 2000 e Heilongjiang perdendo 7,6 milhões. De um jeito ou de outro, o ranking das províncias quase não muda; o que o gráfico captura é a direção dos fluxos.
+          pt-pt: >
+            A base de dados regional da OCDE usa a população residente, isto é, as pessoas que realmente vivem na província, contadas onde dormem e não onde têm os documentos de registo. Na China, isto faz uma diferença enorme: milhões de trabalhadores migrantes vivem em Guangdong, Xangai ou Pequim, mas o seu hukou continua numa terra rural no interior. Uma contagem baseada no hukou quase não mostraria migração líquida, ao passo que a contagem de residentes mostra que Guangdong ganhou 55 milhões de pessoas desde 2000 e que Heilongjiang perdeu 7,6 milhões. De uma forma ou de outra, a classificação das províncias quase não muda; o que o gráfico capta é a direção dos fluxos.
         confidence: 8
         reference:
           - docs/6-china-casestudy/01-china-provinces/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Por qué están las cifras en dólares? ¿Qué efecto tiene eso en la comparación?
           ja: なぜドル建てなのか。比較にどう影響するのか？
           de: Warum sind die Zahlen in Dollar? Was bewirkt das für den Vergleich?
+          ko: 수치를 왜 미국 달러로 표시했나요? 그러면 비교에 어떤 영향이 있나요?
+          pl: Dlaczego liczby są w dolarach amerykańskich? Jak to wpływa na porównanie?
+          pt-br: Por que os valores estão em dólares americanos? O que isso faz com a comparação?
+          pt-pt: Porque é que os valores estão em dólares americanos? Que efeito tem isso na comparação?
         answer:
           en: >
             Because every province sits inside one currency area: a single yuan, a single exchange rate against the dollar. Using current US dollars puts all 31 provinces on the same ruler, so the comparison is apples to apples across provinces rather than across countries. The catch is that the conversion is at market exchange rates, which move over time — so a province's dollar figure can rise or fall without anything changing inside the province. That is why the growth chart uses real growth, which strips out price changes, and not the dollar level.
@@ -49,6 +69,14 @@ data:
             すべての省が同一の通貨圏内にあるからだ——同じ元、ドルに対する同じ為替レート。現在のドルで示せば 31 省が同じ物差しに載り、国と国ではなく省と省を比べることになる。代償は市場レート換算であること——為替は動くので、ある省のドル建ての数字は省内が何も変わらなくても上下する。だから成長のグラフは水準ではなく価格変動を除いた実質成長を使うのである。
           de: >
             Weil alle Provinzen in einer einzigen Währungszone liegen: ein Yuan, ein Wechselkurs zum Dollar. In aktuellen US-Dollar gesetzt stellt alle 31 Provinzen dasselbe Lineal — der Vergleich läuft also zwischen Provinzen, nicht zwischen Ländern. Der Haken: Die Umrechnung erfolgt zu Marktwechselkursen, die sich über die Zeit bewegen — die Dollarzahl einer Provinz kann steigen oder fallen, ohne dass sich in der Provinz etwas ändert. Deshalb nutzt das Wachstumschart reales Wachstum, das Preisbewegungen herausrechnet, und nicht das Dollarniveau.
+          ko: >
+            모든 성이 하나의 통화권 안에 있기 때문입니다. 위안화 하나에, 대달러 환율도 하나입니다. 경상 미국 달러를 쓰면 31개 성 전체를 같은 자로 잴 수 있어, 나라 간이 아닌 성 간 비교로는 같은 조건의 비교가 됩니다. 함정은 환산에 시장환율을 쓰는데 이 환율이 시간에 따라 움직인다는 점입니다. 성 안에서는 아무것도 달라지지 않아도 달러 표시 수치는 오르내릴 수 있습니다. 그래서 성장 차트는 달러 수준이 아니라 가격 변동을 걷어낸 실질 성장률을 씁니다.
+          pl: >
+            Bo wszystkie prowincje należą do jednego obszaru walutowego: jeden juan, jeden kurs wobec dolara. Bieżące dolary amerykańskie przykładają do wszystkich 31 prowincji tę samą miarę, więc porównujemy jabłka z jabłkami – między prowincjami, nie między krajami. Haczyk polega na tym, że przeliczenia dokonuje się po rynkowych kursach walutowych, które zmieniają się w czasie, więc dolarowa wartość dla prowincji może rosnąć lub spadać, choć w samej prowincji nic się nie zmienia. Dlatego wykres wzrostu pokazuje wzrost realny, oczyszczony ze zmian cen, a nie poziom w dolarach.
+          pt-br: >
+            Porque todas as províncias estão dentro de uma mesma área monetária: um único yuan, uma única taxa de câmbio em relação ao dólar. Usar dólares correntes coloca as 31 províncias sob a mesma régua, de modo que se compara banana com banana entre províncias, e não entre países. O porém é que a conversão é feita pelas taxas de câmbio de mercado, que mudam com o tempo — assim, o valor em dólares de uma província pode subir ou cair sem que nada mude dentro dela. É por isso que o gráfico de crescimento usa o crescimento real, que elimina as variações de preços, e não o nível em dólares.
+          pt-pt: >
+            Porque todas as províncias pertencem à mesma zona monetária: um único yuan e uma única taxa de câmbio face ao dólar. Usar dólares americanos a preços correntes mede as 31 províncias pela mesma bitola, pelo que se compara o que é comparável entre províncias, e não entre países. O senão é que a conversão é feita a taxas de câmbio de mercado, que variam ao longo do tempo, e por isso o valor em dólares de uma província pode subir ou descer sem que nada mude dentro dela. É por essa razão que o gráfico do crescimento usa o crescimento real, que expurga as variações de preços, e não o nível em dólares.
         confidence: 9
         reference:
           - docs/6-china-casestudy/01-china-provinces/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué significa realmente la correlación de −0,67?
           ja: 相関係数 −0.67 とは具体的にどういうことか？
           de: Was bedeutet die Korrelation von −0,67 genau?
+          ko: −0.67이라는 상관계수는 실제로 무슨 뜻인가요?
+          pl: Co właściwie oznacza korelacja −0,67?
+          pt-br: O que significa, na prática, a correlação de −0,67?
+          pt-pt: O que significa, na prática, a correlação de −0,67?
         answer:
           en: >
             It means the lower a province started, the faster it grew. A correlation of −0.67 is strong but not perfect: it says the relationship is clearly there across the 31 provinces, while leaving room for exceptions. The extremes are visible in the chart — Guizhou started at $335 per person and grew 10.4% a year, while Guangdong started at $1,785 and grew 5.7%. Convergence in growth is therefore a real pattern here, not a slogan.
@@ -72,6 +104,14 @@ data:
             一つの省の出発点が低いほど、成長が速かったという意味である。相関係数 −0.67 は強いが完全な関係ではない——31 省全体にその関係がはっきり存在し、此同时で例外の余地も残ることを示す。両端はグラフに明確に出ている——貴州は 2000 年に一人あたり 335 ドルから始まり毎年 10.4% 成長し、広東は 1,785 ドルから始めて毎年 5.7% だった。したがってここでの「成長の収束」は実際のパターンであって、口號ではない。
           de: >
             Es bedeutet: Je niedriger eine Provinz startete, desto schneller wuchs sie. Eine Korrelation von −0,67 ist stark, aber nicht perfekt — die Beziehung besteht über alle 31 Provinzen hinweg klar und lässt zugleich Raum für Ausnahmen. Die Extreme sind im Diagramm sichtbar: Guizhou startete bei 335 Dollar pro Kopf und wuchs mit 10,4% pro Jahr, Guangdong startete bei 1.785 Dollar und wuchs mit 5,7%. Die Konvergenz im Wachstum ist hier also ein reales Muster, kein Schlagwort.
+          ko: >
+            출발점이 낮은 성일수록 더 빨리 성장했다는 뜻입니다. −0.67의 상관관계는 강하지만 완벽하지는 않습니다. 31개 성 전반에서 관계가 분명히 나타나면서도 예외의 여지는 남아 있다는 얘기입니다. 양 극단은 차트에서 확인할 수 있습니다. 구이저우는 1인당 335달러에서 출발해 연 10.4% 성장했고, 광둥은 1,785달러에서 출발해 5.7% 성장했습니다. 그러니 성장률의 수렴은 구호가 아니라 여기서 실제로 나타나는 패턴입니다.
+          pl: >
+            Oznacza, że im niżej prowincja startowała, tym szybciej rosła. Korelacja −0,67 jest silna, ale nie doskonała: mówi, że zależność wyraźnie występuje w grupie 31 prowincji, choć zostawia miejsce na wyjątki. Skrajne przypadki widać na wykresie – Guizhou startowało z poziomu 335 USD na osobę i rosło o 10,4% rocznie, a Guangdong startował z 1785 USD i rósł o 5,7%. Konwergencja wzrostu jest więc tutaj rzeczywistą prawidłowością, a nie sloganem.
+          pt-br: >
+            Significa que, quanto mais baixo uma província começou, mais rápido ela cresceu. Uma correlação de −0,67 é forte, mas não perfeita: diz que a relação está claramente presente nas 31 províncias, mas deixa espaço para exceções. Os extremos aparecem no gráfico — Guizhou começou com US$ 335 por pessoa e cresceu 10,4% ao ano, enquanto Guangdong começou com US$ 1.785 e cresceu 5,7%. A convergência no crescimento é, portanto, um padrão real neste caso, e não um slogan.
+          pt-pt: >
+            Significa que, quanto mais baixo era o ponto de partida de uma província, mais depressa ela cresceu. Uma correlação de −0,67 é forte, mas não perfeita: indica que a relação é clara no conjunto das 31 províncias, embora deixe margem para exceções. Os extremos veem-se no gráfico: Guizhou partiu de 335 dólares por pessoa e cresceu 10,4% ao ano, enquanto Guangdong partiu de 1785 dólares e cresceu 5,7%. A convergência no crescimento é, portanto, um padrão real neste caso, e não um mero slogan.
         confidence: 9
         reference:
           - docs/6-china-casestudy/01-china-provinces/en.md
@@ -84,6 +124,10 @@ data:
           es: Si las provincias pobres están recuperando terreno, ¿por qué no se ha cerrado la brecha?
           ja: 貧しい省が追いかけているのに、なぜ差は埋まらないのか？
           de: Wenn die armen Provinzen aufholen, warum schließt sich die Lücke nicht?
+          ko: 가난한 성들이 따라잡고 있다면 왜 격차는 사라지지 않았나요?
+          pl: Skoro biedne prowincje nadrabiają dystans, dlaczego luka się nie zamknęła?
+          pt-br: Se as províncias pobres estão alcançando as ricas, por que a diferença não desapareceu?
+          pt-pt: Se as províncias pobres estão a recuperar o atraso, porque é que o fosso não se fechou?
         answer:
           en: >
             Because the coastal provinces were growing too, and they started from a much bigger base. The gap did narrow: 11.7 times between Shanghai ($3,910) and Guizhou ($335) in 2000, down to 4.3 times between Beijing ($31,723) and Gansu ($7,350) in 2024. But a rate advantage only closes a gap if the leader stands still. Beijing's per-capita GDP grew more than tenfold in dollar terms over the same period, and Guizhou's grew more than twentyfold — the poor provinces run faster without the rich ones falling behind.
@@ -95,6 +139,14 @@ data:
             沿海の省も成長していたし、その基数もずっと大きかったからだ。差は縮んだ——2000 年の上海（3,910 ドル）と貴州（335 ドル）の 11.7 倍から、2024 年の北京（31,723 ドル）と甘粛（7,350 ドル）の 4.3 倍へ。ただし资源优势が差を埋めるには、リーダーが立ち止まることが必要だ。同じ期間に北京の一人あたり GDP はドル建てで 10 倍以上、貴州は 20 倍以上増えている。つまり貧しい県は速く走っているが、豊かな県も後退していない。
           de: >
             Weil auch die Küstenprovinzen wuchsen — und zwar von einer viel größeren Basis aus. Die Lücke hat sich tatsächlich verengt: das 11,7-Fache zwischen Shanghai (3.910 Dollar) und Guizhou (335) im Jahr 2000, nur noch das 4,3-Fache zwischen Peking (31.723) und Gansu (7.350) im Jahr 2024. Ein Geschwindigkeitsvorteil schließt eine Lücke aber nur, wenn der Vordere stehen bleibt. Pekings BIP pro Kopf hat sich im selben Zeitraum in Dollar mehr als verfünffacht, das von Guizhou mehr als verdzwanzigfacht — die armen Provinzen laufen also schneller, ohne dass die reichen zurückfallen.
+          ko: >
+            연안 성들도 성장했고, 훨씬 큰 밑천에서 출발했기 때문입니다. 격차는 분명히 좁혀졌습니다. 2000년에는 상하이(3,910달러)와 구이저우(335달러)가 11.7배 차이였지만, 2024년에는 베이징(31,723달러)과 간쑤(7,350달러)의 차이가 4.3배로 줄었습니다. 하지만 성장률의 우위만으로 격차가 메워지는 것은 선두가 멈춰 서 있을 때뿐입니다. 같은 기간 베이징의 1인당 GDP는 달러 기준으로 10배 넘게, 구이저우는 20배 넘게 늘었습니다. 부유한 성이 뒤처지지 않은 채로 가난한 성이 더 빨리 달리는 것입니다.
+          pl: >
+            Bo prowincje nadmorskie też rosły, a startowały ze znacznie wyższej bazy. Luka rzeczywiście się zmniejszyła: z 11,7 raza między Szanghajem (3910 USD) a Guizhou (335 USD) w 2000 roku do 4,3 raza między Pekinem (31 723 USD) a Gansu (7350 USD) w 2024 roku. Ale przewaga w tempie wzrostu zamyka lukę tylko wtedy, gdy lider stoi w miejscu. PKB na mieszkańca Pekinu w ujęciu dolarowym wzrósł w tym okresie ponad dziesięciokrotnie, a Guizhou ponad dwudziestokrotnie – biedne prowincje biegną szybciej, ale bogate wcale nie zostają w tyle.
+          pt-br: >
+            Porque as províncias costeiras também estavam crescendo, e partiram de uma base muito maior. A diferença de fato diminuiu: era de 11,7 vezes entre Xangai (US$ 3.910) e Guizhou (US$ 335) em 2000 e caiu para 4,3 vezes entre Pequim (US$ 31.723) e Gansu (US$ 7.350) em 2024. Mas uma vantagem no ritmo só fecha a diferença se o líder ficar parado. O PIB per capita de Pequim mais que decuplicou em dólares no mesmo período, e o de Guizhou cresceu mais de vinte vezes — as províncias pobres correm mais sem que as ricas fiquem para trás.
+          pt-pt: >
+            Porque as províncias costeiras também estavam a crescer e partiram de uma base muito maior. O fosso estreitou-se de facto: de 11,7 vezes entre Xangai (3910 dólares) e Guizhou (335 dólares) em 2000 para 4,3 vezes entre Pequim (31 723 dólares) e Gansu (7350 dólares) em 2024. Mas uma vantagem no ritmo de crescimento só fecha um fosso se quem vai à frente ficar parado. O PIB per capita de Pequim mais do que decuplicou em dólares no mesmo período, e o de Guizhou aumentou mais de vinte vezes: as províncias pobres correm mais depressa sem que as ricas fiquem para trás.
         confidence: 9
         reference:
           - docs/6-china-casestudy/01-china-provinces/en.md
@@ -107,6 +159,10 @@ data:
           es: El artículo dice que la convergencia económica va en un dirección y la divergencia demográfica en otra. ¿Qué significa eso en la práctica?
           ja: 経済的な収束は一方向、人口の分化は別方向へ向かう。実践でどういうことか？
           de: Der Artikel sagt, wirtschaftliche Konvergenz verläuft in die eine Richtung, demografische Divergenz in die andere. Was heißt das praktisch?
+          ko: 글에서는 경제적 수렴과 인구의 발산이 서로 다른 방향으로 간다고 합니다. 실제로는 무슨 뜻인가요?
+          pl: W artykule czytamy, że konwergencja gospodarcza biegnie w jedną stronę, a dywergencja ludnościowa w drugą. Co to oznacza w praktyce?
+          pt-br: O artigo diz que a convergência econômica vai numa direção e a divergência populacional em outra. O que isso significa na prática?
+          pt-pt: O artigo diz que a convergência económica vai num sentido e a divergência populacional noutro. O que significa isso na prática?
         answer:
           en: >
             The growth story and the migration story point in opposite directions across the country. Guizhou and Shaanxi grew 10.4% and 9.7% a year in the interior west, while Guangdong and Shanghai grew 5.7% and 5.1% on the coast. Yet the coastal provinces are where people go: Guangdong is up 55 million people since 2000, Zhejiang up 21.9 million, while Heilongjiang is down 7.6 million and Jilin down 3.4 million. The interior is converging in output per head while losing its people to the coast, which is what pulls the map apart in two directions at once.
@@ -118,6 +174,14 @@ data:
             成長の話と移動の話は、国の中での方向が反対になっている。西部内陸の貴州と陝西は毎年 10.4% と 9.7% 伸びたのに対し、沿海の広東と上海は 5.7% と 5.1% にとどまった。それでいて人が集まるのは沿岸側だ——広東は 2000 年から 5,500 万人増、浙江省は 2,190 万人増で、黒竜江は 760 万人減、吉林は 340 万人減った。内陸は一人あたり产出で収束しながら、人口を沿岸へ送り出している。だから地図は同時に二つの向きに引き裂かれている。
           de: >
             Die Wachstumsgeschichte und die Migrationsgeschichte zeigen in entgegengesetzte Richtungen. Guizhou und Shaanxi wuchsen im Westen des Landes mit 10,4% bzw. 9,7% pro Jahr, Guangdong und Shanghai an der Küste dagegen nur mit 5,7% und 5,1%. Und doch ist die Küste der Ort, an den die Menschen gehen: Guangdong hat seit 2000 55 Millionen Menschen mehr, Zhejiang 21,9 Millionen mehr, während Heilongjiang 7,6 Millionen und Jilin 3,4 Millionen verloren. Das Innere holt beim Output pro Kopf auf und verliert zugleich seine Bevölkerung an die Küste — daher wird die Karte in zwei Richtungen auseinandergezogen.
+          ko: >
+            성장의 이야기와 인구 이동의 이야기가 나라 전체에서 정반대 방향을 가리킨다는 뜻입니다. 서부 내륙의 구이저우와 산시(陝西)는 연 10.4%와 9.7% 성장했고, 연안의 광둥과 상하이는 5.7%와 5.1% 성장했습니다. 그런데 사람들이 향하는 곳은 연안 성들입니다. 2000년 이후 광둥은 5,500만 명, 저장은 2,190만 명 늘었고, 헤이룽장은 760만 명, 지린은 340만 명 줄었습니다. 내륙은 1인당 생산에서는 수렴하면서도 사람은 연안에 빼앗기고 있고, 이 때문에 지도가 두 방향으로 한꺼번에 벌어집니다.
+          pl: >
+            Historia wzrostu i historia migracji wskazują w tym kraju przeciwne kierunki. Guizhou i Shaanxi w zachodniej części interioru rosły o 10,4% i 9,7% rocznie, a Guangdong i Szanghaj na wybrzeżu o 5,7% i 5,1%. Mimo to ludzie ciągną właśnie do prowincji nadmorskich: w Guangdongu przybyło od 2000 roku 55 milionów mieszkańców, w Zhejiangu 21,9 miliona, a w Heilongjiangu ubyło 7,6 miliona i w Jilinie 3,4 miliona. Interior dogania resztę pod względem produkcji na głowę, a jednocześnie traci ludzi na rzecz wybrzeża, i to właśnie rozciąga mapę w dwie strony naraz.
+          pt-br: >
+            A história do crescimento e a da migração apontam para lados opostos no país. Guizhou e Shaanxi cresceram 10,4% e 9,7% ao ano no interior oeste, enquanto Guangdong e Xangai cresceram 5,7% e 5,1% no litoral. Mesmo assim, é para as províncias costeiras que as pessoas vão: Guangdong ganhou 55 milhões de habitantes desde 2000 e Zhejiang, 21,9 milhões, enquanto Heilongjiang perdeu 7,6 milhões e Jilin, 3,4 milhões. O interior está convergindo em produção por habitante enquanto perde sua gente para o litoral, e é isso que puxa o mapa em duas direções ao mesmo tempo.
+          pt-pt: >
+            A história do crescimento e a das migrações apontam em sentidos opostos no mapa do país. Guizhou e Shaanxi cresceram 10,4% e 9,7% ao ano no interior oeste, enquanto Guangdong e Xangai cresceram 5,7% e 5,1% no litoral. No entanto, é para as províncias costeiras que as pessoas vão: Guangdong ganhou 55 milhões de habitantes desde 2000 e Zhejiang 21,9 milhões, ao passo que Heilongjiang perdeu 7,6 milhões e Jilin 3,4 milhões. O interior está a convergir no produto por habitante enquanto perde gente para o litoral, e é isso que puxa o mapa em duas direções ao mesmo tempo.
         confidence: 9
         reference:
           - docs/6-china-casestudy/01-china-provinces/en.md
@@ -130,6 +194,10 @@ data:
           es: ¿Qué muestra el gráfico de área que el gráfico de barras no puede mostrar?
           ja: 面積の図は棒のグラフではわからない何を教えてくれるのか？
           de: Was zeigt die Flächengrafik, das das Balkendiagramm nicht zeigen kann?
+          ko: 면적 차트는 막대 차트가 보여주지 못하는 무엇을 보여줄까요?
+          pl: Co pokazuje wykres powierzchniowy, czego nie pokaże słupkowy?
+          pt-br: O que o gráfico de áreas mostra que o gráfico de barras não consegue mostrar?
+          pt-pt: O que mostra o gráfico de áreas que o gráfico de barras não consegue mostrar?
         answer:
           en: >
             The tile's area, not its height: every province gets a box whose size is proportional to its total GDP in 2024, not to GDP per person. So the treemap answers "how big is this economy", where the bar chart answers "how rich is it per head". Guangdong alone is $1.97 trillion, 10.6% of what the thirty-one provinces produce, and it holds 128 million people; Jiangsu is almost the same size at $1.90tn and Shandong comes in at $1.37tn, so three provinces are 28% of the national economy. At the other end Tibet is $38bn, which makes Guangdong fifty-two times Tibet. And the two rankings do not line up: Guangdong is first by size but only seventh by income per head; Beijing is first per head and twenty-sixth by population; Henan is third by population, sixth by size and twenty-fifth per head. Size and prosperity are different axes.
@@ -141,6 +209,14 @@ data:
             見ているのは高さではなく面積である。各省に配られる四角形の面積は、2024 年の総額 GDP に比例していて、人当たりではない。つまりツリーマップが答えるのは「この経済はどれだけ大きいのか」で、棒グラフが答えるのは「一人当たりどれだけ裕福か」だ。広東省だけで $1.97 兆ドル、31 省全体の生産の 10.6% を占め、人口は 128 百万人。江蘇省もほぼ同じ規模で $1.90 兆ドル、山東県は $1.37 兆ドル——この 3 省で国民経済の 28% になる。反対側では西蔵自治区が $38bn で、広東省はその 52 倍である。そして二つのランキングは一致しない。規模 1 位の広東県は人均所得では 7 位。人均所得 1 位の北京は人口では 26 位。人口 3 位の河南は規模 6 位、人均所得 25 位。大きさと豊かさは別の軸である。
           de: >
             Um die Fläche des Kachels, nicht um seine Höhe: Jede Provinz bekommt eine Kachel, deren Größe proportional zu ihrer gesamten Wirtschaftsleistung von 2024 ist, nicht zum BIP pro Kopf. Die Baumkarte beantwortet also die Frage „wie groß ist diese Wirtschaft?", während das Balkendiagramm die Frage „wie reich ist sie pro Kopf?" beantwortet. Guangdong allein ist 1,97 Billionen Dollar, 10,6 % von allem, was die einunddreißig Provinzen produzieren, und beherbergt 128 Millionen Menschen; Jiangsu ist mit 1,90 trn fast genauso groß, Shandong kommt auf 1,37 trn, damit sind drei Provinzen 28 % der Volkswirtschaft. Am anderen Ende stehen Tibet mit 38 Mrd. $ — Guangdong ist also zweiundfünfzigmal so groß wie Tibet. Und wieder widersprechen sich die beiden Ranglisten: Guangdong ist nach Größe Erste und nach Pro-Kopf-Einkommen nur Siebte; Beijing ist pro Kopf Erste und nach Bevölkerung Sechsundzwanzigste; Henan ist drittgrößte nach Bevölkerung, sechste nach Größe und fünfundzwanzigstes Pro-Kopf-Einkommen. Größe und Wohlstand sind verschiedene Achsen.
+          ko: >
+            핵심은 타일의 높이가 아니라 면적입니다. 각 성의 상자 크기는 1인당 GDP가 아니라 2024년 GDP 총액에 비례합니다. 그래서 트리맵은 "이 경제가 얼마나 큰가"에 답하고, 막대 차트는 "1인당으로 따지면 얼마나 부유한가"에 답합니다. 광둥 한 곳이 1.97조 달러로 31개 성 생산의 10.6%를 차지하며, 인구는 1억 2,800만 명입니다. 장쑤는 1.90조 달러로 거의 같은 크기이고 산둥이 1.37조 달러이니, 세 개 성이 국가 경제의 28%입니다. 반대편 끝의 티베트는 380억 달러로, 광둥은 티베트의 52배입니다. 두 순위는 나란히 가지도 않습니다. 광둥은 규모로는 1위지만 1인당 소득은 7위에 그칩니다. 베이징은 1인당으로는 1위지만 인구는 26위이고, 허난은 인구 3위, 규모 6위, 1인당 25위입니다. 크기와 풍요는 서로 다른 축입니다.
+          pl: >
+            Liczy się powierzchnia kafelka, nie jego wysokość: każda prowincja dostaje prostokąt o wielkości proporcjonalnej do całkowitego PKB w 2024 roku, a nie do PKB na osobę. Mapa drzewa odpowiada więc na pytanie „jak duża jest ta gospodarka”, a wykres słupkowy na pytanie „jak bogata jest w przeliczeniu na głowę”. Sam Guangdong to 1,97 biliona dolarów, 10,6% tego, co wytwarza trzydzieści jeden prowincji, a mieszka w nim 128 milionów ludzi; Jiangsu jest niemal równie duże (1,90 bln USD), a Shandong osiąga 1,37 bln USD, więc trzy prowincje to 28% gospodarki kraju. Na drugim końcu Tybet ma 38 mld USD, co oznacza, że Guangdong to pięćdziesiąt dwa Tybety. Oba rankingi się też nie pokrywają: Guangdong jest pierwszy pod względem wielkości, ale dopiero siódmy pod względem dochodu na głowę; Pekin jest pierwszy w przeliczeniu na głowę i dwudziesty szósty pod względem liczby ludności; Henan jest trzeci pod względem ludności, szósty pod względem wielkości i dwudziesty piąty w przeliczeniu na głowę. Wielkość i zamożność to dwie różne osie.
+          pt-br: >
+            A área do bloco, não a altura: cada província ganha um retângulo cujo tamanho é proporcional ao seu PIB total em 2024, não ao PIB por pessoa. Assim, o treemap responde "qual é o tamanho desta economia", enquanto o gráfico de barras responde "quão rica ela é por habitante". Só Guangdong soma US$ 1,97 trilhão, 10,6% do que as trinta e uma províncias produzem, e abriga 128 milhões de pessoas; Jiangsu tem quase o mesmo tamanho, com US$ 1,90 trilhão, e Shandong chega a US$ 1,37 trilhão, de modo que três províncias são 28% da economia nacional. Na outra ponta, o Tibete tem US$ 38 bilhões, o que faz de Guangdong cinquenta e duas vezes o Tibete. E os dois rankings não batem: Guangdong é a primeira em tamanho, mas apenas a sétima em renda por habitante; Pequim é a primeira por habitante e a vigésima sexta em população; Henan é a terceira em população, a sexta em tamanho e a vigésima quinta por habitante. Tamanho e prosperidade são eixos diferentes.
+          pt-pt: >
+            A área de cada retângulo, e não a altura: cada província tem uma caixa de tamanho proporcional ao seu PIB total em 2024, e não ao PIB por pessoa. Assim, o treemap responde a “que dimensão tem esta economia”, enquanto o gráfico de barras responde a “quão rica é por habitante”. Só Guangdong vale 1,97 biliões de dólares, 10,6% do que produzem as trinta e uma províncias, e tem 128 milhões de habitantes; Jiangsu tem quase a mesma dimensão, com 1,90 biliões, e Shandong chega aos 1,37 biliões, pelo que três províncias representam 28% da economia nacional. No outro extremo, o Tibete fica-se pelos 38 mil milhões de dólares, o que faz de Guangdong cinquenta e duas vezes o Tibete. E as duas classificações não coincidem: Guangdong é primeira em dimensão, mas apenas sétima em rendimento por habitante; Pequim é primeira por habitante e vigésima sexta em população; Henan é terceira em população, sexta em dimensão e vigésima quinta por habitante. Dimensão e prosperidade são eixos diferentes.
         confidence: 9
         reference:
           - docs/6-china-casestudy/01-china-provinces/en.md
@@ -153,6 +229,10 @@ data:
           es: ¿Cómo se lee el mapa de calor?
           ja: ヒートマップはどう読むのか？
           de: Wie liest man die Heatmap?
+          ko: 히트맵은 어떻게 읽나요?
+          pl: Jak czytać mapę cieplną?
+          pt-br: Como leio o mapa de calor?
+          pt-pt: Como se lê o mapa de calor?
         answer:
           en: >
             Rows are the 31 provinces, columns are five periods — 2000-05, 2005-10, 2010-15, 2015-20 and 2020-23 — and the colour is how fast real GDP per head grew in that period: red where it shrank, blue where it compounded. Here there is no red at all: every province grew in every period, from Shanghai's 4.4% a year in 2005-10 to Ningxia's 14.6%. And the winner changes every decade. In 2005-10 it was the west and the centre; in 2015-20 it was Tibet and Yunnan; in 2020-23 it was the coal belt, with Shanxi at 10.8% a year and Inner Mongolia at 10.3%. Three waves, three different sets of winners.
@@ -164,6 +244,14 @@ data:
             行が 31 の省、列が 5 つの時期——2000-05、2005-10、2010-15、2015-20、2020-23——で、色は各時期の実質一人当たり GDP がどれだけ成長したかを示す。縮小したところは赤、複利で積み上がったところは青だ。ここには赤いマスが一つもない。すべての省がすべての時期で成長しており、2005-10 年の上海の年均 4.4% から寧夏回族自治区の 14.6% まで。而且勝ち手は 10 年ごとに入れ替わる。2005-10 年は西部と中部、2015-20 年は西蔵自治区と雲南省、2020-23 年は石炭地帯——山西省年均 10.8%、内モンゴル自治区 10.3%。三つの波、三つの異なる勝者たちである。
           de: >
             Die Zeilen sind die 31 Provinzen, die Spalten fünf Perioden —2000-05, 2005-10, 2010-15, 2015-20 und 2020-23—, und die Farbe zeigt, wie schnell das reale BIP pro Kopf in der jeweiligen Periode wuchs: rot, wo es schrumpfte, blau, wo es sich aufsummierte. Hier gibt es überhaupt keine rote Zelle: Jede Provinz ist in jeder Periode gewachsen, von Shanghais 4,4 % pro Jahr in 2005-10 bis zu Ninghias 14,6 %. Und der Gewinner wechselt mit jedem Jahrzehnt. In 2005-10 waren es der Westen und die Mitte, in 2015-20 Tibet und Yunnan, in 2020-23 der Kohlegürtel, mit Shanxi bei 10,8 % pro Jahr und Inner Mongolia bei 10,3 %. Drei Wellen, drei verschiedene Gewinner.
+          ko: >
+            행은 31개 성, 열은 2000-05, 2005-10, 2010-15, 2015-20, 2020-23의 다섯 기간이며, 색은 해당 기간에 1인당 실질 GDP가 얼마나 빠르게 성장했는지를 나타냅니다. 빨간색은 뒷걸음질, 파란색은 차곡차곡 불어난 성장입니다. 여기에는 빨간색이 아예 없습니다. 2005-10 상하이의 연 4.4%부터 닝샤의 14.6%까지, 모든 성이 모든 기간에 성장했습니다. 그리고 승자는 10년마다 바뀝니다. 2005-10에는 서부와 중부, 2015-20에는 티베트와 윈난, 2020-23에는 석탄 벨트가 주인공이었는데, 산시(山西)가 연 10.8%, 네이멍구가 10.3%였습니다. 세 번의 물결에 승자도 세 번 달랐습니다.
+          pl: >
+            Wiersze to 31 prowincji, kolumny to pięć okresów – 2000-05, 2005-10, 2010-15, 2015-20 i 2020-23 – a kolor pokazuje, jak szybko w danym okresie rósł realny PKB na głowę: czerwony tam, gdzie się kurczył, niebieski tam, gdzie przyrastał. Tutaj czerwieni nie ma wcale: każda prowincja rosła w każdym okresie, od 4,4% rocznie w Szanghaju w latach 2005-10 po 14,6% w Ningxia. A zwycięzca zmienia się co dekadę. W latach 2005-10 były to zachód i centrum; w latach 2015-20 Tybet i Junnan; w latach 2020-23 pas węglowy, z Shanxi na poziomie 10,8% rocznie i Mongolią Wewnętrzną na poziomie 10,3%. Trzy fale, trzy różne zestawy zwycięzców.
+          pt-br: >
+            As linhas são as 31 províncias, as colunas são cinco períodos — 2000-05, 2005-10, 2010-15, 2015-20 e 2020-23 — e a cor mostra a velocidade com que o PIB real por habitante cresceu em cada período: vermelho onde encolheu, azul onde acumulou ganhos. Aqui não há vermelho nenhum: todas as províncias cresceram em todos os períodos, dos 4,4% ao ano de Xangai em 2005-10 aos 14,6% de Ningxia. E o vencedor muda a cada década. Em 2005-10 foram o oeste e o centro; em 2015-20, o Tibete e Yunnan; em 2020-23, o cinturão do carvão, com Shanxi a 10,8% ao ano e a Mongólia Interior a 10,3%. Três ondas, três grupos diferentes de vencedores.
+          pt-pt: >
+            As linhas são as 31 províncias, as colunas são cinco períodos (2000-05, 2005-10, 2010-15, 2015-20 e 2020-23) e a cor indica a velocidade a que o PIB real por habitante cresceu em cada período: vermelho onde encolheu, azul onde foi acumulando ganhos. Aqui não há vermelho nenhum: todas as províncias cresceram em todos os períodos, desde os 4,4% ao ano de Xangai em 2005-10 até aos 14,6% de Ningxia. E o vencedor muda a cada década. Em 2005-10 foram o oeste e o centro; em 2015-20, o Tibete e Yunnan; em 2020-23, a cintura do carvão, com Shanxi a crescer 10,8% ao ano e a Mongólia Interior 10,3%. Três vagas, três grupos diferentes de vencedores.
         confidence: 9
         reference:
           - docs/6-china-casestudy/01-china-provinces/en.md

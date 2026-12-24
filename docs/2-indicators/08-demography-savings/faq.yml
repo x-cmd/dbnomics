@@ -7,6 +7,10 @@ data:
       es: demografía y ahorro
       ja: 人口と貯蓄
       de: Demografie und Sparen
+      ko: 인구구조와 저축
+      pl: demografia i oszczędności
+      pt-br: demografia e poupança
+      pt-pt: demografia e poupança
     qa:
       - id: why-demography-matters
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿Por qué la población es tan importante para la economía?
           ja: なぜ人口は経済に如此に重要なのか？
           de: Warum ist die Bevölkerung für die Wirtschaft so wichtig?
+          ko: 인구는 경제에서 왜 중요합니까?
+          pl: Dlaczego liczba ludności ma znaczenie dla ekonomii?
+          pt-br: Por que a população importa para a economia?
+          pt-pt: Porque é que a população é importante para a economia?
         answer:
           en: >
             Every macro forecast divides by the same number: people. GDP per capita multiplied by population gives GDP, so who is born, who ages and who dies sets the long-run arithmetic of every forecast.
@@ -26,6 +34,14 @@ data:
             すべてのマクロ経済予測は同じ数で割る。人々である。GDP 一人当たり × 人口 = GDP なので、誰が生まれ、誰が老い、誰が死ぬかがあらゆる予測の長期の算術を決める。
           de: >
             Jede Makroprognose teilt durch dieselbe Zahl: die Menschen. BIP pro Kopf mal Bevölkerung ergibt das BIP; also legen Geburten, Altern und Sterben die langfristige Arithmetik jeder Prognose fest.
+          ko: >
+            모든 거시경제 전망은 똑같은 숫자로 나누기를 합니다. 바로 사람 수입니다. 1인당 GDP에 인구를 곱하면 GDP가 되므로, 누가 태어나고 누가 늙고 누가 세상을 떠나는지가 모든 전망의 장기 셈법을 정합니다.
+          pl: >
+            Każda prognoza makroekonomiczna dzieli przez tę samą liczbę: liczbę ludzi. PKB na mieszkańca pomnożony przez liczbę ludności daje PKB, więc to, kto się rodzi, kto się starzeje i kto umiera, wyznacza długookresową arytmetykę każdej prognozy.
+          pt-br: >
+            Toda projeção macroeconômica divide pelo mesmo número: o de pessoas. O PIB per capita multiplicado pela população dá o PIB, então quem nasce, quem envelhece e quem morre define a aritmética de longo prazo de qualquer projeção.
+          pt-pt: >
+            Todas as previsões macroeconómicas dividem pelo mesmo número: as pessoas. O PIB per capita multiplicado pela população dá o PIB, por isso quem nasce, quem envelhece e quem morre define a aritmética de longo prazo de qualquer previsão.
         confidence: 10
         reference:
           - docs/2-indicators/08-demography-savings/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿India ha superado a China en población?
           ja: インドは人口で中国を上回ったか？
           de: Hat Indien China bei der Bevölkerung überholt?
+          ko: 인도의 인구가 중국을 추월했습니까?
+          pl: Czy Indie wyprzedziły Chiny pod względem liczby ludności?
+          pt-br: A Índia já ultrapassou a China em população?
+          pt-pt: A Índia já ultrapassou a China em população?
         answer:
           en: >
             Yes. China peaked at about 1,412 million people in 2021 and has edged down to about 1,408 million by 2025, while India has climbed from 1,060 million in 2000 to about 1,455 million. The US sits far behind at 338 million.
@@ -49,6 +69,14 @@ data:
             上回った。中国は 2021 年に約 14 億 1,200 万人でピークを迎え、2025 年には約 14 億 800 万人までわずかに減少している。インドは 2000 年の 10 億 600 万人から 2025 年の約 14 億 5,500 万人へ増加した。アメリカは 3 億 3,800 万人で大きく離れている。
           de: >
             Ja. China erreichte 2021 mit rund 1.412 Millionen Menschen seinen Höchststand und ist bis 2025 leicht auf rund 1.408 Millionen gefallen, während Indien von 1.060 Millionen im Jahr 2000 auf rund 1.455 Millionen gestiegen ist. Die USA liegen mit 338 Millionen weit dahinter.
+          ko: >
+            그렇습니다. 중국 인구는 2021년 약 14억1200만 명으로 정점을 찍은 뒤 2025년 약 14억800만 명으로 소폭 줄었고, 인도는 2000년 10억6000만 명에서 약 14억5500만 명으로 늘었습니다. 미국은 3억3800만 명으로 한참 뒤에 있습니다.
+          pl: >
+            Tak. Ludność Chin osiągnęła szczyt na poziomie około 1412 milionów w 2021 roku i do 2025 nieco spadła, do około 1408 milionów, natomiast w Indiach wzrosła z 1060 milionów w 2000 roku do około 1455 milionów. USA są daleko w tyle z 338 milionami.
+          pt-br: >
+            Sim. A China atingiu o pico de cerca de 1.412 milhões de pessoas em 2021 e recuou levemente para cerca de 1.408 milhões em 2025, enquanto a Índia saltou de 1.060 milhões em 2000 para cerca de 1.455 milhões. Os EUA vêm muito atrás, com 338 milhões.
+          pt-pt: >
+            Sim. A China atingiu um pico de cerca de 1412 milhões de pessoas em 2021 e desceu ligeiramente para cerca de 1408 milhões em 2025, enquanto a Índia subiu de 1060 milhões em 2000 para cerca de 1455 milhões. Os EUA ficam muito atrás, com 338 milhões.
         confidence: 10
         reference:
           - docs/2-indicators/08-demography-savings/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Qué es el dividendo demográfico?
           ja: 人口配当とは？
           de: Was ist die demografische Dividende?
+          ko: 인구배당효과란 무엇입니까?
+          pl: Czym jest dywidenda demograficzna?
+          pt-br: O que é o bônus demográfico?
+          pt-pt: O que é um dividendo demográfico?
         answer:
           en: >
             The economic boost that comes from having a large share of the population in working age: more earners supporting relatively few dependents. It is one of the reasons behind China's very high saving rate — and part of why India's young age structure is described as its long-run bet.
@@ -72,6 +104,14 @@ data:
             労働年齢人口の割合が大きいときに生じる経済的な押し上げ効果。働く人が多く、養われる人が比較的少ない状態|中国の高い貯蓄率の理由の一つであり、インドの若い年齢構成が長期の賭けと呼ばれる所以でもある。
           de: >
             Der wirtschaftliche Schub, der entsteht, wenn ein großer Teil der Bevölkerung im erwerbsfähigen Alter ist: mehr Erwerbstätige tragen relativ wenige Abhängige. Das ist einer der Gründe für Chinas sehr hohe Sparquote — und ein Teil davon, warum Indiens junge Altersstruktur als langfristige Wette gilt.
+          ko: >
+            생산연령인구의 비중이 클 때 얻는 경제적 활력입니다. 버는 사람은 많고 부양해야 할 사람은 상대적으로 적은 상태입니다. 중국의 매우 높은 저축률을 설명하는 이유 중 하나이며, 인도의 젊은 인구구조가 장기 승부수로 불리는 까닭의 일부이기도 합니다.
+          pl: >
+            To impuls dla gospodarki płynący z dużego udziału ludności w wieku produkcyjnym: więcej zarabiających utrzymuje stosunkowo niewiele osób zależnych. To jeden z powodów bardzo wysokiej stopy oszczędności w Chinach – i po części dlatego młodą strukturę wiekową Indii opisuje się jako ich długoterminowy zakład.
+          pt-br: >
+            É o impulso econômico que vem de ter uma grande parcela da população em idade ativa: mais gente ganhando dinheiro para sustentar relativamente poucos dependentes. É uma das razões por trás da altíssima taxa de poupança da China, e parte do motivo pelo qual a estrutura etária jovem da Índia é descrita como sua aposta de longo prazo.
+          pt-pt: >
+            É o impulso económico que resulta de ter uma grande parte da população em idade ativa: mais pessoas a ganhar dinheiro para sustentar relativamente poucos dependentes. É uma das razões por trás da taxa de poupança muito elevada da China, e é em parte por isso que a estrutura etária jovem da Índia é descrita como a sua aposta de longo prazo.
         confidence: 9
         reference:
           - docs/2-indicators/08-demography-savings/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Cómo se forman el ahorro, la inversión y la cuenta corriente?
           ja: 貯蓄と投資から経常収支はどう生まれるのか？
           de: Wie entstehen aus Sparen und Investieren die Leistungsbilanz?
+          ko: 저축과 투자는 어떻게 경상수지를 만듭니까?
+          pl: Jak z oszczędności i inwestycji powstaje saldo rachunku obrotów bieżących?
+          pt-br: Como a poupança e o investimento formam a conta corrente?
+          pt-pt: Como é que a poupança e o investimento determinam a balança corrente?
         answer:
           en: >
             It is an identity: national saving minus domestic investment equals the current account. Whatever a country saves but does not spend on its own investment has to go abroad — as lending to other countries, which is exactly what a current-account surplus is.
@@ -95,6 +139,14 @@ data:
             恒等式である。国民貯蓄から国内投資を引くと経常収支になる。一国が蓄えて自国の投資に使わなかった分は必ず海外へ出る——他国への貸出となり、それが経常収支黒字そのものである。
           de: >
             Es ist eine Identität: Nationale Sparen minus inländische Investitionen ergibt die Leistungsbilanz. Was ein Land spart, aber nicht in eigener Investition anlegt, muss ins Ausland gehen — als Lending an andere Länder, und genau das ist ein Überschuss in der Leistungsbilanz.
+          ko: >
+            이것은 항등식입니다. 국민저축에서 국내투자를 빼면 경상수지가 됩니다. 한 나라가 저축하고도 자국 투자에 다 쓰지 않은 돈은 해외로 나갈 수밖에 없습니다. 다른 나라에 빌려주는 셈이며, 그것이 바로 경상수지 흑자입니다.
+          pl: >
+            To tożsamość: oszczędności krajowe minus inwestycje krajowe równa się saldo rachunku obrotów bieżących. To, co kraj zaoszczędzi, ale nie wyda na własne inwestycje, musi trafić za granicę – jako pożyczki dla innych krajów, a tym właśnie jest nadwyżka na rachunku obrotów bieżących.
+          pt-br: >
+            É uma identidade: poupança nacional menos investimento doméstico é igual à conta corrente. Tudo o que um país poupa, mas não gasta no próprio investimento, tem de ir para o exterior, na forma de empréstimos a outros países, que é exatamente o que significa um superávit em conta corrente.
+          pt-pt: >
+            É uma identidade: a poupança nacional menos o investimento interno é igual ao saldo da balança corrente. Aquilo que um país poupa mas não gasta no seu próprio investimento tem de ir para o estrangeiro, sob a forma de empréstimos a outros países, que é exatamente o que um excedente da balança corrente representa.
         confidence: 10
         reference:
           - docs/2-indicators/08-demography-savings/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Por qué China ahorra cerca del 44% del PIB?
           ja: 中国はなぜ GDP の約 44% も貯蓄するのか？
           de: Warum spart China rund 44% des BIP?
+          ko: 중국은 왜 GDP의 약 44%를 저축합니까?
+          pl: Dlaczego Chiny oszczędzają około 44% PKB?
+          pt-br: Por que a China poupa cerca de 44% do PIB?
+          pt-pt: Porque é que a China poupa cerca de 44% do PIB?
         answer:
           en: >
             Two forces add up: precautionary saving — households keeping a buffer because the future is uncertain — and the demographic dividend, where a large working-age population has to set aside money for the future. A saving rate of that size is rare anywhere in the world.
@@ -118,6 +174,14 @@ data:
             二つの力が重なっている。予防性貯蓄——将来が不確かなため、家計が緩衝材を持っておく。そして人口配当——庞大的労働年齢人口が将来のために蓄えなければならない。そうした大きさの貯蓄率は世界でも異例である。
           de: >
             Zwei Kräfte summieren sich: vorsorgliches Sparen — Haushalte halten einen Puffer, weil die Zukunft ungewiss ist — und die demografische Dividende, bei der eine große Bevölkerung im erwerbsfähigen Alter für die Zukunft zurücklegen muss. Eine so hohe Sparquote ist weltweit selten.
+          ko: >
+            두 가지 힘이 겹칩니다. 하나는 예비적 저축으로, 미래가 불확실하니 가계가 비상금을 쌓아 두는 것입니다. 다른 하나는 인구배당효과로, 두터운 생산연령인구가 앞날을 위해 돈을 떼어 놓아야 하는 것입니다. 이 정도의 저축률은 세계 어디에서도 드뭅니다.
+          pl: >
+            Sumują się dwie siły: oszczędzanie przezornościowe – gospodarstwa domowe trzymają poduszkę finansową, bo przyszłość jest niepewna – oraz dywidenda demograficzna, dzięki której liczna ludność w wieku produkcyjnym musi odkładać pieniądze na przyszłość. Tak wysoka stopa oszczędności to rzadkość w skali świata.
+          pt-br: >
+            Duas forças se somam: a poupança precaucional (famílias que mantêm um colchão porque o futuro é incerto) e o bônus demográfico, em que uma grande população em idade ativa precisa guardar dinheiro para o futuro. Uma taxa de poupança desse tamanho é rara em qualquer lugar do mundo.
+          pt-pt: >
+            Somam-se duas forças: a poupança por precaução (as famílias mantêm uma almofada porque o futuro é incerto) e o dividendo demográfico, em que uma vasta população em idade ativa tem de pôr dinheiro de lado para o futuro. Uma taxa de poupança desta dimensão é rara em qualquer parte do mundo.
         confidence: 8
         reference:
           - docs/2-indicators/08-demography-savings/en.md
@@ -130,6 +194,10 @@ data:
           es: ¿Cómo se ve la identidad en el propio gráfico?
           ja: この恒等式は図のどこから読み取れるのか？
           de: Wie lässt sich die Identität direkt im Diagramm ablesen?
+          ko: 차트에서 이 항등식을 어떻게 확인할 수 있습니까?
+          pl: Jak zobaczyć tę tożsamość na samym wykresie?
+          pt-br: Como posso ver a identidade no próprio gráfico?
+          pt-pt: Como posso ver a identidade no próprio gráfico?
         answer:
           en: >
             Look at 2025: China's saving rate is 43.4% of GDP and its investment rate 41.8% — a gap of about 1.6 points, which is exactly China's current-account surplus. The US runs the other way: 18.2% saving against 22.0% investment, a gap of about ‑3.7 points, matching its ‑3.1% current-account deficit.
@@ -141,6 +209,14 @@ data:
             2025 年を見ればよい。中国の貯蓄率は GDP の 43.4%、投資率は 41.8% で、その差は約 1.6 ポイント——これはちょうど中国の経常収支黒字である。アメリカは逆方向で、貯蓄 18.2% に対し投資 22.0%、差は約 ‑3.7 ポイントで、‑3.1% の経常収支赤字と一致する。
           de: >
             Sehen Sie sich 2025 an: Chinas Sparquote liegt bei 43,4% des BIP, die Investitionsquote bei 41,8% — eine Lücke von rund 1,6 Punkten, exakt Chinas Überschuss in der Leistungsbilanz. Die USA laufen umgekehrt: 18,2% Sparen gegen 22,0% Investition, eine Lücke von rund ‑3,7 Punkten, passend zum Defizit von ‑3,1%.
+          ko: >
+            2025년을 보십시오. 중국의 저축률은 GDP의 43.4%, 투자율은 41.8%로 격차가 약 1.6%포인트인데, 이것이 바로 중국의 경상수지 흑자입니다. 미국은 정반대입니다. 저축 18.2%에 투자 22.0%로 격차가 약 ‑3.7%포인트이며, ‑3.1%의 경상수지 적자와 맞아떨어집니다.
+          pl: >
+            Spójrz na 2025 rok: stopa oszczędności w Chinach to 43,4% PKB, a stopa inwestycji 41,8% – różnica około 1,6 punktu, czyli dokładnie tyle, ile chińska nadwyżka na rachunku obrotów bieżących. W USA jest odwrotnie: 18,2% oszczędności wobec 22,0% inwestycji, różnica około ‑3,7 punktu, która odpowiada deficytowi na rachunku obrotów bieżących w wysokości ‑3,1%.
+          pt-br: >
+            Olhe para 2025: a taxa de poupança da China é de 43,4% do PIB e a de investimento, de 41,8%, uma diferença de cerca de 1,6 ponto, que é exatamente o superávit em conta corrente chinês. Os EUA vão na direção oposta: 18,2% de poupança contra 22,0% de investimento, uma diferença de cerca de ‑3,7 pontos, em linha com seu déficit em conta corrente de ‑3,1%.
+          pt-pt: >
+            Olha para 2025: a taxa de poupança da China é de 43,4% do PIB e a taxa de investimento é de 41,8%, uma diferença de cerca de 1,6 pontos, que é exatamente o excedente da balança corrente chinesa. Os EUA seguem no sentido inverso: 18,2% de poupança contra 22,0% de investimento, uma diferença de cerca de ‑3,7 pontos, em linha com o seu défice da balança corrente de ‑3,1%.
         confidence: 10
         reference:
           - docs/2-indicators/08-demography-savings/en.md

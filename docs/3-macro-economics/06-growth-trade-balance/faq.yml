@@ -7,6 +7,10 @@ data:
       es: Crecimiento y el saldo exterior
       ja: 成長と対外収支
       de: Wachstum und außenwirtschaftliches Gleichgewicht
+      ko: 성장과 대외 수지
+      pl: Wzrost a równowaga zewnętrzna
+      pt-br: Crescimento e contas externas
+      pt-pt: Crescimento e contas externas
     qa:
       - id: is-a-surplus-good-and-a-deficit-bad
         question:
@@ -15,6 +19,10 @@ data:
           es: ¿No es el superávit algo bueno y el déficit algo malo?
           ja: 黒字はよく、赤字は悪い、そう単純にはいかないのでは。
           de: Ist ein Überschuss nicht gut und ein Defizit nicht schlecht?
+          ko: 무역흑자는 좋고 적자는 나쁜 것 아닙니까?
+          pl: Czy nadwyżka handlowa nie jest dobra, a deficyt zły?
+          pt-br: Superávit comercial não é bom e déficit não é ruim?
+          pt-pt: Um excedente comercial não é bom e um défice mau?
         answer:
           en: >
             It is intuitive and wrong. A surplus means a country lends to the rest of the world; a deficit means it borrows. Neither is a score on competitiveness — the balance just mirrors the gap between what a country saves and what it invests, and you need a deficit if you invest more than you save.
@@ -26,6 +34,14 @@ data:
             直感的だが誤り。黒字なら一国が世界へ貸している、赤字なら借りている、ということであり、どちらも競争力のスコアではない。対外収支は「貯めてきた額」と「投資した額」の差を映すだけで、貯めより投資が多いなら赤字になるしかない。
           de: >
             Intuitiv und falsch. Ein Überschuss heißt, ein Land leiht der Welt; ein Defizit, es leiht sich. Beides ist keine Wettbewerbsnote: Das Gleichgewicht spiegelt nur die Lücke zwischen Sparen und Investieren, und wer mehr investiert als spart, braucht ein Defizit.
+          ko: >
+            직관적이지만 틀렸습니다. 흑자는 그 나라가 나머지 세계에 돈을 빌려준다는 뜻이고, 적자는 빌린다는 뜻입니다. 어느 쪽도 경쟁력 성적표가 아닙니다. 수지는 한 나라가 저축하는 것과 투자하는 것의 격차를 비출 뿐이며, 저축보다 더 많이 투자하면 적자가 필요합니다.
+          pl: >
+            Brzmi to intuicyjnie, ale jest błędne. Nadwyżka oznacza, że kraj pożycza reszcie świata; deficyt, że sam pożycza. Ani jedno, ani drugie nie jest oceną z konkurencyjności: saldo po prostu odzwierciedla lukę między tym, ile kraj oszczędza, a ile inwestuje, i jeśli inwestujesz więcej, niż oszczędzasz, deficyt jest ci potrzebny.
+          pt-br: >
+            É intuitivo e está errado. Um superávit significa que o país empresta ao resto do mundo; um déficit, que ele toma emprestado. Nenhum dos dois é uma nota de competitividade: o saldo apenas espelha a diferença entre o que um país poupa e o que investe, e você precisa de um déficit se investe mais do que poupa.
+          pt-pt: >
+            É intuitivo e está errado. Um excedente significa que um país empresta ao resto do mundo; um défice significa que pede emprestado. Nenhum dos dois é uma nota de competitividade: o saldo limita-se a refletir a diferença entre o que um país poupa e o que investe, e precisas de um défice se investires mais do que poupas.
         confidence: 9
         reference:
           - docs/3-macro-economics/06-growth-trade-balance/en.md
@@ -38,6 +54,10 @@ data:
           es: ¿Cómo puede EE. UU. crecer rápido y aun así tener déficit?
           ja: 米国はどうやって高い成長と赤字を両立しているのか。
           de: Wie kann die USA schnell wachsen und trotzdem ein Defizit haben?
+          ko: 미국은 어떻게 빠르게 성장하면서도 무역적자를 냅니까?
+          pl: Jak USA mogą szybko rosnąć i jednocześnie mieć deficyt handlowy?
+          pt-br: Como os EUA conseguem crescer rápido e ainda ter déficit comercial?
+          pt-pt: Como é que os EUA conseguem crescer depressa e, ainda assim, ter um défice comercial?
         answer:
           en: >
             Because the US has the strongest demand in the world, and it finances that demand with other people's savings. Thanks to the dollar it can import capital — borrow in its own currency — so the rest of the world sends it the money it needs to buy their goods and assets. The deficit is the price of that privilege, not a weakness.
@@ -49,6 +69,14 @@ data:
             米国は世界で最も強い需要を抱え、その需要を他国の貯蓄で賄っているから。ドルによって資本を輸入できる——自国通貨で借りられる——ので、世界が資金を送り出し、他国の商品や資産を買う資金が米国に流れる。赤字はこの特権の対価であって、弱点ではない。
           de: >
             Weil die USA die stärkste Nachfrage der Welt haben und sie mit der Sparquote anderer finanzieren. Dank des Dollar können sie Kapital importieren — in eigener Währung aufnehmen —, sodass der Rest der Welt ihnen das Geld schickt, mit dem sie dessen Güter und Anlagen kaufen. Das Defizit ist der Preis dieses Privilegs, keine Schwäche.
+          ko: >
+            미국은 세계에서 수요가 가장 강하고, 그 수요를 남의 저축으로 조달하기 때문입니다. 달러 덕분에 자본을 수입할 수 있어(자국 통화로 빌릴 수 있어) 나머지 세계가 미국의 상품과 자산을 사는 데 필요한 돈을 미국에 보내 줍니다. 적자는 약점이 아니라 그 특권의 대가입니다.
+          pl: >
+            Bo mają najsilniejszy popyt na świecie i finansują go cudzymi oszczędnościami. Dzięki dolarowi mogą importować kapitał, zadłużając się we własnej walucie, więc reszta świata przysyła im pieniądze potrzebne na zakup jej towarów i aktywów. Deficyt to cena tego przywileju, a nie oznaka słabości.
+          pt-br: >
+            Porque os EUA têm a demanda mais forte do mundo e financiam essa demanda com a poupança alheia. Graças ao dólar, conseguem importar capital (tomar emprestado na própria moeda), de modo que o resto do mundo lhes envia o dinheiro de que precisam para comprar os bens e ativos do próprio resto do mundo e os deles. O déficit é o preço desse privilégio, não uma fraqueza.
+          pt-pt: >
+            Porque os EUA têm a procura mais forte do mundo e financiam essa procura com a poupança alheia. Graças ao dólar, podem importar capital (endividar-se na sua própria moeda), pelo que o resto do mundo lhes envia o dinheiro de que precisam para comprar os seus bens e ativos. O défice é o preço desse privilégio, não uma fraqueza.
         confidence: 9
         reference:
           - docs/3-macro-economics/06-growth-trade-balance/en.md
@@ -61,6 +89,10 @@ data:
           es: ¿Por qué la zona del euro mantiene un superávit del 2–3% con poco crecimiento?
           ja: ユーロ圏はなぜ低い成長ながら 2–3% の黒字を出すのか。
           de: Warum fährt die Eurozone mit 2–3% Überschuss und niedrigem Wachstum?
+          ko: 유로존은 왜 성장은 느린데 2~3%의 흑자를 냅니까?
+          pl: Dlaczego strefa euro ma nadwyżkę rzędu 2–3% przy powolnym wzroście?
+          pt-br: Por que a zona do euro tem um superávit de 2–3% com crescimento lento?
+          pt-pt: Porque é que a área do euro tem um excedente de 2–3% com um crescimento lento?
         answer:
           en: >
             Because domestic demand is weak: households save and firms hesitate to invest, so the euro area's growth comes from exports instead, with Germany as the engine. When a region buys less from itself than it sells abroad, the surplus appears — a mirror of the same saving–investment gap, not a sign of exceptional strength.
@@ -72,6 +104,14 @@ data:
             国内需要が弱いからだ。家計は貯め、企業は投資を躊躇するので、ユーロ圏の成長は輸出で支えられ、ドイツがエンジンになっている。地域が内部から買う分が外へ売る分より少ないと黒字が現れる——これも貯蓄と投資の差の鏡像であって、巨大な強さの印ではない。
           de: >
             Weil die Binnennachfrage schwach ist: Haushalte sparen, Unternehmen zögern bei der Investition, so kommt das Wachstum der Eurozone aus dem Export, mit Deutschland als Motor. Kauft eine Region weniger von sich selbst, als sie nach draußen verkauft, erscheint der Überschuss — ein Spiegel derselben Spar-Investitions-Lücke, kein Zeichen außergewöhnlicher Stärke.
+          ko: >
+            내수가 약하기 때문입니다. 가계는 저축하고 기업은 투자를 망설이니, 유로존의 성장은 독일을 엔진 삼아 수출에서 나옵니다. 한 지역이 해외에 파는 것보다 스스로 사들이는 것이 적으면 흑자가 생깁니다. 이는 똑같은 저축·투자 격차가 거울에 비친 모습일 뿐, 남다른 강점의 신호가 아닙니다.
+          pl: >
+            Bo popyt wewnętrzny jest słaby: gospodarstwa domowe oszczędzają, a firmy wahają się z inwestycjami, więc wzrost w strefie euro bierze się z eksportu, z Niemcami w roli silnika. Gdy region mniej kupuje u siebie, niż sprzedaje za granicę, pojawia się nadwyżka: odbicie tej samej luki między oszczędnościami a inwestycjami, a nie dowód wyjątkowej siły.
+          pt-br: >
+            Porque a demanda interna é fraca: as famílias poupam e as empresas hesitam em investir, então o crescimento da zona do euro vem das exportações, com a Alemanha como motor. Quando uma região compra de si mesma menos do que vende para fora, o superávit aparece: é o espelho da mesma diferença entre poupança e investimento, não um sinal de força excepcional.
+          pt-pt: >
+            Porque a procura interna é fraca: as famílias poupam e as empresas hesitam em investir, pelo que o crescimento da área do euro vem antes das exportações, com a Alemanha como motor. Quando uma região compra menos a si própria do que vende ao exterior, surge o excedente: o reflexo da mesma diferença entre poupança e investimento, não um sinal de força excecional.
         confidence: 9
         reference:
           - docs/3-macro-economics/06-growth-trade-balance/en.md
@@ -84,6 +124,10 @@ data:
           es: ¿Por qué se estrecha el superávit de China si sigue creciendo rápido?
           ja: 中国は高い成長にもかかわらず、なぜ黒字が縮小しているのか。
           de: Warum wird Chinas Überschuss schmaler, obwohl es weiter schnell wächst?
+          ko: 중국은 여전히 빠르게 성장하는데 왜 흑자가 줄고 있습니까?
+          pl: Dlaczego nadwyżka Chin maleje, choć gospodarka nadal szybko rośnie?
+          pt-br: Por que o superávit da China está encolhendo, se o país ainda cresce rápido?
+          pt-pt: Porque é que o excedente da China está a diminuir, apesar de o país continuar a crescer depressa?
         answer:
           en: >
             Because China is rebalancing toward domestic demand: households and firms are being pushed to spend and invest at home rather than to export. The chart shows this clearly — the surplus peaked near 10% of GDP around 2007–08 and then fell steadily to roughly 1–2% by the mid-2020s, while growth stayed high.
@@ -95,6 +139,14 @@ data:
             中国が国内需要へ舵を切っているため。家計と企業が輸出するのではなく国内で消費・投資するよう促されている。図にはその様子がはっきり出ている——黒字は 2007–08 年ごろに GDP 比 10% 近くまで達し、その後は 2020 年代半ばには約 1–2% まで緩やかに低下し、成長は高いまま保たれた。
           de: >
             Weil China auf die Binnennachfrage umstellt: Haushalte und Unternehmen werden dazu gedrängt, im Lande auszugeben und zu investieren statt zu exportieren. Der Graph zeigt das deutlich — der Überschuss erreichte 2007–08 fast 10% des BIP und fiel danach stetig auf rund 1–2% zur Mitte der 2020er-Jahre, während das Wachstum hoch blieb.
+          ko: >
+            중국이 내수 쪽으로 재균형을 이루고 있기 때문입니다. 가계와 기업은 수출보다 국내에서 소비하고 투자하도록 떠밀리고 있습니다. 차트가 이를 분명히 보여 줍니다. 흑자는 2007~08년 무렵 GDP의 10% 가까이에서 정점을 찍은 뒤 2020년대 중반 대략 1~2%까지 꾸준히 줄었고, 그동안 성장률은 높게 유지됐습니다.
+          pl: >
+            Bo Chiny przestawiają się na popyt wewnętrzny: gospodarstwa domowe i firmy są popychane do tego, by wydawać i inwestować w kraju, zamiast eksportować. Na wykresie widać to jak na dłoni: nadwyżka osiągnęła szczyt blisko 10% PKB w okolicach lat 2007–08, a potem systematycznie malała do mniej więcej 1–2% w połowie lat 20., podczas gdy wzrost pozostawał wysoki.
+          pt-br: >
+            Porque a China está se reequilibrando em direção à demanda interna: famílias e empresas estão sendo empurradas a gastar e investir em casa em vez de exportar. O gráfico mostra isso com clareza: o superávit atingiu o pico de quase 10% do PIB por volta de 2007–08 e depois caiu de forma contínua para cerca de 1–2% em meados da década de 2020, enquanto o crescimento continuou alto.
+          pt-pt: >
+            Porque a China está a reequilibrar-se em direção à procura interna: as famílias e as empresas estão a ser incentivadas a gastar e a investir dentro de portas em vez de exportar. O gráfico mostra-o com clareza: o excedente atingiu um máximo próximo de 10% do PIB por volta de 2007–08 e depois caiu de forma contínua para cerca de 1–2% em meados da década de 2020, enquanto o crescimento se manteve elevado.
         confidence: 9
         reference:
           - docs/3-macro-economics/06-growth-trade-balance/en.md
@@ -107,6 +159,10 @@ data:
           es: ¿Cómo se leen las trayectorias de este gráfico?
           ja: このグラフの軌跡はどう読むのか。
           de: Wie liest man die Pfade in diesem Diagramm?
+          ko: 이 차트의 경로는 어떻게 읽습니까?
+          pl: Jak czytać ścieżki na tym wykresie?
+          pt-br: Como leio as trajetórias deste gráfico?
+          pt-pt: Como é que leio as trajetórias neste gráfico?
         answer:
           en: >
             Each line is one country's path from 2000 to 2025, plotted as real growth on the horizontal axis and the current account as a share of GDP on the vertical. The line wanders because both numbers change year by year; the loop shapes are the story, not single points. The US line sits far right and below zero (fast growth, deficit), China's far right and above (fast growth, surplus), the euro area's in the middle with a surplus.
@@ -118,6 +174,14 @@ data:
             各線は 2000 年から 2025 年までの 1 か国の軌跡で、横軸に実質成長、縦軸に経常収支の GDP 比を置いてある。線が大きく蛇行するのは、2 つの数字が毎年変わるから。物語を語るのはループの形であり、一点ではない。米国の線は右端かつゼロより下（高い成長、赤字）、中国の線は右端かつゼロより上（高い成長、黒字）、ユーロ圏の線は中央寄りで黒字。
           de: >
             Jede Linie ist der Weg eines Landes von 2000 bis 2025, mit dem realen Wachstum auf der Horizontal- und der Leistungsbilanz als BIP-Anteil auf der Vertikalachse. Die Linie mäandert, weil sich beide Zahlen jährlich ändern; die Schleifenformen erzählen die Geschichte, nicht einzelne Punkte. Die US-Linie liegt weit rechts und unter null (hohes Wachstum, Defizit), Chinas weit rechts und darüber (hohes Wachstum, Überschuss), die Eurozone in der Mitte mit Überschuss.
+          ko: >
+            선 하나가 2000년부터 2025년까지 한 나라가 걸어온 경로로, 가로축은 실질 성장률, 세로축은 GDP 대비 current account 비율입니다. 두 숫자가 해마다 바뀌기 때문에 선은 이리저리 헤맵니다. 읽어야 할 것은 점 하나하나가 아니라 고리 모양이 들려주는 이야기입니다. 미국의 선은 한참 오른쪽의 0 아래(빠른 성장, 적자), 중국은 한참 오른쪽의 위(빠른 성장, 흑자), 유로존은 가운데에서 흑자를 낸 위치에 있습니다.
+          pl: >
+            Każda linia to droga jednego kraju od 2000 do 2025 roku, z realnym wzrostem na osi poziomej i saldem rachunku bieżącego jako udziałem w PKB na osi pionowej. Linia błądzi, bo obie liczby zmieniają się z roku na rok; liczy się kształt pętli, a nie pojedyncze punkty. Linia USA leży daleko po prawej i poniżej zera (szybki wzrost, deficyt), linia Chin daleko po prawej i powyżej (szybki wzrost, nadwyżka), a linia strefy euro pośrodku, z nadwyżką.
+          pt-br: >
+            Cada linha é a trajetória de um país de 2000 a 2025, com o crescimento real no eixo horizontal e o saldo em conta corrente como proporção do PIB no vertical. A linha serpenteia porque os dois números mudam ano a ano; a história está nos laços que ela desenha, não em pontos isolados. A linha dos EUA fica bem à direita e abaixo de zero (crescimento rápido, déficit), a da China bem à direita e acima (crescimento rápido, superávit), e a da zona do euro no meio, com superávit.
+          pt-pt: >
+            Cada linha é a trajetória de um país de 2000 a 2025, com o crescimento real no eixo horizontal e a balança corrente em percentagem do PIB no eixo vertical. A linha serpenteia porque os dois números mudam de ano para ano; a história está nas voltas que dá, não em pontos isolados. A linha dos EUA fica bem à direita e abaixo de zero (crescimento rápido, défice), a da China bem à direita e acima (crescimento rápido, excedente), e a da área do euro ao meio, com excedente.
         confidence: 8
         reference:
           - docs/3-macro-economics/06-growth-trade-balance/en.md
